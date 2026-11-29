@@ -1,0 +1,44 @@
+# Créditos e pendências
+
+## Imagens
+Todas recortadas das artes do próprio Instagram @petshoptradicaoczsacoficial (sem fotos de banco de imagens).
+
+| Arquivo | Origem | Uso no site |
+|---|---|---|
+| img/logo-tradicao.png, img/favicon.png | Selo redondo do perfil (recortado em círculo, fundo transparente) | Cabeçalho, topo, CTA final, rodapé, favicon |
+| img/banho-roupao.jpg | Arte "Banho e Tosa de qualidade" | Topo, card de banho, seção de banho e tosa |
+| img/van-leva-traz.jpg | Arte "Conheça nosso Leva & Traz" (textos do fundo apagados) | Card Táxi Dog e seção Leva & Traz |
+| img/vacina-gato.jpg | Arte "Promoção de Vacinas" | Card de vacinas |
+| img/racao-quartz.jpg | Arte de lançamento da Quartz Hard Training | Card de rações e destaque da loja |
+| img/cao-relogio.jpg | Arte "Horário de funcionamento" | Seção de agendamento |
+| img/post-*.jpg | Artes inteiras (banho, Leva & Traz, Quartz, Chama no Zap) | Galeria do Instagram |
+
+As artes têm resolução de 1080 px; os recortes ficam entre 300 e 1200 px. **Pedir ao dono:** logo original (PNG/SVG), fotos reais da fachada, da loja, da equipe e de pets depois do banho, e uma foto limpa da van.
+
+## Identidade
+Roxo, magenta e verde-limão do selo e da van; laranja e amarelo do "Leva & Traz"; fonte Fredoka (arredondada, como nas artes) e Nunito. Bolhas de sabão e patinhas como nas artes. Grafia "TradiCão" com C maiúsculo em todo o site.
+
+## Textos usados das artes
+- "O mundo pet aos seus pés!" (lateral da van) no título do topo.
+- "O nosso BANHO dá um banhooo nos outros banhos." e "Agende já seu horário" (arte de banho e tosa).
+- Itens da van: veículo grande, compartimentos individuais, climatizado, ar-condicionado, exaustor, higienizado, rastreado.
+- "Para sua total satisfação e segurança do seu pet" e "Táxi Dog · Uber Dog · Pet Delivery".
+- "A prevenção sai mais barato que o tratamento" (arte de vacinas).
+- "Chama no zap" / "Entre em contato e faça seu pedido!".
+
+## Decisões tomadas
+- **Sem preços.** Os valores das vacinas (R$ 19,99 / R$ 39,99) e do sachê Pedigree são de stories de mais de 2 anos; o site só pede para consultar pelo WhatsApp. A arte de vacinas (com preços) ficou fora da galeria.
+- **Avaliações por tema**, sem nome de cliente (falta autorização): ração, preço e educação no trato, que são os elogios mais citados no Google. A frase "Lugar favorito pra comprar ração" é paráfrase de uma avaliação, sem autor.
+- **Só o WhatsApp (68) 99986-8237.** O fixo ficou de fora (ver abaixo).
+- **Sábado 8h–17h**, como na ficha do Google. A arte do Instagram diz 7h30–17h30; confirmar.
+- O formulário de agendamento só monta a mensagem e abre o WhatsApp (nada é enviado a servidor), para o pedido já chegar completo e facilitar a resposta rápida.
+
+## Ainda confirmar com o dono
+1. **Atendimento pelo WhatsApp** é a principal crítica no Google. O site empurra tudo para o WhatsApp: combinar que alguém responda rápido.
+2. Horário de sábado (8h–17h no Google ou 7h30–17h30 na arte).
+3. Telefone fixo: as artes mostram **(68) 3322-1364** (o briefing anotou 3322-1344) e uma arte diz que o WhatsApp é o fixo. Confirmar o número e se ele também atende WhatsApp.
+4. Táxi Dog: área atendida, valor e se a van também faz a entrega de ração (o site diz "também levamos ração e produtos", com base no "Disk Ração e TaxiCão" e "Pet Delivery" das artes).
+5. Vacinas: quem aplica (há veterinário?) e se atendem gatos (a arte mostra um gato).
+6. Tabela de banho e tosa por porte e promoções atuais, se quiser uma seção de ofertas com preço.
+7. Marcas de ração que vendem, ano de fundação, nome da dona/do dono (o Google indica "empresa de empreendedoras"), CNPJ para o rodapé.
+8. Não confundir com a Agropecuária Tradição de Passo Fundo/RS (sem relação).
