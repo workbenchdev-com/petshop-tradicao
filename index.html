@@ -75,12 +75,14 @@
   .bubbles i { opacity: 0; will-change: transform, opacity; }
   @keyframes rise {
     0% { transform: translateY(0) translateX(0) scale(.6); opacity: 0; }
-    10% { opacity: var(--o, .6); transform: translateY(-8vh) translateX(6px) scale(1); }
-    50% { transform: translateY(-50vh) translateX(var(--dx, 20px)) scale(1); }
-    78% { opacity: var(--o, .6); }
-    92% { transform: translateY(-86vh) translateX(calc(var(--dx, 20px) * -.5)) scale(1.25); opacity: 0; }
-    100% { transform: translateY(-90vh) scale(1.35); opacity: 0; }
+    8% { opacity: var(--o, .6); transform: translateY(-10vh) translateX(6px) scale(1); }
+    50% { transform: translateY(-62vh) translateX(var(--dx, 20px)) scale(1); }
+    82% { opacity: var(--o, .6); }
+    94% { transform: translateY(-118vh) translateX(calc(var(--dx, 20px) * -.5)) scale(1.25); opacity: 0; }
+    100% { transform: translateY(-124vh) scale(1.35); opacity: 0; }
   }
+  .bubbles-page { position: fixed; inset: 0; z-index: 45; }
+  .bubbles-page i { border: 1.5px solid rgba(150, 105, 190, .38); background: radial-gradient(circle at 30% 28%, rgba(255,255,255,.95) 0, rgba(255,255,255,.35) 18%, rgba(214,190,236,.16) 45%, rgba(168,220,79,.08) 70%, transparent 74%); box-shadow: inset -4px -6px 10px rgba(176,34,140,.08), inset 3px 4px 8px rgba(255,255,255,.35); }
   .bubbles-light i { border-color: rgba(93, 28, 128, .22); background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.95), rgba(201,166,224,.25) 45%, transparent 70%); }
 
   /* Barra superior */
@@ -690,6 +692,7 @@
 </style>
 </head>
 <body>
+<div class="bubbles bubbles-page" aria-hidden="true"></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -762,7 +765,6 @@
 
 <section class="hero">
   <div class="paws"></div>
-  <div class="bubbles" id="bubbles" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <span class="chip"><svg class="ic"><use href="#i-paw"/></svg>Pet Shop &amp; Banho e Tosa em Cruzeiro do Sul/AC</span>
@@ -867,7 +869,6 @@
 
 <section class="sec destaques" id="destaques">
   <div class="paws paws-dark"></div>
-  <div class="bubbles bubbles-light" data-n="22" aria-hidden="true"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv">
       <span class="eyebrow">Saúde em Dia</span>
@@ -923,7 +924,6 @@
 
 <section class="sec racoes" id="racoes">
   <div class="paws paws-dark"></div>
-  <div class="bubbles bubbles-light" data-n="22" aria-hidden="true"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv">
       <span class="eyebrow">Nosso carro-chefe</span>
@@ -1107,7 +1107,6 @@
 
 <section class="amor" aria-label="Nosso jeito de cuidar">
   <div class="paws"></div>
-  <div class="bubbles" data-n="30" aria-hidden="true"></div>
   <div class="wrap">
     <svg class="heart-big rv" aria-hidden="true"><use href="#i-heart"/></svg>
     <p class="amor-q rv">“Nós cuidamos do amor de alguém que também é <span>nosso amor</span>”</p>
@@ -1141,7 +1140,6 @@
 
 <section class="sec taxi" id="leva-traz">
   <div class="paws"></div>
-  <div class="bubbles" id="bubbles2" aria-hidden="true"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv" style="max-width:900px;margin-bottom:0">
       <span class="eyebrow">Conheça nosso</span>
@@ -1168,7 +1166,6 @@
 
 <section class="final">
   <div class="paws"></div>
-  <div class="bubbles" id="bubbles3" aria-hidden="true"></div>
   <div class="wrap" style="position:relative">
     <img class="seal" src="img/logo-tradicao.png" alt="" width="512" height="512" loading="lazy">
     <h2><small>Entre em contato e faça seu pedido!</small><span class="zap"><svg class="ic"><use href="#i-wa"/></svg>CHAMA NO ZAP<svg class="ic"><use href="#i-wa"/></svg></span></h2>
@@ -1266,16 +1263,16 @@
   // Bolhas de sabão: pequenas, médias e grandes, que sobem e se dissolvem
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var small = window.innerWidth < 600;
-  document.querySelectorAll('.bubbles').forEach(function (box) {
-    if (still) return;
-    var n = parseInt(box.getAttribute('data-n') || '46', 10); if (small) n = Math.round(n * .55);
+  var box = document.querySelector('.bubbles-page');
+  if (box && !still) {
+    var n = small ? 22 : 40;
     for (var i = 0; i < n; i++) {
-      var r = Math.random(), s = r < .5 ? 6 + Math.random() * 16 : r < .85 ? 22 + Math.random() * 30 : 54 + Math.random() * 60;
-      var b = document.createElement('i'), dur = 10 + Math.random() * 18;
-      b.style.cssText = 'width:' + s + 'px;height:' + s + 'px;left:' + (Math.random() * 100) + '%;bottom:' + (-10 - Math.random() * 30) + '%;animation-duration:' + dur + 's;animation-delay:-' + (Math.random() * dur) + 's;--o:' + (.35 + Math.random() * .55).toFixed(2) + ';--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px';
+      var r = Math.random(), sz = r < .55 ? 6 + Math.random() * 16 : r < .9 ? 22 + Math.random() * 28 : 52 + Math.random() * 50;
+      var b = document.createElement('i'), dur = 14 + Math.random() * 20;
+      b.style.cssText = 'width:' + sz + 'px;height:' + sz + 'px;left:' + (Math.random() * 100) + '%;bottom:' + (-4 - Math.random() * 16) + '%;animation-duration:' + dur + 's;animation-delay:-' + (Math.random() * dur) + 's;--o:' + (sz > 50 ? .25 + Math.random() * .25 : .35 + Math.random() * .45).toFixed(2) + ';--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px';
       box.appendChild(b);
     }
-  });
+  }
 
   // Menu
   var burger = document.getElementById('burger'), menu = document.getElementById('menu');

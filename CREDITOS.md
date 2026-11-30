@@ -116,3 +116,6 @@ Frases usadas (do áudio, das artes e do letreiro da fachada):
 
 Onde aparecem: duas faixas rolando (antes de Produtos e antes do Chama no Zap), uma seção de destaque roxa antes de Serviços e o subtítulo de cada seção.
 Fundo: padrão de patinhas e ossinhos bem mais cheio, com tamanhos variados; bolhas pequenas, médias e grandes que sobem e se dissolvem, também nas seções claras de Rações e Saúde em Dia.
+
+## Versão 8 (30/11/2026)
+Bolhas numa camada única que cobre a página inteira (fixa na tela), em vez de uma por seção: não ficam mais cortadas na divisa das seções. 40 bolhas no computador e 22 no celular.
