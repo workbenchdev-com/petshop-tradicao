@@ -140,6 +140,3 @@ Etiquetas do topo espalhadas em volta da foto (em cima, nos dois lados e embaixo
 
 ## Versão 13 (30/11/2026)
 Removido o bloco "Aqui você encontra" (lista de produtos e serviços), a pedido. A frase do maior mix continua na faixa de frases e no texto do topo.
-
-## Versão 14 (30/11/2026)
-Removidos o telefone fixo e os links de ligação: o cliente não atende ligações. Contato só pelo WhatsApp (68) 99986 - 8237.
