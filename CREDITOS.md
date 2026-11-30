@@ -137,3 +137,6 @@ Etiquetas do topo espalhadas em volta da foto (em cima, nos dois lados e embaixo
 - Removidas as marcas que a loja não trabalha: Bravecto, Frontline, Royal Canin e Pedigree.
 - Frase nova do cliente: "Temos o MAIOR MIX de Produtos do Estado: Custo X Benefício" (título de "Aqui você encontra", faixa de frases e texto do topo).
 - Atenção: as artes de carrapaticidas do cliente (img/banner-carrapaticidas*.jpg) ainda mostram caixas de Bravecto e Frontline no desenho.
+
+## Versão 13 (30/11/2026)
+Removido o bloco "Aqui você encontra" (lista de produtos e serviços), a pedido. A frase do maior mix continua na faixa de frases e no texto do topo.

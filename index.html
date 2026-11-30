@@ -634,24 +634,6 @@
   }
 
 
-  /* Aqui você encontra */
-  .aqui { margin-top: 40px; display: grid; grid-template-columns: .9fr 1.3fr; gap: clamp(24px, 4vw, 50px); align-items: center; background: linear-gradient(150deg, var(--roxo-800), var(--roxo-950)); color: #fff; border-radius: 34px; padding: clamp(26px, 4vw, 46px); position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(30,6,48,.6); }
-  .aqui::before { content: ""; position: absolute; inset: 0; opacity: .08; background-image: inherit; pointer-events: none; }
-  .aqui .eyebrow { color: var(--lima-400); }
-  .aqui h3 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 12px 0 14px; }
-  .aqui h3 span { color: var(--lima); display: block; }
-  .aqui-tag { font: 600 1.05rem/1.45 var(--f-tit); color: #eadcf4; margin-bottom: 22px; }
-  .aqui-tag b { color: var(--lima-400); }
-  .aqui-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .aqui-list li { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 16px; padding: 11px 14px; font-weight: 800; line-height: 1.25; font-size: .95rem; transition: background .2s, transform .2s; }
-  .aqui-list li:hover { background: rgba(255,255,255,.14); transform: translateX(3px); }
-  .aqui-list li:last-child { grid-column: 1 / -1; background: rgba(168,220,79,.16); border-color: rgba(168,220,79,.45); }
-  .aqui-list .ai { width: 38px; height: 38px; border-radius: 12px; background: var(--lima); color: var(--roxo-950); display: grid; place-items: center; flex: none; }
-  .aqui-list li:nth-child(3n+2) .ai { background: var(--magenta); color: #fff; }
-  .aqui-list li:nth-child(3n) .ai { background: var(--laranja); color: var(--roxo-950); }
-  .aqui-list .ai .ic { width: 22px; height: 22px; }
-  @media (max-width: 900px) { .aqui { grid-template-columns: 1fr; } }
-  @media (max-width: 600px) { .aqui-list { grid-template-columns: 1fr; } .aqui-list li { font-size: .9rem; } }
 
 
   /* Frases fixas (sem rolagem) */
@@ -894,25 +876,6 @@
         <div class="pv"><div class="paws"></div><span class="halo"><svg class="big"><use href="#i-pill"/></svg></span><div class="chips"><span>Cães</span><span>Gatos</span><span>Filhotes</span><span>Adultos</span></div></div>
         <div class="body"><h3>Vermífugos</h3><p>Vermífugos para cães e gatos, filhotes e adultos. Pergunte qual é o ideal para o seu pet.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
-    </div>
-    <div class="aqui rv">
-      <div class="aqui-head">
-        <span class="eyebrow">Aqui você encontra</span>
-        <h3>Temos o MAIOR MIX de Produtos do Estado <span>Custo X Benefício</span></h3>
-        <p class="aqui-tag">Tra-di-Cão: “Os Profissionais que realmente tratam <b>BEM</b> do seu <b>AMIGÃO</b>... !!!”</p>
-        <a class="btn btn-wa js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão e quero saber se vocês têm um produto."><svg class="ic"><use href="#i-wa"/></svg>Perguntar se tem</a>
-      </div>
-      <ul class="aqui-list">
-        <li><span class="ai"><svg class="ic"><use href="#i-bowl"/></svg></span>Rações Nacionais e Importadas</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-syringe"/></svg></span>Vacinas Nacionais e Importadas</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-scissors"/></svg></span>Banho, Tosa &amp; Estética Animal</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-pill"/></svg></span>Farmácia Veterinária</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-collar"/></svg></span>Acessórios</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-house"/></svg></span>Casinhas</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-soap"/></svg></span>Produtos de Higienização Canina e Felina</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-bag"/></svg></span>Produtos Pets em Geral</li>
-        <li><span class="ai"><svg class="ic"><use href="#i-van"/></svg></span>Pet Delivery: Leva e Traz dos Animais, Táxi Cão e Uber Dog</li>
-      </ul>
     </div>
     <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Whiskas · Quartz · Billy Dog · Billy Cat · DaiPet · NexGard Spectra · Simparic · Vanguard Plus · MSD Saúde Animal · Vetnil · Bio Care</p></div>
   </div>
