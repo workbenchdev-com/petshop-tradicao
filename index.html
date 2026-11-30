@@ -137,7 +137,8 @@
   .proof .mini small { display: block; font-weight: 600; color: #d9c6e7; }
 
   .hero-art { position: relative; aspect-ratio: 1; max-width: 520px; width: 100%; justify-self: center; }
-  .hero-art .ring { position: absolute; inset: 0; border-radius: 50%; border: 3px dashed rgba(168, 220, 79, .55); animation: spin 40s linear infinite; }
+  .hero-art .ring { position: absolute; inset: 1%; border-radius: 50%; animation: spin 14s linear infinite; background: conic-gradient(from 0deg, #3ec8ff, #8a5cff, #ff4fd1, #ff8ad8, #3ec8ff); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); filter: drop-shadow(0 0 6px rgba(255, 79, 209, .9)) drop-shadow(0 0 14px rgba(62, 200, 255, .7)); }
+  .hero-art .ring::after { content: ""; position: absolute; inset: -14px; border-radius: 50%; border: 1.5px solid rgba(255, 138, 216, .45); box-shadow: 0 0 18px rgba(138, 92, 255, .55), inset 0 0 18px rgba(62, 200, 255, .35); }
   @keyframes spin { to { transform: rotate(360deg); } }
   .hero-art .photo { position: absolute; inset: 7%; border-radius: 50%; overflow: hidden; border: 10px solid var(--lima); box-shadow: var(--sombra-lg), inset 0 0 0 4px #fff; background: var(--creme); }
   .hero-art .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 30%; }
@@ -672,6 +673,32 @@
   .ft5 { --tc: var(--lima-800); }
   @media (max-width: 600px) { .kicker { -webkit-text-stroke: 3px #fff; } .brand b { -webkit-text-stroke: 2px #fff; } .float-tag { border-width: 2px; box-shadow: 0 0 0 2px #fff, 0 10px 18px -8px rgba(30,6,48,.6); } }
 
+
+  /* Balões no estilo das referências: card com ícone grande */
+  .hero-art .float-tag { --tc: var(--roxo); --tc2: var(--roxo); position: absolute; display: flex; align-items: center; gap: 12px; text-decoration: none; padding: 8px 20px 8px 8px; border-radius: 22px; background: linear-gradient(180deg, #ffffff, #f4eefa); border: 3px solid var(--tc); box-shadow: 5px 6px 0 color-mix(in srgb, var(--tc) 35%, transparent), 0 20px 34px -16px rgba(20, 4, 34, .75); color: var(--roxo-800); white-space: nowrap; transition: box-shadow .25s; }
+  .hero-art .float-tag:hover { box-shadow: 7px 9px 0 color-mix(in srgb, var(--tc) 45%, transparent), 0 26px 40px -16px rgba(20, 4, 34, .85); }
+  .hero-art .float-tag .dot { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; flex: none; background: radial-gradient(circle at 32% 26%, color-mix(in srgb, var(--tc2) 55%, #fff) 0, var(--tc2) 55%, color-mix(in srgb, var(--tc2) 75%, #000) 100%); box-shadow: inset 0 -5px 0 rgba(0,0,0,.16), inset 0 4px 0 rgba(255,255,255,.35), 0 6px 12px -4px color-mix(in srgb, var(--tc2) 70%, transparent); }
+  .hero-art .float-tag .dot .ic { width: 28px; height: 28px; color: #fff; filter: drop-shadow(0 2px 2px rgba(0,0,0,.3)); }
+  .hero-art .float-tag .tt { display: grid; gap: 3px; line-height: 1.05; }
+  .hero-art .float-tag b { font: 700 1.12rem/1.05 var(--f-tit); color: var(--roxo-800); }
+  .hero-art .float-tag small { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: .78rem; color: var(--tc); }
+  .hero-art .float-tag small .ic { width: 13px; height: 13px; transition: transform .25s var(--ease); }
+  .hero-art .float-tag:hover small .ic { transform: translateX(3px); }
+  .hero-art .ft1 { --tc: #e07a0f; --tc2: #f59a1b; top: 0%; left: -6%; right: auto; bottom: auto; --r: -4deg; }
+  .hero-art .ft2 { --tc: #7a2aa6; --tc2: #8e3ac0; top: 9%; right: -12%; left: auto; bottom: auto; --r: 3deg; }
+  .hero-art .ft3 { --tc: #1660b8; --tc2: #2b8be6; top: 40%; left: -16%; right: auto; bottom: auto; --r: -2deg; }
+  .hero-art .ft4 { --tc: #b0228c; --tc2: #d0349f; top: 56%; right: -16%; left: auto; bottom: auto; --r: 2deg; }
+  .hero-art .ft5 { --tc: #3f8a12; --tc2: #6aa62a; bottom: -6%; left: 40%; right: auto; top: auto; --r: -2deg; }
+  @media (max-width: 1180px) { .hero-art .ft2 { right: -4%; } .hero-art .ft3 { left: -6%; } .hero-art .ft4 { right: -6%; } }
+  @media (max-width: 600px) {
+    .hero-art .float-tag { gap: 7px; padding: 5px 10px 5px 5px; border-radius: 15px; border-width: 2px; box-shadow: 3px 4px 0 color-mix(in srgb, var(--tc) 35%, transparent), 0 12px 20px -10px rgba(20,4,34,.7); }
+    .hero-art .float-tag .dot { width: 32px; height: 32px; }
+    .hero-art .float-tag .dot .ic { width: 17px; height: 17px; }
+    .hero-art .float-tag b { font-size: .78rem; }
+    .hero-art .float-tag small { font-size: .6rem; }
+    .hero-art .ft1 { left: 0; top: -2%; } .hero-art .ft2 { right: -2%; top: 8%; } .hero-art .ft3 { left: -3%; top: 40%; } .hero-art .ft4 { right: -3%; top: 58%; } .hero-art .ft5 { left: 40%; bottom: -5%; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -833,11 +860,11 @@
       <div class="ring"></div>
       <div class="photo"><img src="img/banho-roupao.jpg" alt="Cachorro sorridente acenando com a patinha" width="480" height="322"></div>
       <img class="seal" src="img/logo-tradicao.png" alt="Selo Pet Shop TradiCão Banho e Tosa" width="512" height="512">
-      <span class="float-tag ft1"><span class="dot"><svg class="ic"><use href="#i-bowl"/></svg></span>Rações</span>
-      <span class="float-tag ft2"><span class="dot"><svg class="ic"><use href="#i-collar"/></svg></span>Acessórios</span>
-      <span class="float-tag ft3"><span class="dot"><svg class="ic"><use href="#i-syringe"/></svg></span>Vacinas</span>
-      <span class="float-tag ft4"><span class="dot"><svg class="ic"><use href="#i-tick"/></svg></span>Antipulgas e Carrapaticidas</span>
-      <span class="float-tag ft5"><span class="dot"><svg class="ic"><use href="#i-pill"/></svg></span>Vermífugos</span>
+      <a class="float-tag ft1" href="#racoes"><span class="dot"><svg class="ic"><use href="#i-bowl"/></svg></span><span class="tt"><b>Rações</b><small>Ver opções <svg class="ic"><use href="#i-arrow"/></svg></small></span></a>
+      <a class="float-tag ft2 js-wa" href="#" data-msg="Olá! Vim pelo site e quero ver os acessórios."><span class="dot"><svg class="ic"><use href="#i-collar"/></svg></span><span class="tt"><b>Acessórios</b><small>Confira <svg class="ic"><use href="#i-arrow"/></svg></small></span></a>
+      <a class="float-tag ft3" href="#destaques"><span class="dot"><svg class="ic"><use href="#i-syringe"/></svg></span><span class="tt"><b>Vacinas</b><small>Ver opções <svg class="ic"><use href="#i-arrow"/></svg></small></span></a>
+      <a class="float-tag ft4" href="#destaques"><span class="dot"><svg class="ic"><use href="#i-tick"/></svg></span><span class="tt"><b>Antipulgas e<br>Carrapaticidas</b><small>Ver opções <svg class="ic"><use href="#i-arrow"/></svg></small></span></a>
+      <a class="float-tag ft5 js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos."><span class="dot"><svg class="ic"><use href="#i-pill"/></svg></span><span class="tt"><b>Vermífugos</b><small>Confira <svg class="ic"><use href="#i-arrow"/></svg></small></span></a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60c180-40 360-50 540-20s360 50 540 20 270-40 360-30v60H0z"/></svg>

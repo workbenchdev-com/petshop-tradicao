@@ -145,3 +145,6 @@ Removido o bloco "Aqui você encontra" (lista de produtos e serviços), a pedido
 - Telefone fixo e links de ligação de volta (a remoção foi um engano).
 - Contorno branco nas letras de "Pet Shop TradiCão" (topo e cabeçalho), como nas artes do cliente.
 - Balõezinhos em volta da foto com borda colorida e anel branco, para dar mais destaque.
+
+## Versão 16 (30/11/2026)
+Balões do topo redesenhados pelas referências do cliente: card branco com borda colorida, círculo grande com ícone, nome e "Ver opções/Confira" clicável (Rações e Vacinas/Antipulgas levam às seções; Acessórios e Vermífugos abrem o WhatsApp). Anel neon girando em volta da foto no lugar do tracejado.
