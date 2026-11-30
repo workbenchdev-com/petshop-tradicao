@@ -140,3 +140,8 @@ Etiquetas do topo espalhadas em volta da foto (em cima, nos dois lados e embaixo
 
 ## Versão 13 (30/11/2026)
 Removido o bloco "Aqui você encontra" (lista de produtos e serviços), a pedido. A frase do maior mix continua na faixa de frases e no texto do topo.
+
+## Versão 15 (30/11/2026)
+- Telefone fixo e links de ligação de volta (a remoção foi um engano).
+- Contorno branco nas letras de "Pet Shop TradiCão" (topo e cabeçalho), como nas artes do cliente.
+- Balõezinhos em volta da foto com borda colorida e anel branco, para dar mais destaque.

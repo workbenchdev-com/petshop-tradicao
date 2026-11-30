@@ -658,6 +658,20 @@
   @media (max-width: 760px) { .frases-band .wrap { grid-template-columns: 1fr; gap: 16px; } .fs { padding: 12px 18px; } }
   .fb-rosa .fs { color: var(--magenta-600); }
 
+
+  /* Contorno nas letras (como nas artes) e nos balõezinhos */
+  .kicker { font-size: clamp(1.7rem, 3vw, 2.4rem); color: var(--magenta); -webkit-text-stroke: 7px #fff; paint-order: stroke fill; text-shadow: 0 5px 0 rgba(30,6,48,.45); letter-spacing: .02em; margin: 24px 0 2px; }
+  .kicker span { color: var(--lima-600); }
+  .brand b { color: var(--magenta); -webkit-text-stroke: 4px #fff; paint-order: stroke fill; letter-spacing: .02em; }
+  .brand b span { color: var(--lima-600); }
+  .float-tag { --tc: var(--roxo); border: 3px solid var(--tc); box-shadow: 0 0 0 3px #fff, 0 14px 26px -10px rgba(30,6,48,.6); color: var(--tc); font-weight: 900; }
+  .ft1 { --tc: #d97c00; }
+  .ft2 { --tc: var(--roxo); }
+  .ft3 { --tc: #1660b8; }
+  .ft4 { --tc: var(--magenta); }
+  .ft5 { --tc: var(--lima-800); }
+  @media (max-width: 600px) { .kicker { -webkit-text-stroke: 5px #fff; } .brand b { -webkit-text-stroke: 3px #fff; } .float-tag { border-width: 2px; box-shadow: 0 0 0 2px #fff, 0 10px 18px -8px rgba(30,6,48,.6); } }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
