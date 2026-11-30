@@ -645,16 +645,17 @@
   .fs { font: 700 clamp(1rem, 1.7vw, 1.2rem)/1.2 var(--f-tit); padding: 12px 20px; border-radius: 999px; background: #fff; color: var(--roxo-800); box-shadow: 4px 5px 0 rgba(30,6,48,.18); text-align: center; }
   .fs:nth-child(odd) { transform: rotate(-1.5deg); }
   .fs:nth-child(even) { transform: rotate(1.5deg); }
-  /* faixa de frases mais aberta e espalhada */
+  /* faixa de frases: grade 2x2, sem sobreposição */
   .frases-band { padding: clamp(46px, 6vw, 72px) 0; }
   .fb-lima { margin-top: clamp(36px, 5vw, 60px); }
-  .frases-band .wrap { gap: 26px 40px; max-width: 1040px; }
-  .fs { padding: 14px 24px; }
-  .fs:nth-child(1) { transform: rotate(-3deg) translateY(-6px); }
-  .fs:nth-child(2) { transform: rotate(2.5deg) translateY(10px); }
-  .fs:nth-child(3) { transform: rotate(-1.5deg) translateY(4px); }
-  .fs:nth-child(4) { transform: rotate(3deg) translateY(-8px); }
-  @media (max-width: 600px) { .frases-band .wrap { gap: 18px 12px; } .fs { padding: 11px 16px; } }
+  .frases-band .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; max-width: 1240px; justify-items: center; align-items: stretch; }
+  .fs { padding: 15px 22px; width: 100%; max-width: 600px; display: flex; align-items: center; justify-content: center; font-size: clamp(.98rem, 1.4vw, 1.12rem); text-wrap: balance; }
+  .fs:nth-child(1) { transform: rotate(-1.2deg); }
+  .fs:nth-child(2) { transform: rotate(1.2deg); }
+  .fs:nth-child(3) { transform: rotate(1deg); }
+  .fs:nth-child(4) { transform: rotate(-1deg); }
+  .frases-band .fs:only-child, .frases-band .fs:nth-child(3):last-child { grid-column: 1 / -1; max-width: 560px; }
+  @media (max-width: 760px) { .frases-band .wrap { grid-template-columns: 1fr; gap: 16px; } .fs { padding: 12px 18px; } }
   .fb-rosa .fs { color: var(--magenta-600); }
 
   @media (prefers-reduced-motion: reduce) {
@@ -860,7 +861,7 @@
   </div>
 </section>
 
-<div class="frases-band fb-lima"><div class="paws"></div><div class="wrap"><span class="fs">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</span><span class="fs">Os Profissionais que realmente tratam BEM do seu AMIGÃO... !!!</span><span class="fs">Temos o MAIOR MIX de Produtos do Estado: Custo X Benefício</span><span class="fs">A nossa MAIOR marca é o AMOR</span></div></div>
+<div class="frases-band fb-lima"><div class="paws"></div><div class="wrap"><span class="fs">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</span><span class="fs">Os Profissionais que realmente tratam BEM do seu AMIGÃO...&nbsp;!!!</span><span class="fs">Temos o MAIOR MIX de Produtos do Estado: Custo X Benefício</span><span class="fs">A nossa MAIOR marca é o AMOR</span></div></div>
 
 <section class="sec" id="produtos">
   <div class="wrap">
