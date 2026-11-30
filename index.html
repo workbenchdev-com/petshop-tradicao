@@ -81,7 +81,9 @@
     94% { transform: translateY(-118vh) translateX(calc(var(--dx, 20px) * -.5)) scale(1.25); opacity: 0; }
     100% { transform: translateY(-124vh) scale(1.35); opacity: 0; }
   }
-  .bubbles-page { position: fixed; inset: 0; z-index: 45; }
+  .bubbles-page { position: fixed; inset: 0; z-index: 1; }
+  /* conteúdo acima das bolhas; o fundo das seções fica abaixo delas */
+  main > section > .wrap, .frases-band > .wrap, footer > .wrap, .topbar > .wrap { position: relative; z-index: 2; }
   .bubbles-page i { border: 1.5px solid rgba(150, 105, 190, .38); background: radial-gradient(circle at 30% 28%, rgba(255,255,255,.95) 0, rgba(255,255,255,.35) 18%, rgba(214,190,236,.16) 45%, rgba(168,220,79,.08) 70%, transparent 74%); box-shadow: inset -4px -6px 10px rgba(176,34,140,.08), inset 3px 4px 8px rgba(255,255,255,.35); }
   .bubbles-light i { border-color: rgba(93, 28, 128, .22); background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.95), rgba(201,166,224,.25) 45%, transparent 70%); }
 

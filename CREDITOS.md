@@ -126,3 +126,6 @@ Bolhas numa camada única que cobre a página inteira (fixa na tela), em vez de 
 - Pagamento: todos os cartões de crédito e débito, Pix e dinheiro.
 - Telefone no formato que ele escreveu: (68) 99986 - 8237. Cidade no rodapé: Cruzeiro do Sul - CZS - Acre - AC.
 - As faixas rolando viraram frases fixas em "adesivos". O cliente ainda vai dizer onde prefere as frases.
+
+## Versão 10 (30/11/2026)
+Bolhas passam por baixo de textos, imagens, cards e botões, e por cima do fundo das seções.
