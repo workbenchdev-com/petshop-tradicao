@@ -42,3 +42,20 @@ Roxo, magenta e verde-limão do selo e da van; laranja e amarelo do "Leva & Traz
 6. Tabela de banho e tosa por porte e promoções atuais, se quiser uma seção de ofertas com preço.
 7. Marcas de ração que vendem, ano de fundação, nome da dona/do dono (o Google indica "empresa de empreendedoras"), CNPJ para o rodapé.
 8. Não confundir com a Agropecuária Tradição de Passo Fundo/RS (sem relação).
+
+## Versão 2: ajustes pedidos pelo cliente (30/11/2026)
+- Foco em **produtos**: ordem nova é Produtos, Rações Nutridani, Onde Estamos, Instagram, Avaliações e Serviços no fim.
+- Destaques: rações, vacinas, antipulgas/carrapaticidas e vermífugos.
+- Seção **Rações Nutridani Alimentos** com abas Para Cães e Para Gatos. Lista tirada do site oficial (nutridani.com.br): Quartz, Billy Dog e Billy Cat. Sem fotos dos pacotes por enquanto.
+- Slogan “O Mundo Pet aos Seus Pés!!!” entre aspas, com as iniciais maiúsculas. "Banho e Tosa" sempre com B e T maiúsculos. Nome "Pet Shop TradiCão" em destaque.
+- Fundo com patinhas, ossinhos e mais bolhas.
+- Avaliações só com os elogios, sem nota e sem link para o Google.
+- Formulário de agendamento removido: o agendamento do banho é só pelo botão do WhatsApp.
+- Rodapé da chamada final: "CHAMA NO ZAP" em maiúsculas com o símbolo do WhatsApp dos dois lados; telefone com espaçamento entre os caracteres.
+- Endereço completo enviado pelo cliente: "Av. Copacabana Nº 1407, no final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo, Bairro Floresta".
+
+## Pendências da versão 2
+1. Banners que o cliente vai enviar (entram na galeria ou nos produtos).
+2. Fotos dos pacotes da Nutridani: pedir ao cliente ou autorização para usar as do site do fabricante.
+3. E-mail petshoptradicaoczsac@hotmail.com: o cliente mandou como "domínio". Usar no cadastro do Registro.br (contato de cobrança); confirmar se também deve aparecer no site.
+4. História da empresa e fotos reais: ficam para depois, a pedido do cliente.
