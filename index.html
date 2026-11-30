@@ -446,6 +446,15 @@
   }
 
 
+  /* Menu em telas médias */
+  .menu a, .brand b { white-space: nowrap; }
+  @media (max-width: 1180px) and (min-width: 901px) {
+    .menu { gap: 0; }
+    .menu a { padding: 10px 9px; font-size: .94rem; }
+    .menu .btn { margin-left: 6px; padding: 10px 14px; }
+    .brand img { width: 48px; height: 48px; }
+    .brand b { font-size: 1.15rem; }
+  }
   /* Ajustes v4 */
   .pic-bag { background: radial-gradient(circle at 50% 60%, #fff 0, #eef8de 70%); display: grid; place-items: center; }
   .svc .pic-bag img { width: 78%; height: 92%; object-fit: contain; filter: drop-shadow(0 18px 18px rgba(0,0,0,.25)); }
