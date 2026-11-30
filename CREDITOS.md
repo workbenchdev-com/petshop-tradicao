@@ -152,3 +152,6 @@ Balões do topo redesenhados pelas referências do cliente: card branco com bord
 ## Versão 17 (30/11/2026)
 - Balões do topo sem o texto "Ver opções/Confira"; continuam clicáveis.
 - Frases soltas trocadas por cards brancos com ícone, título e texto (faixa verde: Especialistas em Nutrição, Cuidado de Verdade, Custo X Benefício, Nossa Maior Marca; faixa rosa: Feito com Amor, Vacina no Tempo Certo, Prevenção).
+
+## Versão 18 (30/11/2026)
+Removida a faixa rosa de cards (Feito com Amor, Vacina no Tempo Certo, Prevenção). Fundo do "Chama no Zap" com degradê suave roxo, rosa e azul escuro.
