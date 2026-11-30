@@ -99,3 +99,6 @@ Atenção: o banner de vacinas mostra "a partir de R$ 39,99". Confirmar com o cl
 ## Versão 6 (30/11/2026)
 - Slogan com aspas verdes e "...!!!" com um pouco de espaço: “O Mundo Pet Aos Seus Pés...!!!”. Traço embaixo de "Pés" em prata, no lugar do amarelo.
 - Etiquetas em volta da foto do topo: Rações, Acessórios, Vacinas, Antipulgas e Carrapaticidas, Vermífugos.
+
+## Horário (confirmado pelo cliente em 30/11/2026)
+Segunda a sábado, 7h30 às 17h30. Domingo fechado.

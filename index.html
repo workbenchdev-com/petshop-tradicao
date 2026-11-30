@@ -694,7 +694,7 @@
 
 <div class="topbar">
   <div class="wrap">
-    <span class="status" id="status"><i></i><span>Seg a sex 7h30–17h30 · sáb 8h–17h</span></span>
+    <span class="status" id="status"><i></i><span>Seg a sáb 7h30–17h30</span></span>
     <div class="tb-r">
       <a class="tb-hide" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Av. Copacabana, 1407 · Floresta · Cruzeiro do Sul/AC</a>
       <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>68 9 9986 8237</a>
@@ -979,7 +979,7 @@
           <tr data-d="3"><td>Quarta</td><td>7h30 – 17h30</td></tr>
           <tr data-d="4"><td>Quinta</td><td>7h30 – 17h30</td></tr>
           <tr data-d="5"><td>Sexta</td><td>7h30 – 17h30</td></tr>
-          <tr data-d="6"><td>Sábado</td><td>8h – 17h</td></tr>
+          <tr data-d="6"><td>Sábado</td><td>7h30 – 17h30</td></tr>
           <tr data-d="0"><td>Domingo</td><td>Fechado</td></tr>
         </table>
       </div>
@@ -1200,7 +1200,7 @@
   var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/Rio_Branco', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false })
     .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
   var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), m = (+p.hour % 24) * 60 + (+p.minute);
-  var H = { 1: [450, 1050], 2: [450, 1050], 3: [450, 1050], 4: [450, 1050], 5: [450, 1050], 6: [480, 1020] };
+  var H = { 1: [450, 1050], 2: [450, 1050], 3: [450, 1050], 4: [450, 1050], 5: [450, 1050], 6: [450, 1050] };
   function fmt(min) { var h = Math.floor(min / 60), mm = min % 60; return h + 'h' + (mm ? String(mm).padStart(2, '0') : ''); }
   var today = H[day], open = !!today && m >= today[0] && m < today[1], txt;
   if (open) txt = 'Aberto agora · até ' + fmt(today[1]);
