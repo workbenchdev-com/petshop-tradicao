@@ -629,6 +629,38 @@
     .frase { font-size: 1.05rem; }
   }
 
+
+  /* Aqui você encontra */
+  .aqui { margin-top: 40px; display: grid; grid-template-columns: .9fr 1.3fr; gap: clamp(24px, 4vw, 50px); align-items: center; background: linear-gradient(150deg, var(--roxo-800), var(--roxo-950)); color: #fff; border-radius: 34px; padding: clamp(26px, 4vw, 46px); position: relative; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(30,6,48,.6); }
+  .aqui::before { content: ""; position: absolute; inset: 0; opacity: .08; background-image: inherit; pointer-events: none; }
+  .aqui .eyebrow { color: var(--lima-400); }
+  .aqui h3 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 12px 0 14px; }
+  .aqui h3 span { color: var(--lima); display: block; }
+  .aqui-tag { font: 600 1.05rem/1.45 var(--f-tit); color: #eadcf4; margin-bottom: 22px; }
+  .aqui-tag b { color: var(--lima-400); }
+  .aqui-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .aqui-list li { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 16px; padding: 11px 14px; font-weight: 800; line-height: 1.25; font-size: .95rem; transition: background .2s, transform .2s; }
+  .aqui-list li:hover { background: rgba(255,255,255,.14); transform: translateX(3px); }
+  .aqui-list li:last-child { grid-column: 1 / -1; background: rgba(168,220,79,.16); border-color: rgba(168,220,79,.45); }
+  .aqui-list .ai { width: 38px; height: 38px; border-radius: 12px; background: var(--lima); color: var(--roxo-950); display: grid; place-items: center; flex: none; }
+  .aqui-list li:nth-child(3n+2) .ai { background: var(--magenta); color: #fff; }
+  .aqui-list li:nth-child(3n) .ai { background: var(--laranja); color: var(--roxo-950); }
+  .aqui-list .ai .ic { width: 22px; height: 22px; }
+  @media (max-width: 900px) { .aqui { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) { .aqui-list { grid-template-columns: 1fr; } .aqui-list li { font-size: .9rem; } }
+
+
+  /* Frases fixas (sem rolagem) */
+  .frases-band { position: relative; overflow: hidden; padding: 26px 0; }
+  .frases-band .paws { opacity: .14; }
+  .frases-band .wrap { position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 18px; }
+  .fb-lima { background: linear-gradient(90deg, var(--lima-600), var(--lima)); }
+  .fb-rosa { background: linear-gradient(90deg, var(--magenta), var(--roxo)); }
+  .fs { font: 700 clamp(1rem, 1.7vw, 1.2rem)/1.2 var(--f-tit); padding: 12px 20px; border-radius: 999px; background: #fff; color: var(--roxo-800); box-shadow: 4px 5px 0 rgba(30,6,48,.18); text-align: center; }
+  .fs:nth-child(odd) { transform: rotate(-1.5deg); }
+  .fs:nth-child(even) { transform: rotate(1.5deg); }
+  .fb-rosa .fs { color: var(--magenta-600); }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -729,6 +761,9 @@
     <symbol id="i-tick" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="13.5" rx="5" ry="6.5"/><circle cx="12" cy="5.5" r="2"/><path d="M7.3 10 3 8M7 13.5H2.5M7.3 17 3.5 19.5M16.7 10 21 8M17 13.5h4.5M16.7 17l3.8 2.5"/></g></symbol>
     <symbol id="i-dog" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9c-1.5 0-2.5-1.5-2-4l3-1 2 3M19 9c1.5 0 2.5-1.5 2-4l-3-1-2 3"/><path d="M6 8.5C6 6 8.5 5 12 5s6 1 6 3.5V14a6 6 0 0 1-12 0V8.5Z"/><path d="M10.5 15.5h3l-1.5 1.5-1.5-1.5Z"/><path d="M9.5 11h.01M14.5 11h.01"/></g></symbol>
     <symbol id="i-cat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l3 4h8l3-4v9a7 7 0 0 1-14 0V4Z"/><path d="M9.5 12h.01M14.5 12h.01M11 15h2l-1 1-1-1ZM3 14h3M3 17l3-1M21 14h-3M21 17l-3-1"/></g></symbol>
+    <symbol id="i-house" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 20v-5a2.5 2.5 0 0 1 5 0v5"/></g></symbol>
+    <symbol id="i-soap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M10 9V6h4v3M12 6V3h3"/><circle cx="18" cy="4" r="1.2"/><circle cx="20.5" cy="7.5" r=".9"/></g></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5 20 18M8.5 16.5 20 6"/></g></symbol>
   </defs>
 </svg>
 
@@ -737,7 +772,7 @@
     <span class="status" id="status"><i></i><span>Seg a sáb 7h30–17h30</span></span>
     <div class="tb-r">
       <a class="tb-hide" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Av. Copacabana, 1407 · Floresta · Cruzeiro do Sul/AC</a>
-      <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>68 9 9986 8237</a>
+      <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>(68) 99986 - 8237</a>
     </div>
   </div>
 </div>
@@ -815,8 +850,8 @@
     </a>
     <div class="perk rv p-rosa">
       <span class="badge"><svg class="ic"><use href="#i-card"/></svg></span>
-      <h3>Cartão e Aproximação</h3>
-      <p class="pay"><span>Crédito</span><span>Débito</span><span>Aproximação</span></p>
+      <h3>Cartão, Pix e Dinheiro</h3>
+      <p class="pay"><span>Crédito</span><span>Débito</span><span>Pix</span><span>Dinheiro</span></p>
       <svg class="wm" aria-hidden="true"><use href="#i-card"/></svg>
     </div>
     <a class="perk rv p-lar" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener">
@@ -829,14 +864,14 @@
   </div>
 </section>
 
-<div class="rb-wrap"><div class="ribbon-band rb-lima" aria-label="Frases do Pet Shop TradiCão"><div class="rb-track"><div class="rb-row"><span>Nosso produto é ração, nosso forte é seu cão!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Os Profissionais que realmente tratam BEM do seu Amigão...!!!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A nossa MAIOR marca é o AMOR</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Levando FELICIDADE através dos Pets</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Seu pet protegido começa aqui!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Cachorro é TUDO de BOM!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></div><div class="rb-row" aria-hidden="true"><span>Nosso produto é ração, nosso forte é seu cão!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Os Profissionais que realmente tratam BEM do seu Amigão...!!!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A nossa MAIOR marca é o AMOR</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Levando FELICIDADE através dos Pets</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Seu pet protegido começa aqui!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Cachorro é TUDO de BOM!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></div></div></div></div>
+<div class="frases-band fb-lima"><div class="paws"></div><div class="wrap"><span class="fs">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</span><span class="fs">Os Profissionais que realmente tratam BEM do seu AMIGÃO... !!!</span><span class="fs">A nossa MAIOR marca é o AMOR</span></div></div>
 
 <section class="sec" id="produtos">
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="eyebrow">Produtos</span>
       <h2>Tudo para a saúde do seu <span class="hl">cão e gato</span></h2>
-      <p><b class="frase">Nosso produto é ração, nosso forte é seu cão!</b> Vacinas e medicamentos também: consulte preços e disponibilidade pelo WhatsApp.</p>
+      <p><b class="frase">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</b> Vacinas e medicamentos também: consulte preços e disponibilidade pelo WhatsApp.</p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
@@ -856,11 +891,24 @@
         <div class="body"><h3>Vermífugos</h3><p>Vermífugos para cães e gatos, filhotes e adultos. Pergunte qual é o ideal para o seu pet.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
     </div>
-    <div class="extras rv">
-      <span><svg class="ic"><use href="#i-bone"/></svg>Petiscos</span>
-      <span><svg class="ic"><use href="#i-paw"/></svg>Brinquedos</span>
-      <span><svg class="ic"><use href="#i-collar"/></svg>Coleiras e Acessórios</span>
-      <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia Veterinária</span>
+    <div class="aqui rv">
+      <div class="aqui-head">
+        <span class="eyebrow">Aqui você encontra</span>
+        <h3>Tudo para o seu pet <span>num lugar só</span></h3>
+        <p class="aqui-tag">Tra-di-Cão: “Os Profissionais que realmente tratam <b>BEM</b> do seu <b>AMIGÃO</b>... !!!”</p>
+        <a class="btn btn-wa js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão e quero saber se vocês têm um produto."><svg class="ic"><use href="#i-wa"/></svg>Perguntar se tem</a>
+      </div>
+      <ul class="aqui-list">
+        <li><span class="ai"><svg class="ic"><use href="#i-bowl"/></svg></span>Rações Nacionais e Importadas</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-syringe"/></svg></span>Vacinas Nacionais e Importadas</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-scissors"/></svg></span>Banho, Tosa &amp; Estética Animal</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-pill"/></svg></span>Farmácia Veterinária</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-collar"/></svg></span>Acessórios</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-house"/></svg></span>Casinhas</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-soap"/></svg></span>Produtos de Higienização Canina e Felina</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-bag"/></svg></span>Produtos Pets em Geral</li>
+        <li><span class="ai"><svg class="ic"><use href="#i-van"/></svg></span>Pet Delivery: Leva e Traz dos Animais, Táxi Cão e Uber Dog</li>
+      </ul>
     </div>
     <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Royal Canin · Pedigree · Whiskas · Quartz · Billy Dog · Billy Cat · DaiPet · NexGard Spectra · Simparic · Vanguard Plus · MSD Saúde Animal · Vetnil · Bio Care</p></div>
   </div>
@@ -926,7 +974,7 @@
   <div class="paws paws-dark"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv">
-      <span class="eyebrow">Nosso carro-chefe</span>
+      <span class="eyebrow">Rações Para Cães e Gatos</span>
       <h2>Rações <span class="hl">Nutridani</span> Alimentos</h2>
       <p>Toda a linha Quartz, Billy Dog e Billy Cat para o seu cão e o seu gato. Peça pelo WhatsApp e receba em casa.</p>
     </div>
@@ -1033,12 +1081,12 @@
         <ul class="amen">
           <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>coberto e gratuito</small></span></li>
           <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>entrada e estacionamento</small></span></li>
-          <li><svg class="ic"><use href="#i-card"/></svg><span>Cartão<small>crédito, débito e aproximação</small></span></li>
+          <li><svg class="ic"><use href="#i-card"/></svg><span>Pagamento<small>todos os cartões de crédito e débito, Pix e dinheiro</small></span></li>
           <li><svg class="ic"><use href="#i-bag"/></svg><span>Compre como preferir<small>na loja, retirada ou entrega</small></span></li>
         </ul>
         <div class="btns">
           <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
-          <a class="btn btn-wa btn-sm js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>68 9 9986 8237</a>
+          <a class="btn btn-wa btn-sm js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>(68) 99986 - 8237</a>
         </div>
       </div>
     </div>
@@ -1110,7 +1158,7 @@
   <div class="wrap">
     <svg class="heart-big rv" aria-hidden="true"><use href="#i-heart"/></svg>
     <p class="amor-q rv">“Nós cuidamos do amor de alguém que também é <span>nosso amor</span>”</p>
-    <p class="amor-sub rv"><b>Tradi-Cão:</b> Os Profissionais que realmente tratam <b>BEM</b> do seu Amigão...!!!</p>
+    <p class="amor-sub rv"><b>Tradi-Cão:</b> Os Profissionais que realmente tratam <b>BEM</b> do seu <b>AMIGÃO</b>... !!!</p>
   </div>
 </section>
 
@@ -1144,7 +1192,7 @@
     <div class="sec-head center rv" style="max-width:900px;margin-bottom:0">
       <span class="eyebrow">Conheça nosso</span>
       <h2 class="lt" aria-label="Leva e Traz"><span class="l">Leva</span><span class="e">&amp;</span><span class="t">Traz</span></h2>
-      <div class="tags-taxi">Táxi Dog · Uber Dog · Pet Delivery</div>
+      <div class="tags-taxi">Pet Delivery · Táxi Cão · Uber Dog</div>
     </div>
     <div class="van-stage rv">
       <img class="van" src="img/van-leva-traz.jpg" alt="Van do Leva &amp; Traz da TradiCão, roxa e verde, com cachorros na lateral" loading="lazy" width="1170" height="432">
@@ -1162,7 +1210,7 @@
   </div>
 </section>
 
-<div class="rb-wrap"><div class="ribbon-band rb-rosa" aria-label="Frases do Pet Shop TradiCão"><div class="rb-track"><div class="rb-row"><span>Nós cuidamos do amor de alguém que também é nosso amor</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Quem AMA, cuida e VACINA no tempo certo</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A PREVENÇÃO sai mais BARATO que o TRATAMENTO</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Os Profissionais que realmente tratam BEM do seu Amigão...!!!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A nossa MAIOR marca é o AMOR</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Levando FELICIDADE através dos Pets</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></div><div class="rb-row" aria-hidden="true"><span>Nós cuidamos do amor de alguém que também é nosso amor</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Quem AMA, cuida e VACINA no tempo certo</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A PREVENÇÃO sai mais BARATO que o TRATAMENTO</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Os Profissionais que realmente tratam BEM do seu Amigão...!!!</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>A nossa MAIOR marca é o AMOR</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg><span>Levando FELICIDADE através dos Pets</span><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></div></div></div></div>
+<div class="frases-band fb-rosa"><div class="paws"></div><div class="wrap"><span class="fs">Nós cuidamos do amor de alguém que também é nosso amor</span><span class="fs">Quem AMA, cuida e VACINA no tempo certo</span><span class="fs">A PREVENÇÃO sai mais BARATO que o TRATAMENTO</span></div></div>
 
 <section class="final">
   <div class="paws"></div>
@@ -1171,7 +1219,7 @@
     <h2><small>Entre em contato e faça seu pedido!</small><span class="zap"><svg class="ic"><use href="#i-wa"/></svg>CHAMA NO ZAP<svg class="ic"><use href="#i-wa"/></svg></span></h2>
     <p><b class="frase">Levando FELICIDADE através dos Pets.</b> Ração, vacinas, medicamentos, Banho e Tosa ou Leva &amp; Traz: é só mandar uma mensagem.</p>
     <a class="btn btn-lima js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão e quero fazer um pedido."><svg class="ic"><use href="#i-wa"/></svg>Chamar no WhatsApp</a><br>
-    <a class="phone js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg><span>68 9 9986 8237</span><svg class="ic"><use href="#i-wa"/></svg></a>
+    <a class="phone js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg><span>(68) 99986 - 8237</span><svg class="ic"><use href="#i-wa"/></svg></a>
   </div>
 </section>
 
@@ -1186,13 +1234,13 @@
       </div>
       <div>
         <h4>Contato</h4>
-        <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">WhatsApp 68 9 9986 8237</a>
-        <a class="phone-sp" href="tel:+556833221364">Fixo 68 3322 1364</a>
+        <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">Celular e WhatsApp (68) 99986 - 8237</a>
+        <a class="phone-sp" href="tel:+556833221364">Fixo (68) 3322 - 1364</a>
         <a href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener">Instagram</a>
       </div>
       <div>
         <h4>Endereço</h4>
-        <p style="margin:0">Av. Copacabana, Nº 1407<br>Bairro Floresta · Cruzeiro do Sul/AC<br>Acima do PAN, final da ladeira do Bode</p>
+        <p style="margin:0">Av. Copacabana, Nº 1407<br>Bairro Floresta<br>Cruzeiro do Sul - CZS - Acre - AC<br>Acima do PAN, final da ladeira do Bode</p>
       </div>
       <div>
         <h4>Navegue</h4>
@@ -1203,7 +1251,7 @@
       </div>
     </div>
     <div class="bottom">
-      <span>© <span id="ano">2026</span> Pet Shop &amp; Banho e Tosa TradiCão</span>
+      <span>© <span id="ano">2026</span> Pet Shop &amp; Banho e Tosa TradiCão · Cruzeiro do Sul - CZS - Acre - AC</span>
       <span>Site por <a href="https://workbenchdev.com" target="_blank" rel="noopener" style="display:inline;color:#e9dcf3">workbenchdev.com</a></span>
     </div>
   </div>

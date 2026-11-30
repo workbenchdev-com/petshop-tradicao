@@ -119,3 +119,10 @@ Fundo: padrão de patinhas e ossinhos bem mais cheio, com tamanhos variados; bol
 
 ## Versão 8 (30/11/2026)
 Bolhas numa camada única que cobre a página inteira (fixa na tela), em vez de uma por seção: não ficam mais cortadas na divisa das seções. 40 bolhas no computador e 22 no celular.
+
+## Versão 9: texto oficial do cliente (30/11/2026)
+- Frases com a grafia exata dele: "Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO" e Tra-di-Cão: "Os Profissionais que realmente tratam BEM do seu AMIGÃO... !!!".
+- Bloco "Aqui você encontra" em Produtos com a lista dele: rações e vacinas nacionais e importadas, Banho, Tosa & Estética Animal, Farmácia Veterinária, Acessórios, Casinhas, Higienização canina e felina, Produtos Pets em Geral e Pet Delivery (Leva e Traz, Táxi Cão, Uber Dog).
+- Pagamento: todos os cartões de crédito e débito, Pix e dinheiro.
+- Telefone no formato que ele escreveu: (68) 99986 - 8237. Cidade no rodapé: Cruzeiro do Sul - CZS - Acre - AC.
+- As faixas rolando viraram frases fixas em "adesivos". O cliente ainda vai dizer onde prefere as frases.
