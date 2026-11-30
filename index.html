@@ -427,9 +427,7 @@
   .familias { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 860px; margin: 0 auto 50px; }
   .familias .bn { aspect-ratio: 1; }
   .fachada { margin: 0 0 26px; position: relative; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--sombra-lg); }
-  .fachada img { width: 100%; }
-  .fachada figcaption { position: absolute; left: 18px; bottom: 18px; display: inline-flex; align-items: center; gap: 8px; background: #fff; color: var(--roxo-800); font-weight: 800; padding: 10px 16px; border-radius: 999px; box-shadow: var(--sombra-lg); }
-  .fachada figcaption .ic { color: var(--magenta); width: 20px; height: 20px; }
+  .fachada img { width: 100%; display: block; }
   .tel { display: flex; align-items: center; gap: 8px; font-weight: 700; margin: -6px 0 0; }
   .tel .ic { color: var(--magenta); width: 20px; height: 20px; }
   .tel a { color: var(--roxo); letter-spacing: .06em; }
@@ -441,8 +439,7 @@
   @media (max-width: 600px) {
     .familias { grid-template-columns: 1fr; }
     .banners { gap: 10px; }
-    .fachada figcaption { left: 10px; bottom: 10px; font-size: .82rem; padding: 7px 12px; }
-    .lb-close { top: 8px; right: 8px; }
+      .lb-close { top: 8px; right: 8px; }
   }
 
 
@@ -956,8 +953,7 @@
       <p>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</p>
     </div>
     <figure class="fachada rv">
-      <img src="img/fachada.jpg" alt="Fachada do Pet Shop &amp; Banho e Tosa TradiCão, com o letreiro em forma de coleira" loading="lazy" width="1300" height="643">
-      <figcaption><svg class="ic"><use href="#i-pin"/></svg>Procure a coleira vermelha: é aqui!</figcaption>
+      <img src="img/fachada.jpg" alt="Fachada do Pet Shop &amp; Banho e Tosa TradiCão, com o letreiro em forma de coleira" loading="lazy" width="1300" height="632">
     </figure>
     <div class="grid">
       <div class="card hours-card rv">
