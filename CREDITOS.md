@@ -57,7 +57,7 @@ Roxo, magenta e verde-limão do selo e da van; laranja e amarelo do "Leva & Traz
 ## Pendências da versão 2
 1. ~~Banners do cliente~~: recebidos em 30/11 (ver Versão 3).
 2. Fotos de cada pacote da Nutridani: ainda sem foto por item; as artes "Toda família Quartz/Billy Dog" cobrem a seção.
-3. E-mail petshoptradicaoczsac@hotmail.com: o cliente mandou como "domínio". Usar no cadastro do Registro.br (contato de cobrança); confirmar se também deve aparecer no site.
+3. ~~E-mail~~: era o nome do domínio. O cliente quer o domínio **petshoptradicaoczsac.com.br** e só o WhatsApp no site (sem e-mail). Dados do titular recebidos por WhatsApp, fora do repositório.
 4. História da empresa e fotos reais: ficam para depois, a pedido do cliente.
 
 ## Versão 3: artes enviadas pelo cliente (30/11/2026)
@@ -78,3 +78,14 @@ Também entrou:
 - Telefone fixo (68) 3322-1364, que aparece no letreiro da fachada.
 
 Atenção: o banner de vacinas mostra "a partir de R$ 39,99". Confirmar com o cliente se o preço vale.
+
+## Versão 4 (30/11/2026)
+- Barra de rolagem nas cores do site, para o canto direito do cabeçalho não ficar branco.
+- Foto nova da Quartz Hard Training (fundo transparente), enviada pelo cliente: img/racao-quartz-hd.webp.
+- Logos Quartz, Billy Dog e Billy Cat convertidos dos PDFs do cliente para SVG (img/logo-*.svg), usados nos cards de ração.
+- Cards de ração refeitos: logo da marca, fase (Adulto/Filhote/Sênior/Castrado) e botão "Consultar preço" com a ração na mensagem do WhatsApp.
+- Avaliações com trechos reais e positivos do Google: "Meu lugar favorito pra comprar ração pra meus animais" (Fátima T., 5 estrelas) e dois trechos do resumo do Google (autor não exibido sem login). No terceiro, corrigi "pra cuida" para "pra cuidar". 73 avaliações de 5 estrelas, conferido no Google em 30/11/2026.
+
+## Domínio
+- petshoptradicaoczsac.com.br: livre no Registro.br em 30/11/2026 (RDAP 404). Registrar em nome da empresa (CNPJ), com o WhatsApp do cliente como contato.
+- Depois do registro: apontar o DNS para a Vercel, adicionar o domínio no projeto petshop-tradicao e trocar canonical/og:url no index.html.
