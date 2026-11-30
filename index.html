@@ -144,12 +144,28 @@
   /* Faixa de diferenciais */
   .perks { position: relative; z-index: 3; margin-top: -86px; }
   .perks .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .perk { background: #fff; border-radius: var(--r); padding: 22px; box-shadow: var(--sombra); border: 1px solid var(--linha); display: flex; gap: 14px; align-items: flex-start; transition: transform .3s var(--ease), box-shadow .3s; }
-  .perk:hover { transform: translateY(-4px); box-shadow: var(--sombra-lg); }
-  .perk .badge { width: 50px; height: 50px; border-radius: 16px; display: grid; place-items: center; flex: none; }
-  .perk .badge .ic { width: 26px; height: 26px; }
-  .perk h3 { font-size: 1.12rem; color: var(--roxo-800); margin-bottom: 4px; }
-  .perk p { font-size: .93rem; color: var(--muted); line-height: 1.45; }
+  .perk { --tx: #fff; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 6px; padding: 22px 22px 20px; border-radius: 26px; color: var(--tx); text-decoration: none; background: linear-gradient(150deg, var(--c1), var(--c2)); border: 3px solid #fff; box-shadow: 6px 8px 0 color-mix(in srgb, var(--c2) 35%, transparent), 0 20px 40px -20px rgba(30,6,48,.5); transition: transform .35s var(--ease), box-shadow .35s; }
+  .perk:nth-child(odd) { transform: rotate(-1.2deg); }
+  .perk:nth-child(even) { transform: rotate(1.2deg); }
+  .perk:hover { transform: rotate(0) translateY(-6px); box-shadow: 8px 12px 0 color-mix(in srgb, var(--c2) 45%, transparent), 0 28px 50px -20px rgba(30,6,48,.6); }
+  .perk .badge { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--c2); box-shadow: 0 8px 16px -6px rgba(0,0,0,.35); margin-bottom: 6px; transition: transform .4s var(--ease); }
+  .perk:hover .badge { transform: rotate(-12deg) scale(1.08); }
+  .perk .badge .ic { width: 28px; height: 28px; }
+  .perk h3 { font-size: 1.32rem; color: var(--tx); position: relative; }
+  .perk p { font-size: .95rem; line-height: 1.4; color: var(--tx); opacity: .92; position: relative; font-weight: 600; }
+  .perk .go { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: .92rem; position: relative; }
+  .perk .go .ic { width: 16px; height: 16px; transition: transform .25s var(--ease); }
+  .perk:hover .go .ic { transform: translateX(4px); }
+  .perk .pay { display: flex; flex-wrap: wrap; gap: 6px; opacity: 1; margin-top: 2px; }
+  .perk .pay span { background: rgba(255,255,255,.22); border: 1px solid rgba(255,255,255,.4); padding: 5px 10px; border-radius: 999px; font-size: .82rem; font-weight: 800; }
+  .perk .wm { position: absolute; right: -18px; bottom: -22px; width: 120px; height: 120px; color: #fff; opacity: .16; transform: rotate(-14deg); transition: transform .5s var(--ease); pointer-events: none; }
+  .perk:hover .wm { transform: rotate(0) scale(1.08); }
+  .p-lima { --c1: #a8dc4f; --c2: #6aa62a; --tx: #1f3a06; }
+  .p-lima .wm { color: #1f3a06; opacity: .1; }
+  .p-roxo { --c1: #7a2aa6; --c2: #3a0f52; }
+  .p-rosa { --c1: #d9389f; --c2: #941a75; }
+  .p-lar { --c1: #ffb43d; --c2: #e07a0f; --tx: #3d1f00; }
+  .p-lar .wm { color: #3d1f00; opacity: .1; }
   .b-lima { background: var(--lima-100); color: var(--lima-800); }
   .b-roxo { background: var(--roxo-100); color: var(--roxo); }
   .b-rosa { background: var(--rosa-100); color: var(--magenta); }
@@ -517,7 +533,16 @@
   }
   @media (max-width: 600px) {
     body { font-size: 16px; }
-    .services, .perks .grid { grid-template-columns: 1fr; }
+    .services { grid-template-columns: 1fr; }
+    .perks .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .perk { padding: 16px 14px; border-radius: 20px; }
+    .perk .badge { width: 44px; height: 44px; }
+    .perk .badge .ic { width: 22px; height: 22px; }
+    .perk h3 { font-size: 1.05rem; }
+    .perk p { font-size: .82rem; }
+    .perk .go { font-size: .8rem; }
+    .perk .pay span { font-size: .7rem; padding: 4px 7px; }
+    .perk .wm { width: 86px; height: 86px; }
     .perks { margin-top: -70px; }
     .cats, .amen, .row { grid-template-columns: 1fr; }
     .quartz { grid-template-columns: 1fr; padding: 28px 24px; }
@@ -641,10 +666,33 @@
 
 <section class="perks" aria-label="Diferenciais">
   <div class="wrap grid">
-    <div class="perk rv"><span class="badge b-lima"><svg class="ic"><use href="#i-bag"/></svg></span><div><h3>Disk Ração</h3><p>Mande o pedido no WhatsApp e receba em casa ou retire na loja.</p></div></div>
-    <div class="perk rv"><span class="badge b-roxo"><svg class="ic"><use href="#i-park"/></svg></span><div><h3>Estacionamento Grátis</h3><p>Coberto, no local, com entrada acessível.</p></div></div>
-    <div class="perk rv"><span class="badge b-rosa"><svg class="ic"><use href="#i-card"/></svg></span><div><h3>Cartão e Aproximação</h3><p>Crédito, débito e pagamento por aproximação.</p></div></div>
-    <div class="perk rv"><span class="badge b-lar"><svg class="ic"><use href="#i-pin"/></svg></span><div><h3>Fácil de Chegar</h3><p>No final da ladeira do Bode, acima do PAN.</p></div></div>
+    <a class="perk rv js-wa p-lima" href="#" data-msg="Olá! Vim pelo site e quero fazer um pedido de ração (Disk Ração).">
+      <span class="badge"><svg class="ic"><use href="#i-bag"/></svg></span>
+      <h3>Disk Ração</h3>
+      <p>Peça pelo WhatsApp e receba em casa ou retire na loja.</p>
+      <span class="go">Pedir agora <svg class="ic"><use href="#i-arrow"/></svg></span>
+      <svg class="wm" aria-hidden="true"><use href="#i-bowl"/></svg>
+    </a>
+    <a class="perk rv p-roxo" href="#onde">
+      <span class="badge"><svg class="ic"><use href="#i-park"/></svg></span>
+      <h3>Estacionamento Grátis</h3>
+      <p>Coberto, no local, com entrada acessível.</p>
+      <span class="go">Ver a fachada <svg class="ic"><use href="#i-arrow"/></svg></span>
+      <svg class="wm" aria-hidden="true"><use href="#i-park"/></svg>
+    </a>
+    <div class="perk rv p-rosa">
+      <span class="badge"><svg class="ic"><use href="#i-card"/></svg></span>
+      <h3>Cartão e Aproximação</h3>
+      <p class="pay"><span>Crédito</span><span>Débito</span><span>Aproximação</span></p>
+      <svg class="wm" aria-hidden="true"><use href="#i-card"/></svg>
+    </div>
+    <a class="perk rv p-lar" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener">
+      <span class="badge"><svg class="ic"><use href="#i-pin"/></svg></span>
+      <h3>Fácil de Chegar</h3>
+      <p>No final da ladeira do Bode, acima do PAN.</p>
+      <span class="go">Como chegar <svg class="ic"><use href="#i-arrow"/></svg></span>
+      <svg class="wm" aria-hidden="true"><use href="#i-pin"/></svg>
+    </a>
   </div>
 </section>
 
