@@ -102,3 +102,17 @@ Atenção: o banner de vacinas mostra "a partir de R$ 39,99". Confirmar com o cl
 
 ## Horário (confirmado pelo cliente em 30/11/2026)
 Segunda a sábado, 7h30 às 17h30. Domingo fechado.
+
+## Versão 7: frases do cliente e fundo (30/11/2026)
+Frases usadas (do áudio, das artes e do letreiro da fachada):
+- "Nosso produto é ração, nosso forte é seu cão!" (áudio)
+- "Tradi-Cão: Os Profissionais que realmente tratam BEM do seu Amigão...!!!" (letreiro da fachada)
+- "Nós cuidamos do amor de alguém que também é nosso amor" (áudio)
+- "A nossa MAIOR marca é o AMOR" e "Levando FELICIDADE através dos Pets" (arte)
+- "A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados!!!" (arte)
+- "Agende com antecedência um Banho de Excelência para seu CãoPanheiro!" (arte)
+- "O Lugar Ideal para o seu Pet é Aqui!" (arte)
+- "Quem AMA, cuida e VACINA no tempo certo", "A PREVENÇÃO sai mais BARATO que o TRATAMENTO", "Seu pet protegido começa aqui!", "Cachorro é TUDO de BOM!" (artes)
+
+Onde aparecem: duas faixas rolando (antes de Produtos e antes do Chama no Zap), uma seção de destaque roxa antes de Serviços e o subtítulo de cada seção.
+Fundo: padrão de patinhas e ossinhos bem mais cheio, com tamanhos variados; bolhas pequenas, médias e grandes que sobem e se dissolvem, também nas seções claras de Rações e Saúde em Dia.
