@@ -146,15 +146,17 @@
   .float-tag { position: absolute; display: flex; align-items: center; gap: 10px; background: #fff; color: var(--roxo-800); padding: 10px 16px 10px 10px; border-radius: 999px; font-weight: 800; font-size: .95rem; box-shadow: var(--sombra-lg); white-space: nowrap; animation: bob 6s ease-in-out infinite; }
   .float-tag .dot { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: #fff; }
   .float-tag .dot .ic { width: 20px; height: 20px; }
-  .ft1 { top: 3%; right: -2%; animation-delay: -1s; }
+  .float-tag { animation-name: floaty; transform: rotate(var(--r, 0deg)); z-index: 2; }
+  @keyframes floaty { 0%, 100% { transform: rotate(var(--r, 0deg)) translateY(0); } 50% { transform: rotate(calc(var(--r, 0deg) * -.6)) translateY(-9px); } }
+  .ft1 { top: -2%; left: 12%; --r: -7deg; animation-delay: -1s; }
   .ft1 .dot { background: var(--laranja); }
-  .ft2 { top: 22%; right: -5%; animation-delay: -4s; }
+  .ft2 { top: 10%; right: -5%; --r: 6deg; animation-delay: -4s; }
   .ft2 .dot { background: var(--roxo); }
-  .ft3 { top: 43%; right: -6%; animation-delay: -3s; }
+  .ft3 { top: 42%; left: -7%; --r: -5deg; animation-delay: -3s; }
   .ft3 .dot { background: #1660b8; }
-  .ft4 { top: 64%; right: -5%; animation-delay: -2s; }
+  .ft4 { top: 58%; right: -7%; --r: 4deg; animation-delay: -2s; }
   .ft4 .dot { background: var(--magenta); }
-  .ft5 { bottom: 4%; right: 6%; animation-delay: -5s; }
+  .ft5 { bottom: -3%; left: 44%; --r: -4deg; animation-delay: -5s; }
   .ft5 .dot { background: var(--lima-600); }
   .hero .wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 90px; color: #fff; }
 
@@ -685,7 +687,7 @@
     .burger { display: block; }
     .hero .wrap { grid-template-columns: 1fr; text-align: left; }
     .hero-art { max-width: 400px; margin-top: 10px; }
-    .ft2 { right: -4%; } .ft3 { right: -6%; } .ft4 { right: -6%; }
+    .ft3 { left: -3%; } .ft4 { right: -3%; }
     .banho .wrap, .loja .wrap, .agenda .wrap, .visit .grid, .reviews { grid-template-columns: 1fr; }
     .banho-art { max-width: 520px; margin: 0 auto 40px; }
     .steps { grid-template-columns: 1fr; gap: 30px; }
@@ -710,7 +712,7 @@
     .hero .ctas .btn { width: 100%; }
     .proof .sep { display: none; }
     .float-tag { font-size: .74rem; padding: 6px 10px 6px 6px; gap: 7px; }
-    .ft1 { right: 0; } .ft2 { right: -2%; } .ft3 { right: -3%; } .ft4 { right: -3%; } .ft5 { right: 4%; bottom: 2%; }
+    .ft1 { left: 6%; top: -1%; } .ft2 { right: -1%; } .ft3 { left: -2%; } .ft4 { right: -2%; } .ft5 { left: 40%; bottom: -2%; }
     .topbar { font-size: .76rem; }
     .topbar .wrap { gap: 10px; }
     .topbar .phone-sp { letter-spacing: .05em; white-space: nowrap; }

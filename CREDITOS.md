@@ -129,3 +129,6 @@ Bolhas numa camada única que cobre a página inteira (fixa na tela), em vez de 
 
 ## Versão 10 (30/11/2026)
 Bolhas passam por baixo de textos, imagens, cards e botões, e por cima do fundo das seções.
+
+## Versão 11 (30/11/2026)
+Etiquetas do topo espalhadas em volta da foto (em cima, nos dois lados e embaixo), cada uma levemente inclinada e balançando.
