@@ -721,6 +721,19 @@
     .fb-rosa .vc:last-child { grid-column: 1 / -1; }
   }
 
+
+  /* Bloco único: Leva & Traz + Chama no Zap + rodapé, com um só fundo */
+  .fim { position: relative; overflow: hidden; color: #fff; background:
+      radial-gradient(1000px 520px at 50% 0%, rgba(80, 120, 230, .45), transparent 70%),
+      radial-gradient(900px 600px at 50% 62%, rgba(214, 60, 160, .28), transparent 70%),
+      linear-gradient(180deg, #1a3c93 0%, #16306f 16%, #1a1d5c 30%, #3a1566 42%, #6a1f82 54%, #862684 62%, #6a2490 72%, #3a2a7c 84%, #1a1c52 94%, #120f36 100%); }
+  .fim > .paws { opacity: .09; }
+  .fim .taxi, .fim .final, .fim footer { background: transparent; position: relative; }
+  .fim .taxi { padding-bottom: clamp(40px, 5vw, 64px); }
+  .fim .final { padding-top: clamp(40px, 5vw, 70px); }
+  .fim footer { border-top: 1px solid rgba(255, 255, 255, .12); }
+  .fim > section > .wrap, .fim > footer > .wrap { position: relative; z-index: 2; }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -1230,8 +1243,11 @@
   </div>
 </section>
 
+</main>
+
+<div class="fim">
+<div class="paws"></div>
 <section class="sec taxi" id="leva-traz">
-  <div class="paws"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv" style="max-width:900px;margin-bottom:0">
       <span class="eyebrow">Conheça nosso</span>
@@ -1256,7 +1272,6 @@
 
 
 <section class="final">
-  <div class="paws"></div>
   <div class="wrap" style="position:relative">
     <img class="seal" src="img/logo-tradicao.png" alt="" width="512" height="512" loading="lazy">
     <h2><small>Entre em contato e faça seu pedido!</small><span class="zap"><svg class="ic"><use href="#i-wa"/></svg>CHAMA NO ZAP<svg class="ic"><use href="#i-wa"/></svg></span></h2>
@@ -1265,8 +1280,6 @@
     <a class="phone js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg><span>(68) 99986 - 8237</span><svg class="ic"><use href="#i-wa"/></svg></a>
   </div>
 </section>
-
-</main>
 
 <footer>
   <div class="wrap">
@@ -1299,6 +1312,7 @@
     </div>
   </div>
 </footer>
+</div>
 
 <dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
   <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>

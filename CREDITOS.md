@@ -155,3 +155,6 @@ Balões do topo redesenhados pelas referências do cliente: card branco com bord
 
 ## Versão 18 (30/11/2026)
 Removida a faixa rosa de cards (Feito com Amor, Vacina no Tempo Certo, Prevenção). Fundo do "Chama no Zap" com degradê suave roxo, rosa e azul escuro.
+
+## Versão 19 (30/11/2026)
+Leva & Traz, Chama no Zap e rodapé juntos num bloco único (div.fim) com um só fundo em degradê (azul, roxo, rosa, azul escuro) e um só padrão de patinhas: sem emenda entre as seções.
