@@ -132,3 +132,8 @@ Bolhas passam por baixo de textos, imagens, cards e botões, e por cima do fundo
 
 ## Versão 11 (30/11/2026)
 Etiquetas do topo espalhadas em volta da foto (em cima, nos dois lados e embaixo), cada uma levemente inclinada e balançando.
+
+## Versão 12 (30/11/2026)
+- Removidas as marcas que a loja não trabalha: Bravecto, Frontline, Royal Canin e Pedigree.
+- Frase nova do cliente: "Temos o MAIOR MIX de Produtos do Estado: Custo X Benefício" (título de "Aqui você encontra", faixa de frases e texto do topo).
+- Atenção: as artes de carrapaticidas do cliente (img/banner-carrapaticidas*.jpg) ainda mostram caixas de Bravecto e Frontline no desenho.
