@@ -397,6 +397,38 @@
     .feedlist small { font-size: .78rem; line-height: 1.3; }
   }
 
+
+  /* Ajustes v3: artes do cliente */
+  .brands { margin: 26px auto 0; max-width: 900px; text-align: center; }
+  .brands small { display: block; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .75rem; color: var(--muted); margin-bottom: 6px; }
+  .brands p { font: 600 1.05rem/1.7 var(--f-tit); color: var(--roxo-800); }
+  .destaques { background: linear-gradient(180deg, #fff, var(--rosa-100)); overflow: hidden; }
+  .banners { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .bn { padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 20px; overflow: hidden; box-shadow: var(--sombra); display: block; transition: transform .35s var(--ease), box-shadow .35s; }
+  .bn:hover { transform: translateY(-6px) rotate(-.5deg); box-shadow: var(--sombra-lg); }
+  .bn img { width: 100%; height: 100%; object-fit: cover; }
+  .banners .bn { aspect-ratio: 2 / 3; }
+  .familias { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 860px; margin: 0 auto 50px; }
+  .familias .bn { aspect-ratio: 1; }
+  .fachada { margin: 0 0 26px; position: relative; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--sombra-lg); }
+  .fachada img { width: 100%; }
+  .fachada figcaption { position: absolute; left: 18px; bottom: 18px; display: inline-flex; align-items: center; gap: 8px; background: #fff; color: var(--roxo-800); font-weight: 800; padding: 10px 16px; border-radius: 999px; box-shadow: var(--sombra-lg); }
+  .fachada figcaption .ic { color: var(--magenta); width: 20px; height: 20px; }
+  .tel { display: flex; align-items: center; gap: 8px; font-weight: 700; margin: -6px 0 0; }
+  .tel .ic { color: var(--magenta); width: 20px; height: 20px; }
+  .tel a { color: var(--roxo); letter-spacing: .06em; }
+  .lightbox { border: 0; padding: 0; background: transparent; max-width: min(92vw, 720px); max-height: 92vh; overflow: visible; }
+  .lightbox::backdrop { background: rgba(30, 6, 48, .82); backdrop-filter: blur(4px); }
+  .lightbox img { max-height: 88vh; width: auto; max-width: 100%; border-radius: 18px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+  .lb-close { position: absolute; top: -16px; right: -16px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; color: var(--roxo-800); font: 700 1.6rem/1 var(--f-txt); cursor: pointer; box-shadow: var(--sombra-lg); }
+  @media (max-width: 900px) { .banners { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) {
+    .familias { grid-template-columns: 1fr; }
+    .banners { gap: 10px; }
+    .fachada figcaption { left: 10px; bottom: 10px; font-size: .82rem; padding: 7px 12px; }
+    .lb-close { top: 8px; right: 8px; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -504,6 +536,7 @@
     <nav class="menu" id="menu" aria-label="Menu principal">
       <a href="#produtos">Produtos</a>
       <a href="#racoes">Rações</a>
+      <a href="#destaques">Promoções</a>
       <a href="#onde">Onde Estamos</a>
       <a href="#avaliacoes">Avaliações</a>
       <a href="#servicos">Serviços</a>
@@ -574,7 +607,7 @@
         <div class="body"><h3>Vacinas</h3><p>Vacinas nacionais e importadas para viroses. A prevenção sai mais barato que o tratamento!</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre as vacinas e os valores.">Consultar vacinas <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="svc rv" style="--c: var(--magenta)">
-        <div class="pic pic-ic" style="--bg1:#b0228c;--bg2:#5d1c80"><svg class="big"><use href="#i-tick"/></svg><span class="tagline">Pulgas e carrapatos</span></div>
+        <div class="pic"><img src="img/banner-wellpet.jpg" alt="Carrapaticida WellPet para cães" loading="lazy" width="700" height="626" style="object-position: 50% 40%"></div>
         <div class="body"><h3>Antipulgas e Carrapaticidas</h3><p>Medicamentos contra pulgas e carrapatos para manter o seu pet protegido o ano todo.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre antipulgas e carrapaticidas.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="svc rv" style="--c: var(--laranja)">
@@ -586,7 +619,30 @@
       <span><svg class="ic"><use href="#i-bone"/></svg>Petiscos</span>
       <span><svg class="ic"><use href="#i-paw"/></svg>Brinquedos</span>
       <span><svg class="ic"><use href="#i-collar"/></svg>Coleiras e Acessórios</span>
-      <span><svg class="ic"><use href="#i-pill"/></svg>Medicamentos</span>
+      <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia Veterinária</span>
+    </div>
+    <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Royal Canin · Pedigree · Whiskas · Quartz · Billy Dog · Billy Cat · DaiPet · NexGard Spectra · Simparic · Vanguard Plus · MSD Saúde Animal · Vetnil · Bio Care</p></div>
+  </div>
+</section>
+
+
+<section class="sec destaques" id="destaques">
+  <div class="paws paws-dark"></div>
+  <div class="wrap" style="position:relative">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Destaques da Loja</span>
+      <h2>Proteção para o seu pet <span class="hl">o ano todo</span></h2>
+      <p>Carrapaticidas, antipulgas e vacinas com preço bom. Toque na imagem para ver maior.</p>
+    </div>
+    <div class="banners">
+      <button class="bn rv" data-full="img/banner-carrapaticidas.jpg" aria-label="Ampliar: os melhores carrapaticidas"><img src="img/banner-carrapaticidas.jpg" alt="Atenção: está com problemas com carrapatos? Os melhores carrapaticidas do mercado no Pet Shop TradiCão" loading="lazy" width="600" height="900"></button>
+      <button class="bn rv" data-full="img/banner-carrapaticidas-promo.jpg" aria-label="Ampliar: promoção de carrapaticidas"><img src="img/banner-carrapaticidas-promo.jpg" alt="Promoção: os melhores carrapaticidas do mercado você encontra aqui" loading="lazy" width="600" height="900"></button>
+      <button class="bn rv" data-full="img/banner-vacinas.jpg" aria-label="Ampliar: promoção de vacinas"><img src="img/banner-vacinas.jpg" alt="Promoção de vacinas contra viroses, raiva, gripe e giárdia" loading="lazy" width="600" height="900"></button>
+      <button class="bn rv" data-full="img/banner-5-motivos.jpg" aria-label="Ampliar: 5 motivos para vacinar seu pet"><img src="img/banner-5-motivos.jpg" alt="5 motivos para vacinar seu pet" loading="lazy" width="540" height="960"></button>
+    </div>
+    <div class="racoes-cta rv">
+      <p>Quer saber o preço ou a disponibilidade?</p>
+      <a class="btn btn-wa js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre carrapaticidas, antipulgas e vacinas."><svg class="ic"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -610,6 +666,11 @@
         <a class="btn btn-wa btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training."><svg class="ic"><use href="#i-wa"/></svg>Perguntar o preço</a>
       </div>
       <img src="img/racao-quartz.jpg" alt="Pacote da ração Quartz Hard Training" loading="lazy" width="380" height="560">
+    </div>
+
+    <div class="familias">
+      <button class="bn rv" data-full="img/banner-quartz-familia.jpg" aria-label="Ampliar: toda a família Quartz"><img src="img/banner-quartz-familia.jpg" alt="Toda família Quartz disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
+      <button class="bn rv" data-full="img/banner-billydog-familia.jpg" aria-label="Ampliar: toda a família Billy Dog"><img src="img/banner-billydog-familia.jpg" alt="Toda família Billy Dog disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
     </div>
 
     <div class="tabs rv" role="tablist" aria-label="Rações por espécie">
@@ -669,6 +730,10 @@
       <h2>Venha visitar o <span class="hl">Pet Shop TradiCão</span></h2>
       <p>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</p>
     </div>
+    <figure class="fachada rv">
+      <img src="img/fachada.jpg" alt="Fachada do Pet Shop &amp; Banho e Tosa TradiCão, com o letreiro em forma de coleira" loading="lazy" width="1300" height="643">
+      <figcaption><svg class="ic"><use href="#i-pin"/></svg>Procure a coleira vermelha: é aqui!</figcaption>
+    </figure>
     <div class="grid">
       <div class="card hours-card rv">
         <h3><svg class="ic"><use href="#i-clock"/></svg>Horário de Funcionamento</h3>
@@ -688,6 +753,7 @@
           <h3><svg class="ic"><use href="#i-pin"/></svg>Endereço</h3>
           <p class="addr">Av. Copacabana, Nº 1407 · Bairro Floresta<small>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo · Cruzeiro do Sul/AC</small></p>
         </div>
+        <p class="tel"><svg class="ic"><use href="#i-phone"/></svg>Telefone fixo: <a href="tel:+556833221364">(68) 3322-1364</a></p>
         <ul class="amen">
           <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>coberto e gratuito</small></span></li>
           <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>entrada e estacionamento</small></span></li>
@@ -714,10 +780,10 @@
       <p>Ofertas, lançamentos e os pets mais fofos de Cruzeiro do Sul. Siga a gente pra não perder nada.</p>
     </div>
     <div class="feed">
-      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-quartz.jpg" alt="Post: lançamento da ração Quartz Hard Training" loading="lazy" width="640" height="756"></a>
+      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-felicidade.jpg" alt="Post: levando felicidade através dos pets" loading="lazy" width="640" height="640"></a>
+      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-saude.jpg" alt="Post: a saúde do seu pet e da sua família começa pelos cuidados" loading="lazy" width="640" height="640"></a>
+      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-siga.jpg" alt="Post: siga-nos no Instagram" loading="lazy" width="640" height="640"></a>
       <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-zap.jpg" alt="Post: Chama no Zap Pet Shop TradiCão" loading="lazy" width="640" height="640"></a>
-      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-banho.jpg" alt="Post: Aqui tem Banho e Tosa de qualidade" loading="lazy" width="640" height="640"></a>
-      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-leva-traz.jpg" alt="Post: Conheça nosso Leva &amp; Traz" loading="lazy" width="640" height="640"></a>
     </div>
     <div class="insta-cta rv">
       <div class="l"><span class="ig-badge"><svg class="ic"><use href="#i-ig"/></svg></span><div><h3>@petshoptradicaoczsacoficial</h3><p>Ofertas, lançamentos e novidades da loja.</p></div></div>
@@ -823,6 +889,7 @@
       <div>
         <h4>Contato</h4>
         <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">WhatsApp 68 99986-8237</a>
+        <a class="phone-sp" href="tel:+556833221364">Fixo 68 3322-1364</a>
         <a href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener">Instagram</a>
       </div>
       <div>
@@ -844,6 +911,11 @@
   </div>
 </footer>
 
+<dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="" alt="">
+</dialog>
+
 <a class="wa-float js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão." aria-label="Conversar no WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
 
 <script>
@@ -854,6 +926,17 @@
     a.href = waLink(a.getAttribute('data-msg') || 'Olá! Vim pelo site da TradiCão.');
     a.target = '_blank'; a.rel = 'noopener';
   });
+
+  // Ampliar banners
+  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+  document.querySelectorAll('.bn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var im = b.querySelector('img'); lbImg.src = b.getAttribute('data-full'); lbImg.alt = im.alt;
+      if (lb.showModal) lb.showModal(); else window.open(lbImg.src, '_blank');
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', function () { lb.close(); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
 
   // Abas de rações (cães / gatos)
   var tabs = document.querySelectorAll('.tabs [role="tab"]');

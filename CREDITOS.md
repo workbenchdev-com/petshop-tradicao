@@ -55,7 +55,26 @@ Roxo, magenta e verde-limão do selo e da van; laranja e amarelo do "Leva & Traz
 - Endereço completo enviado pelo cliente: "Av. Copacabana Nº 1407, no final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo, Bairro Floresta".
 
 ## Pendências da versão 2
-1. Banners que o cliente vai enviar (entram na galeria ou nos produtos).
-2. Fotos dos pacotes da Nutridani: pedir ao cliente ou autorização para usar as do site do fabricante.
+1. ~~Banners do cliente~~: recebidos em 30/11 (ver Versão 3).
+2. Fotos de cada pacote da Nutridani: ainda sem foto por item; as artes "Toda família Quartz/Billy Dog" cobrem a seção.
 3. E-mail petshoptradicaoczsac@hotmail.com: o cliente mandou como "domínio". Usar no cadastro do Registro.br (contato de cobrança); confirmar se também deve aparecer no site.
 4. História da empresa e fotos reais: ficam para depois, a pedido do cliente.
+
+## Versão 3: artes enviadas pelo cliente (30/11/2026)
+Recebidas no zip `billycat-tradicao.zip`: 37 artes diferentes e 3 PDFs com os logos vetoriais (Quartz, Billy Dog, Billy Cat; não usados, sem conversor de PDF aqui).
+
+| Arquivo | Uso no site |
+|---|---|
+| img/fachada.jpg | Foto da fachada em Onde Estamos |
+| img/banner-quartz-familia.jpg, img/banner-billydog-familia.jpg | "Toda família Quartz/Billy Dog disponível no Pet Shop TradiCão", na seção de rações |
+| img/banner-carrapaticidas.jpg, img/banner-carrapaticidas-promo.jpg, img/banner-vacinas.jpg, img/banner-5-motivos.jpg | Nova seção Destaques da Loja (abre ampliado ao tocar) |
+| img/banner-wellpet.jpg | Card de Antipulgas e Carrapaticidas |
+| img/post-felicidade.jpg, img/post-saude.jpg, img/post-siga.jpg | Galeria do Instagram |
+
+Ficaram de fora: artes de Natal, Ano Novo 2024/2025 e "sem fogos" (datadas), versões com a marca do distribuidor Super Econômico e a arte com QR code (não serve dentro do site).
+
+Também entrou:
+- Faixa "Marcas que você encontra aqui", com as marcas do letreiro da fachada.
+- Telefone fixo (68) 3322-1364, que aparece no letreiro da fachada.
+
+Atenção: o banner de vacinas mostra "a partir de R$ 39,99". Confirmar com o cliente se o preço vale.
