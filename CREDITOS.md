@@ -89,3 +89,9 @@ Atenção: o banner de vacinas mostra "a partir de R$ 39,99". Confirmar com o cl
 ## Domínio
 - petshoptradicaoczsac.com.br: livre no Registro.br em 30/11/2026 (RDAP 404). Registrar em nome da empresa (CNPJ), com o WhatsApp do cliente como contato.
 - Depois do registro: apontar o DNS para a Vercel, adicionar o domínio no projeto petshop-tradicao e trocar canonical/og:url no index.html.
+
+## Versão 5 (30/11/2026)
+- Cards de Produtos refeitos: painel colorido com o pacote da Quartz ou um ícone grande e as marcas/tipos em etiquetas. Saíram a foto do gato e a arte WellPet, que não combinavam com o card.
+- "Destaques" virou "Saúde em Dia", em dois blocos com o conteúdo das artes do cliente escrito no site: carrapatos (marcas NexGard, Simparic, Bravecto, Frontline, WellPet; "1 carrapato pode colocar de 1.000 a 10.000 ovos"; checklist da arte) e vacinas (viroses, raiva, gripe, giárdia; os 5 motivos para vacinar). As artes ficam ao lado como cartazes que ampliam ao tocar.
+- Slogan no formato das artes do cliente: “O Mundo Pet Aos Seus Pés...!!”.
+- Telefone no formato das artes: 68 9 9986 8237 (com espaçamento).
