@@ -815,7 +815,7 @@
   .sabores-t { text-align: center; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
   .sabores-t b { display: block; font: 700 1.35rem/1.2 var(--f-tit); color: var(--roxo-800); }
   .sabores { display: grid; grid-auto-flow: column; grid-auto-columns: 168px; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 14px; justify-content: safe center; }
-  .sabores .bn { position: relative; aspect-ratio: 9 / 16; scroll-snap-align: start; }
+  .sabores .bn { position: relative; aspect-ratio: 9 / 16; }
   .sab-n { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 10px 10px; background: linear-gradient(180deg, transparent, rgba(7, 26, 19, .92)); color: #d9efe2; font: 600 .78rem/1.2 var(--f-txt); text-align: left; }
   .sab-n b { display: block; font: 700 1.1rem/1.1 var(--f-tit); color: #fff; }
   @media (min-width: 1100px) { .sabores { grid-auto-flow: row; grid-template-columns: repeat(7, 1fr); overflow: visible; } }
@@ -837,6 +837,14 @@
   .higiene p { margin: 0; color: var(--muted); font-weight: 600; }
   .higiene .btn { flex: none; }
   @media (max-width: 700px) { .higiene { flex-direction: column; text-align: center; padding: 24px 20px; } }
+  /* Billy Cat dentro da aba Para Gatos */
+  #p-gatos .sabores-wrap { margin: 34px auto 0; }
+  .sabores-t { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+  .sabores-t img { height: 34px; width: auto; }
+  .sab-item { display: flex; flex-direction: column; gap: 8px; scroll-snap-align: start; }
+  .sab-item .ask { align-self: center; display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: .9rem; color: #0f6b4a; text-decoration: none; }
+  .sab-item .ask .ic { width: 15px; height: 15px; }
+  .sab-n em { font-style: normal; font: 800 .62rem/1 var(--f-txt); letter-spacing: .08em; text-transform: uppercase; background: #e3262f; color: #fff; padding: 4px 6px; border-radius: 999px; vertical-align: middle; margin-left: 4px; }
 </style>
 </head>
 <body>
@@ -1122,19 +1130,6 @@
       <video class="bcat-video" src="img/billycat-video.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Vídeo da ração Billy Cat"></video>
     </div>
 
-    <div class="sabores-wrap rv">
-      <p class="sabores-t"><b>Sabores Billy Cat</b> Toque para ver os detalhes de cada um</p>
-      <div class="sabores">
-        <button class="bn sab" data-full="img/billycat-mix-info.jpg" aria-label="Ampliar: Billy Cat Mix"><img src="img/billycat-mix.jpg" alt="Ração Billy Cat Mix" loading="lazy" width="360" height="640"><span class="sab-n"><b>Mix</b>Três proteínas numa receita só</span></button>
-        <button class="bn sab" data-full="img/billycat-carne-info.jpg" aria-label="Ampliar: Billy Cat Carne"><img src="img/billycat-carne.jpg" alt="Ração Billy Cat Carne" loading="lazy" width="360" height="640"><span class="sab-n"><b>Carne</b>Novo sabor</span></button>
-        <button class="bn sab" data-full="img/billycat-frango-info.jpg" aria-label="Ampliar: Billy Cat Frango"><img src="img/billycat-frango.jpg" alt="Ração Billy Cat Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Frango</b>Para gatos adultos</span></button>
-        <button class="bn sab" data-full="img/billycat-salmao-info.jpg" aria-label="Ampliar: Billy Cat Salmão"><img src="img/billycat-salmao.jpg" alt="Ração Billy Cat Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Salmão</b>Sabor salmão</span></button>
-        <button class="bn sab" data-full="img/billycat-peixe-info.jpg" aria-label="Ampliar: Billy Cat Peixe"><img src="img/billycat-peixe.jpg" alt="Ração Billy Cat Peixe" loading="lazy" width="360" height="640"><span class="sab-n"><b>Peixe</b>Para gatos adultos</span></button>
-        <button class="bn sab" data-full="img/billycat-castrados-info.jpg" aria-label="Ampliar: Billy Cat Castrados"><img src="img/billycat-castrados.jpg" alt="Ração Billy Cat Castrados" loading="lazy" width="360" height="640"><span class="sab-n"><b>Castrados</b>30% de proteína</span></button>
-        <button class="bn sab" data-full="img/billycat-filhotes-info.jpg" aria-label="Ampliar: Billy Cat Filhotes"><img src="img/billycat-filhotes.jpg" alt="Ração Billy Cat Filhotes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes</b>Desde os primeiros dias</span></button>
-      </div>
-    </div>
-
     <div class="tabs rv" role="tablist" aria-label="Rações por espécie">
       <button role="tab" id="tab-caes" aria-selected="true" aria-controls="p-caes"><svg class="ic"><use href="#i-dog"/></svg>Para Cães</button>
       <button role="tab" id="tab-gatos" aria-selected="false" aria-controls="p-gatos" tabindex="-1"><svg class="ic"><use href="#i-cat"/></svg>Para Gatos</button>
@@ -1173,14 +1168,19 @@
         <li class="q"><div class="top"><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279" loading="lazy"><span class="fase">Adulto</span></div><h4>Gatos Adultos Salmão</h4><small>Gatos adultos</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Adultos Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
         <li class="q"><div class="top"><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279" loading="lazy"><span class="fase">Castrado</span></div><h4>Gatos Castrados Frango</h4><small>Gatos castrados</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
         <li class="q"><div class="top"><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279" loading="lazy"><span class="fase">Castrado</span></div><h4>Gatos Castrados Salmão</h4><small>Gatos castrados</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Filhote</span></div><h4>Filhotes</h4><small>Carne, frango e leite · 30% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Frango</h4><small>Gatos adultos · 28% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Salmão</h4><small>Gatos adultos · 28% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Peixe</h4><small>Gatos adultos · 28% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Peixe.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Mix</h4><small>Frango, carne e salmão · 28% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc novo"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Novo</span></div><h4>Carne</h4><small>Novo sabor · 28% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat sabor Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
-        <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Castrado</span></div><h4>Castrados</h4><small>Frango e salmão · 30% proteína</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
       </ul>
+      <div class="sabores-wrap">
+        <p class="sabores-t"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251"> <span>Linha Premium · toque na foto para ver os detalhes de cada sabor</span></p>
+        <div class="sabores">
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-mix-info.jpg" aria-label="Ampliar: Billy Cat Mix"><img src="img/billycat-mix.jpg" alt="Ração Billy Cat Mix" loading="lazy" width="360" height="640"><span class="sab-n"><b>Mix</b>Frango, carne e salmão · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-carne-info.jpg" aria-label="Ampliar: Billy Cat Carne"><img src="img/billycat-carne.jpg" alt="Ração Billy Cat Carne" loading="lazy" width="360" height="640"><span class="sab-n"><b>Carne <em>Novo</em></b>Novo sabor · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat sabor Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-frango-info.jpg" aria-label="Ampliar: Billy Cat Frango"><img src="img/billycat-frango.jpg" alt="Ração Billy Cat Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Frango</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-salmao-info.jpg" aria-label="Ampliar: Billy Cat Salmão"><img src="img/billycat-salmao.jpg" alt="Ração Billy Cat Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Salmão</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-peixe-info.jpg" aria-label="Ampliar: Billy Cat Peixe"><img src="img/billycat-peixe.jpg" alt="Ração Billy Cat Peixe" loading="lazy" width="360" height="640"><span class="sab-n"><b>Peixe</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Peixe.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-castrados-info.jpg" aria-label="Ampliar: Billy Cat Castrados"><img src="img/billycat-castrados.jpg" alt="Ração Billy Cat Castrados" loading="lazy" width="360" height="640"><span class="sab-n"><b>Castrados</b>Frango e salmão · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-filhotes-info.jpg" aria-label="Ampliar: Billy Cat Filhotes"><img src="img/billycat-filhotes.jpg" alt="Ração Billy Cat Filhotes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes</b>Carne, frango e leite · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+        </div>
+      </div>
     </div>
     <div class="racoes-cta rv">
       <p>Não achou a que procura? Trabalhamos com outras marcas também.</p>
