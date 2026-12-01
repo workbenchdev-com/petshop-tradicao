@@ -802,6 +802,27 @@
   .brand .bt .tb-tosa { color: var(--magenta); }
   @media (max-width: 1180px) and (min-width: 901px) { .brand b { font-size: 1.4rem; } .brand .bt { font-size: .92rem; } }
   @media (max-width: 600px) { .brand b { font-size: 1.5rem; } .brand .bt { font-size: .95rem; -webkit-text-stroke: 1.6px #fff; } }
+  /* Billy Cat de cara nova */
+  .familias { grid-template-columns: repeat(3, 1fr); max-width: 1000px; }
+  .familias .bn-contain { background: #0d2a22; }
+  .familias .bn-contain img { object-fit: contain; }
+  .racoes .bcat { max-width: 860px; margin: 0 auto 26px; background: radial-gradient(500px 360px at 75% 40%, rgba(46, 160, 90, .45), transparent 70%), linear-gradient(160deg, #123a2c, #071a13); grid-template-columns: 1.2fr .8fr; align-items: center; }
+  .bcat .ribbon { background: #e3262f; }
+  .bcat h3 { color: #fff; }
+  .bcat .qstats b { color: #7fe0a0; }
+  .bcat-video { width: 100%; max-width: 260px; aspect-ratio: 478 / 850; object-fit: cover; justify-self: center; border-radius: 18px; background: #0b231a; box-shadow: 0 30px 50px -20px rgba(0, 0, 0, .9); }
+  .sabores-wrap { max-width: 1100px; margin: 0 auto 50px; }
+  .sabores-t { text-align: center; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
+  .sabores-t b { display: block; font: 700 1.35rem/1.2 var(--f-tit); color: var(--roxo-800); }
+  .sabores { display: grid; grid-auto-flow: column; grid-auto-columns: 168px; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 14px; justify-content: safe center; }
+  .sabores .bn { position: relative; aspect-ratio: 9 / 16; scroll-snap-align: start; }
+  .sab-n { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 10px 10px; background: linear-gradient(180deg, transparent, rgba(7, 26, 19, .92)); color: #d9efe2; font: 600 .78rem/1.2 var(--f-txt); text-align: left; }
+  .sab-n b { display: block; font: 700 1.1rem/1.1 var(--f-tit); color: #fff; }
+  @media (min-width: 1100px) { .sabores { grid-auto-flow: row; grid-template-columns: repeat(7, 1fr); overflow: visible; } }
+  .feedlist li.novo .fase { background: #e3262f; color: #fff; }
+  .extras span { background: #fff; box-shadow: var(--sombra); }
+  @media (max-width: 900px) { .racoes .bcat { grid-template-columns: 1fr; } .familias { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .bcat > div { padding-top: 56px; } .familias { grid-template-columns: 1fr; } .sabores { grid-auto-columns: 140px; justify-content: start; } .bcat-video { max-width: 220px; } .extras span { font-size: .9rem; padding: 8px 14px; } }
 </style>
 </head>
 <body>
@@ -975,6 +996,15 @@
         <div class="body"><h3>Vermífugos</h3><p>Vermífugos para cães e gatos, filhotes e adultos. Pergunte qual é o ideal para o seu pet.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
     </div>
+    <div class="extras rv" aria-label="Outros produtos">
+      <span><svg class="ic"><use href="#i-bag"/></svg>Ração a granel, em pacotes e sacas</span>
+      <span><svg class="ic"><use href="#i-soap"/></svg>Produtos de higiene</span>
+      <span><svg class="ic"><use href="#i-bone"/></svg>Brinquedos e petiscos</span>
+      <span><svg class="ic"><use href="#i-collar"/></svg>Coleiras e roupinhas</span>
+      <span><svg class="ic"><use href="#i-house"/></svg>Caminhas</span>
+      <span><svg class="ic"><use href="#i-bowl"/></svg>Comedouros e bebedouros</span>
+      <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia veterinária</span>
+    </div>
     <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Whiskas · Quartz · Billy Dog · Billy Cat · DalPet · Simparic · Vanguard Plus · MSD Saúde Animal · Vetnil</p></div>
   </div>
 </section>
@@ -1059,6 +1089,32 @@
     <div class="familias">
       <button class="bn rv" data-full="img/banner-quartz-familia.jpg" aria-label="Ampliar: toda a família Quartz"><img src="img/banner-quartz-familia.jpg" alt="Toda família Quartz disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
       <button class="bn rv" data-full="img/banner-billydog-familia.jpg" aria-label="Ampliar: toda a família Billy Dog"><img src="img/banner-billydog-familia.jpg" alt="Toda família Billy Dog disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
+      <button class="bn bn-contain rv" data-full="img/billycat-cara-nova.jpg" aria-label="Ampliar: Billy Cat de cara nova"><img src="img/billycat-cara-nova.jpg" alt="Billy Cat está de cara nova e com mais proteína: 28% para gatos adultos e 30% para castrados, novo sabor Carne" loading="lazy" width="479" height="599"></button>
+    </div>
+
+    <div class="quartz bcat rv">
+      <span class="ribbon">Cara nova</span>
+      <div>
+        <span class="brand-q">Billy Cat · Premium</span>
+        <h3>Novo sabor Carne</h3>
+        <p>A Billy Cat está de cara nova e com mais proteína. A qualidade continua a mesma: minerais controlados para o trato urinário, prebiótico e yucca para o intestino e L-carnitina na versão Castrados.</p>
+        <div class="qstats"><span><b>28%</b> adultos</span><span><b>30%</b> castrados</span><span><b>7</b> sabores</span></div>
+        <a class="btn btn-wa btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat."><svg class="ic"><use href="#i-wa"/></svg>Perguntar o preço</a>
+      </div>
+      <video class="bcat-video" src="img/billycat-video.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Vídeo da ração Billy Cat"></video>
+    </div>
+
+    <div class="sabores-wrap rv">
+      <p class="sabores-t"><b>Sabores Billy Cat</b> Toque para ver os detalhes de cada um</p>
+      <div class="sabores">
+        <button class="bn sab" data-full="img/billycat-mix-info.jpg" aria-label="Ampliar: Billy Cat Mix"><img src="img/billycat-mix.jpg" alt="Ração Billy Cat Mix" loading="lazy" width="360" height="640"><span class="sab-n"><b>Mix</b>Três proteínas numa receita só</span></button>
+        <button class="bn sab" data-full="img/billycat-carne-info.jpg" aria-label="Ampliar: Billy Cat Carne"><img src="img/billycat-carne.jpg" alt="Ração Billy Cat Carne" loading="lazy" width="360" height="640"><span class="sab-n"><b>Carne</b>Novo sabor</span></button>
+        <button class="bn sab" data-full="img/billycat-frango-info.jpg" aria-label="Ampliar: Billy Cat Frango"><img src="img/billycat-frango.jpg" alt="Ração Billy Cat Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Frango</b>Para gatos adultos</span></button>
+        <button class="bn sab" data-full="img/billycat-salmao-info.jpg" aria-label="Ampliar: Billy Cat Salmão"><img src="img/billycat-salmao.jpg" alt="Ração Billy Cat Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Salmão</b>Sabor salmão</span></button>
+        <button class="bn sab" data-full="img/billycat-peixe-info.jpg" aria-label="Ampliar: Billy Cat Peixe"><img src="img/billycat-peixe.jpg" alt="Ração Billy Cat Peixe" loading="lazy" width="360" height="640"><span class="sab-n"><b>Peixe</b>Para gatos adultos</span></button>
+        <button class="bn sab" data-full="img/billycat-castrados-info.jpg" aria-label="Ampliar: Billy Cat Castrados"><img src="img/billycat-castrados.jpg" alt="Ração Billy Cat Castrados" loading="lazy" width="360" height="640"><span class="sab-n"><b>Castrados</b>30% de proteína</span></button>
+        <button class="bn sab" data-full="img/billycat-filhotes-info.jpg" aria-label="Ampliar: Billy Cat Filhotes"><img src="img/billycat-filhotes.jpg" alt="Ração Billy Cat Filhotes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes</b>Desde os primeiros dias</span></button>
+      </div>
     </div>
 
     <div class="tabs rv" role="tablist" aria-label="Rações por espécie">
@@ -1103,6 +1159,7 @@
         <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Select Salmão</h4><small>Gatos adultos</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Select Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
         <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Select Peixe</h4><small>Gatos adultos</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Select Peixe.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
         <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Adulto</span></div><h4>Select Mix</h4><small>Gatos adultos</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Select Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
+        <li class="bc novo"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Novo</span></div><h4>Carne</h4><small>Gatos adultos · novo sabor</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat sabor Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
         <li class="bc"><div class="top"><img src="img/logo-billycat.svg" alt="Billy Cat" width="703" height="251" loading="lazy"><span class="fase">Castrado</span></div><h4>Select Castrados</h4><small>Gatos castrados</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Select Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-cat"/></svg></li>
       </ul>
     </div>
@@ -1170,7 +1227,7 @@
     <div class="feed">
       <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-felicidade.jpg" alt="Post: levando felicidade através dos pets" loading="lazy" width="640" height="640"></a>
       <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-saude.jpg" alt="Post: a saúde do seu pet e da sua família começa pelos cuidados" loading="lazy" width="640" height="640"></a>
-      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-siga.jpg" alt="Post: siga-nos no Instagram" loading="lazy" width="640" height="640"></a>
+      <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-amor.jpg" alt="Post: cachorro é tudo de bom, tenha um e entenda a verdadeira linguagem do amor" loading="lazy" width="640" height="640"></a>
       <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-zap.jpg" alt="Post: Chama no Zap Pet Shop TradiCão" loading="lazy" width="640" height="640"></a>
     </div>
     <div class="insta-cta rv">
@@ -1337,6 +1394,11 @@
   });
 
   // Ampliar banners
+  // Vídeo da Billy Cat: toca sem som só enquanto está na tela
+  var bv = document.querySelector('.bcat-video');
+  if (bv && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { bv.play().catch(function () {}); } else { bv.pause(); } }); }, { threshold: .35 }).observe(bv);
+  }
   var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
   document.querySelectorAll('.bn').forEach(function (b) {
     b.addEventListener('click', function () {
