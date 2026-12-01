@@ -845,6 +845,14 @@
   .sab-item .ask { align-self: center; display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: .9rem; color: #0f6b4a; text-decoration: none; }
   .sab-item .ask .ic { width: 15px; height: 15px; }
   .sab-n em { font-style: normal; font: 800 .62rem/1 var(--f-txt); letter-spacing: .08em; text-transform: uppercase; background: #e3262f; color: #fff; padding: 4px 6px; border-radius: 999px; vertical-align: middle; margin-left: 4px; }
+  /* Pedido com entrega */
+  .entrega { border: 0; padding: 0; background: transparent; width: min(94vw, 520px); max-height: 94vh; overflow: auto; }
+  .entrega::backdrop { background: rgba(30, 6, 48, .82); backdrop-filter: blur(4px); }
+  .entrega .form { position: relative; margin: 18px 6px; }
+  .entrega .lb-close { top: -12px; right: -6px; }
+  .entrega .field small { font-weight: 600; color: var(--muted); }
+  .field.erro input, .field.erro textarea { border-color: #e3262f; }
+  .heart-inline { width: 1.1em; height: 1.1em; color: #e3262f; vertical-align: -.2em; display: inline-block; animation: beat 1.8s ease-in-out infinite; }
 </style>
 </head>
 <body>
@@ -935,6 +943,7 @@
       <p class="lead">Rações para CÃES e GATOS, Vacinas, Carrapaticidas e Antipulgas, Vermífugos, Petiscos, Acessórios e Produtos Pet em Geral. O maior MIX de PRODUTOS do estado, com o melhor Custo X Benefício do Mercado, agregando PREÇO a QUALIDADE.</p>
       <div class="ctas">
         <a class="btn btn-wa js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão e gostaria de fazer um pedido."><svg class="ic"><use href="#i-wa"/></svg>Pedir pelo WhatsApp</a>
+        <a class="btn btn-lima js-entrega" href="#entrega"><svg class="ic"><use href="#i-van"/></svg>Pedir com Entrega</a>
         <a class="btn btn-ghost" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
       </div>
       <div class="proof">
@@ -961,11 +970,11 @@
 
 <section class="perks" aria-label="Diferenciais">
   <div class="wrap grid">
-    <a class="perk rv js-wa p-lima" href="#" data-msg="Olá! Vim pelo site e quero fazer um pedido de ração (Disk Ração).">
+    <a class="perk rv p-lima js-entrega" href="#entrega">
       <span class="badge"><svg class="ic"><use href="#i-bag"/></svg></span>
       <h3>Disk Ração</h3>
       <p>Peça pelo WhatsApp e receba em casa ou retire na loja.</p>
-      <span class="go">Pedir agora <svg class="ic"><use href="#i-arrow"/></svg></span>
+      <span class="go">Pedir com entrega <svg class="ic"><use href="#i-arrow"/></svg></span>
       <svg class="wm" aria-hidden="true"><use href="#i-bowl"/></svg>
     </a>
     <a class="perk rv p-roxo" href="#onde">
@@ -991,14 +1000,14 @@
   </div>
 </section>
 
-<div class="frases-band fb-lima"><div class="paws"></div><div class="wrap vcards"><div class="vc"><span class="vi"><svg class="ic"><use href="#i-medal"/></svg></span><h3>Especialistas em Nutrição Pet</h3><p>“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-heartpaw"/></svg></span><h3>Cuidado de Verdade</h3><p>Os Profissionais que realmente tratam BEM do seu AMIGÃO.</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-bagtag"/></svg></span><h3>Custo X Benefício</h3><p>Temos o MAIOR MIX de Produtos do Estado.</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-heart"/></svg></span><h3>Nossa Maior Marca</h3><p>A nossa MAIOR marca é o AMOR pelos animais.</p></div></div></div>
+<div class="frases-band fb-lima"><div class="paws"></div><div class="wrap vcards"><div class="vc"><span class="vi"><svg class="ic"><use href="#i-medal"/></svg></span><h3>Especialistas em Nutrição Pet</h3><p>“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-heartpaw"/></svg></span><h3>Cuidado de Verdade</h3><p>Os Profissionais que realmente tratam BEM do seu AMIGÃO.</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-bagtag"/></svg></span><h3>Custo x Benefício</h3><p>O Melhor Custo X Benefício do Mercado, agregando PREÇO a QUALIDADE. Temos o Maior MIX de PRODUTOS do Estado.</p></div><div class="vc"><span class="vi"><svg class="ic"><use href="#i-heart"/></svg></span><h3>A Nossa Maior Marca</h3><p>A nossa MAIOR marca é o AMOR pelos animais. <svg class="ic heart-inline" aria-hidden="true"><use href="#i-heart"/></svg></p></div></div></div>
 
 <section class="sec" id="produtos">
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="eyebrow">Produtos</span>
-      <h2>Tudo para a saúde do seu <span class="hl">cão e gato</span></h2>
-      <p><b class="frase">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</b> Vacinas e medicamentos também: consulte preços e disponibilidade pelo WhatsApp.</p>
+      <h2>Tudo Para a SAÚDE do seu <span class="hl">CÃO e GATO</span></h2>
+      <p><b class="frase">Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO</b> Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade pelo WhatsApp.</p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
@@ -1185,6 +1194,7 @@
     <div class="racoes-cta rv">
       <p>Não achou a que procura? Trabalhamos com outras marcas também.</p>
       <a class="btn btn-lima js-wa" href="#" data-msg="Olá! Vim pelo site e quero fazer um pedido de ração."><svg class="ic"><use href="#i-wa"/></svg>Pedir Ração pelo WhatsApp</a>
+      <a class="btn btn-roxo js-entrega" href="#entrega"><svg class="ic"><use href="#i-van"/></svg>Pedir com Entrega</a>
     </div>
   </div>
 </section>
@@ -1396,6 +1406,25 @@
 </footer>
 </div>
 
+<dialog class="entrega" id="entrega" aria-labelledby="entrega-t">
+  <form class="form" id="entregaForm" novalidate>
+    <button type="button" class="lb-close" id="entregaClose" aria-label="Fechar">×</button>
+    <h3 id="entrega-t">Pedido com entrega</h3>
+    <p>Preencha e a mensagem já vai pronta para o nosso WhatsApp. Nada fica salvo no site.</p>
+    <div class="field"><label for="e-pedido">O que você quer pedir?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 1 saco de ração Quartz Supreme+ 15 kg e 1 antipulgas" required></textarea></div>
+    <div class="field"><label for="e-end">Endereço de entrega</label><input id="e-end" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" required></div>
+    <div class="field"><label for="e-contato">Contato</label><input id="e-contato" name="contato" autocomplete="name" placeholder="Seu nome e telefone" required></div>
+    <fieldset class="field"><legend>Forma de pagamento</legend><div class="pills">
+      <label><input type="radio" name="pag" value="Pix" checked><span>Pix</span></label>
+      <label><input type="radio" name="pag" value="Cartão de crédito"><span>Crédito</span></label>
+      <label><input type="radio" name="pag" value="Cartão de débito"><span>Débito</span></label>
+      <label><input type="radio" name="pag" value="Dinheiro"><span>Dinheiro</span></label>
+    </div></fieldset>
+    <div class="field" id="e-troco-wrap" hidden><label for="e-troco">Troco para quanto? <small>(opcional)</small></label><input id="e-troco" name="troco" inputmode="decimal" placeholder="Ex.: R$ 100"></div>
+    <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</button>
+    <p class="note">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+  </form>
+</dialog>
 <dialog class="lightbox" id="lightbox" aria-label="Imagem ampliada">
   <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
   <img id="lbImg" src="" alt="">
@@ -1418,6 +1447,23 @@
   if (bv && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { bv.play().catch(function () {}); } else { bv.pause(); } }); }, { threshold: .35 }).observe(bv);
   }
+  // Pedido com entrega: monta a mensagem e abre o WhatsApp
+  var ent = document.getElementById('entrega'), ef = document.getElementById('entregaForm');
+  document.querySelectorAll('.js-entrega').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); if (ent.showModal) ent.showModal(); else window.open(waLink('Olá! Vim pelo site e quero fazer um pedido com entrega.'), '_blank'); }); });
+  document.getElementById('entregaClose').addEventListener('click', function () { ent.close(); });
+  ent.addEventListener('click', function (e) { if (e.target === ent) ent.close(); });
+  ef.querySelectorAll('input[name=pag]').forEach(function (r) { r.addEventListener('change', function () { document.getElementById('e-troco-wrap').hidden = ef.pag.value !== 'Dinheiro'; }); });
+  ef.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var falta = null;
+    ['pedido', 'endereco', 'contato'].forEach(function (n) { var f = ef[n], w = f.closest('.field'); var vazio = !f.value.trim(); w.classList.toggle('erro', vazio); if (vazio && !falta) falta = f; });
+    if (falta) { falta.focus(); return; }
+    var pag = ef.pag.value, troco = ef.troco.value.trim();
+    var msg = 'Olá! Vim pelo site e quero fazer um pedido com *entrega*.\n' +
+      '*Pedido:* ' + ef.pedido.value.trim() + '\n*Endereço:* ' + ef.endereco.value.trim() + '\n*Contato:* ' + ef.contato.value.trim() +
+      '\n*Pagamento:* ' + pag + (pag === 'Dinheiro' && troco ? ' (troco para ' + troco + ')' : '');
+    window.open(waLink(msg), '_blank', 'noopener');
+  });
   var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
   document.querySelectorAll('.bn').forEach(function (b) {
     b.addEventListener('click', function () {
