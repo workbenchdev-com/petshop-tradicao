@@ -871,6 +871,23 @@
   .sab-n em { font-style: normal; font: 800 .62rem/1 var(--f-txt); letter-spacing: .08em; text-transform: uppercase; background: #e3262f; color: #fff; padding: 4px 6px; border-radius: 999px; vertical-align: middle; margin-left: 4px; }
   /* Botão do final com contorno branco */
   .final .btn-lima { border: 3px solid #fff; box-shadow: 0 0 0 5px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(140, 198, 63, .9); }
+  /* Ajustes 02/12 */
+  .avenida { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 16px; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--lima) 18%, #fff); color: var(--roxo-800); font-weight: 600; line-height: 1.4; }
+  .avenida .ic { flex: none; width: 20px; height: 20px; color: #e0a800; margin-top: 1px; }
+  .amen small { font-weight: 800; color: var(--roxo-800); letter-spacing: .02em; font-size: .86rem; }
+  .ig-tit { width: .8em; height: .8em; vertical-align: -.06em; margin-right: .18em; }
+  .insta-sub b { font-weight: 800; color: var(--roxo-800); }
+  .marca-amor { font-size: clamp(1.5rem, 3vw, 2rem); display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .marca-amor .ic { width: 1.2em; height: 1.2em; color: #e3262f; animation: beat 1.8s ease-in-out infinite; }
+  #avaliacoes .sec-head p > b:last-child { display: block; color: var(--roxo-800); font-weight: 800; }
+  .aqui-tem { display: table; position: relative; font: 700 clamp(1rem, 1.8vw, 1.25rem)/1 var(--f-tit); color: #fff; background: var(--magenta); padding: 10px 18px; border-radius: 18px; margin-bottom: 18px; box-shadow: 0 10px 20px -10px rgba(176, 34, 140, .8); }
+  .aqui-tem::after { content: ""; position: absolute; left: 22px; bottom: -9px; border: 10px solid transparent; border-bottom: 0; border-top-color: var(--magenta); }
+  .banho .sec-head p > b:last-child { font-weight: 800; color: var(--ink); }
+  @media (max-width: 1080px) and (min-width: 901px) {
+    .menu a { padding: 8px 6px; font-size: .86rem; }
+    .menu .btn { margin-left: 4px; padding: 9px 12px; }
+    .brand b { font-size: 1.2rem; } .brand .bt { font-size: .8rem; }
+  }
   /* Seção Pedidos com Entrega */
   .pedidos.sec { padding-top: clamp(40px, 5vw, 64px); }
   .ped-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; max-width: 1100px; margin: 0 auto; align-items: start; }
@@ -951,6 +968,18 @@
   .sabores.qz .sab-n { background: linear-gradient(180deg, transparent, rgba(12, 14, 17, .94)); color: #d7dbe0; }
   .sabores.qz .sab-item .ask { color: var(--roxo); }
   @media (min-width: 1100px) { .sabores.qz { grid-template-columns: repeat(5, 1fr); } }
+  /* Catálogo único: todas as rações no mesmo tamanho */
+  .all-wrap { margin: 0 auto 40px; max-width: 1180px; }
+  .all-wrap .sabores-t .linha { font: 700 clamp(1.4rem, 2.6vw, 1.9rem)/1.1 var(--f-tit); color: var(--roxo-800); }
+  .sabores.all { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 14px; overflow: visible; padding: 6px 4px 14px; }
+  .sabores.all .sab-item { width: 168px; flex: none; }
+  .sabores.all .sab-n { background: linear-gradient(180deg, transparent, rgba(12, 14, 17, .94)); color: #d7dbe0; }
+  .sabores.all .sab-item .ask { color: var(--roxo); }
+  .sab-mk { position: absolute; top: 8px; left: 8px; z-index: 1; font: 800 .62rem/1 var(--f-txt); letter-spacing: .06em; text-transform: uppercase; background: #fff; color: var(--roxo-800); padding: 5px 8px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
+  @media (max-width: 700px) {
+    .sabores.all { display: grid; grid-auto-flow: column; grid-auto-columns: 140px; overflow-x: auto; justify-content: start; scroll-snap-type: x mandatory; }
+    .sabores.all .sab-item { width: auto; }
+  }
 </style>
 </head>
 <body>
@@ -1022,9 +1051,9 @@
     <nav class="menu" id="menu" aria-label="Menu principal">
       <a href="#produtos">Produtos</a>
       <a href="#racoes">Rações</a>
-      <a href="#destaques">Promoções</a>
+      <a href="#vacinas">Vacinas</a>
+      <a href="#carrapaticidas">Carrapaticidas</a>
       <a href="#onde">Onde Estamos</a>
-      <a href="#avaliacoes">Avaliações</a>
       <a href="#servicos">Serviços</a>
       <a class="btn btn-wa btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
     </nav>
@@ -1068,8 +1097,8 @@
       <img class="seal" src="img/logo-tradicao.png" alt="Selo Pet Shop TradiCão Banho e Tosa" width="512" height="512">
       <a class="float-tag ft1" href="#racoes"><span class="dot"><svg class="ic"><use href="#i-bowl"/></svg></span><span class="tt"><b>Rações</b></span></a>
       <a class="float-tag ft2 js-wa" href="#" data-msg="Olá! Vim pelo site e quero ver os acessórios."><span class="dot"><svg class="ic"><use href="#i-collar"/></svg></span><span class="tt"><b>Acessórios</b></span></a>
-      <a class="float-tag ft3" href="#destaques"><span class="dot"><svg class="ic"><use href="#i-syringe"/></svg></span><span class="tt"><b>Vacinas</b></span></a>
-      <a class="float-tag ft4" href="#destaques"><span class="dot"><svg class="ic"><use href="#i-tick"/></svg></span><span class="tt"><b>Carrapaticidas e<br>Antipulgas</b></span></a>
+      <a class="float-tag ft3" href="#vacinas"><span class="dot"><svg class="ic"><use href="#i-syringe"/></svg></span><span class="tt"><b>Vacinas</b></span></a>
+      <a class="float-tag ft4" href="#carrapaticidas"><span class="dot"><svg class="ic"><use href="#i-tick"/></svg></span><span class="tt"><b>Carrapaticidas e<br>Antipulgas</b></span></a>
       <a class="float-tag ft5 js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos."><span class="dot"><svg class="ic"><use href="#i-pill"/></svg></span><span class="tt"><b>Vermífugos</b></span></a>
     </div>
     </div>
@@ -1211,7 +1240,7 @@
       <p><b class="frase">A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados!!!</b> <strong class="forte">Carrapaticidas, antipulgas e vacinas com preço bom e atendimento especializado.</strong></p>
     </div>
 
-    <div class="feature rv">
+    <div class="feature rv" id="carrapaticidas">
       <div class="f-txt">
         <span class="kick k-rosa"><svg class="ic"><use href="#i-tick"/></svg>Carrapaticidas e Antipulgas</span>
         <h3>Está com problemas com carrapatos? <span>Nós temos a solução!</span></h3>
@@ -1232,7 +1261,7 @@
       </div>
     </div>
 
-    <div class="feature rev rv">
+    <div class="feature rev rv" id="vacinas">
       <div class="f-txt">
         <span class="kick k-azul"><svg class="ic"><use href="#i-syringe"/></svg>Vacinas</span>
         <h3>Quem ama, cuida e vacina <span>no tempo certo!</span></h3>
@@ -1303,56 +1332,58 @@
 
     <div class="panel" id="p-caes" role="tabpanel" aria-labelledby="tab-caes">
       <p class="marcas"><span>Marcas:</span><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270"></p>
-      <div class="sabores-wrap qz-wrap">
-        <p class="sabores-t"><span class="linha">Linha</span><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279"><span class="dica">Toque na foto para ver os detalhes de cada ração</span></p>
-        <div class="sabores qz">
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-hard-training-info.jpg" aria-label="Ampliar: Quartz Hard Training"><img src="img/quartz-hard-training.jpg" alt="Ração Quartz Hard Training" loading="lazy" width="360" height="640"><span class="sab-n"><b>Hard Training <em>Lançamento</em></b>Alta performance · 27% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-supreme-info.jpg" aria-label="Ampliar: Quartz Supreme+"><img src="img/quartz-supreme.jpg" alt="Ração Quartz Supreme+" loading="lazy" width="360" height="640"><span class="sab-n"><b>Supreme+</b>Adultos · todas as raças · frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Supreme+.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-essencial-info.jpg" aria-label="Ampliar: Quartz Essencial"><img src="img/quartz-essencial.jpg" alt="Ração Quartz Essencial" loading="lazy" width="360" height="640"><span class="sab-n"><b>Essencial</b>Adultos · todas as raças · frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Essencial.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-adultos-p-info.jpg" aria-label="Ampliar: Quartz Adultos Raças Pequenas"><img src="img/quartz-adultos-p.jpg" alt="Ração Quartz Adultos Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-n"><b>Adultos Raças Pequenas</b>Carne, frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Adultos Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-bacon-info.jpg" aria-label="Ampliar: Quartz Adultos Raças Médias e Grandes"><img src="img/quartz-bacon.jpg" alt="Ração Quartz Adultos Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Adultos Médias e Grandes</b>Sabor bacon</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Adultos Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-filhotes-p-info.jpg" aria-label="Ampliar: Quartz Filhotes Raças Pequenas"><img src="img/quartz-filhotes-p.jpg" alt="Ração Quartz Filhotes Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes Raças Pequenas</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Filhotes Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-filhotes-mg-info.jpg" aria-label="Ampliar: Quartz Filhotes Raças Médias e Grandes"><img src="img/quartz-filhotes-mg.jpg" alt="Ração Quartz Filhotes Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes Médias e Grandes</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Filhotes Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-light-info.jpg" aria-label="Ampliar: Quartz Light/Castrados"><img src="img/quartz-light.jpg" alt="Ração Quartz Light/Castrados" loading="lazy" width="360" height="640"><span class="sab-n"><b>Light / Castrados</b>Raças pequenas e médias</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Light/Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-senior-p-info.jpg" aria-label="Ampliar: Quartz Sênior 7+ Raças Pequenas"><img src="img/quartz-senior-p.jpg" alt="Ração Quartz Sênior 7+ Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-n"><b>Sênior 7+ Raças Pequenas</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Sênior 7+ Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-senior-mg-info.jpg" aria-label="Ampliar: Quartz Sênior 7+ Raças Médias e Grandes"><img src="img/quartz-senior-mg.jpg" alt="Ração Quartz Sênior 7+ Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Sênior 7+ Médias e Grandes</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Sênior 7+ Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+      <div class="sabores-wrap all-wrap">
+        <p class="sabores-t"><span class="linha">Rações para Cães</span><span class="dica">Toque na foto para ver os detalhes de cada produto</span></p>
+        <div class="sabores all">
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-hard-training-info.jpg" aria-label="Ampliar: Quartz Hard Training"><img src="img/quartz-hard-training.jpg" alt="Ração Quartz Hard Training" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Hard Training <em>Lançamento</em></b>Alta performance · 27% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-supreme-info.jpg" aria-label="Ampliar: Quartz Supreme+"><img src="img/quartz-supreme.jpg" alt="Ração Quartz Supreme+" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Supreme+</b>Adultos · todas as raças · frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Supreme+.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-essencial-info.jpg" aria-label="Ampliar: Quartz Essencial"><img src="img/quartz-essencial.jpg" alt="Ração Quartz Essencial" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Essencial</b>Adultos · todas as raças · frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Essencial.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-adultos-p-info.jpg" aria-label="Ampliar: Quartz Adultos Raças Pequenas"><img src="img/quartz-adultos-p.jpg" alt="Ração Quartz Adultos Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Adultos Raças Pequenas</b>Carne, frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Adultos Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-bacon-info.jpg" aria-label="Ampliar: Quartz Adultos Raças Médias e Grandes"><img src="img/quartz-bacon.jpg" alt="Ração Quartz Adultos Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Adultos Médias e Grandes</b>Sabor bacon</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Adultos Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-filhotes-p-info.jpg" aria-label="Ampliar: Quartz Filhotes Raças Pequenas"><img src="img/quartz-filhotes-p.jpg" alt="Ração Quartz Filhotes Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Filhotes Raças Pequenas</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Filhotes Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-filhotes-mg-info.jpg" aria-label="Ampliar: Quartz Filhotes Raças Médias e Grandes"><img src="img/quartz-filhotes-mg.jpg" alt="Ração Quartz Filhotes Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Filhotes Médias e Grandes</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Filhotes Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-light-info.jpg" aria-label="Ampliar: Quartz Light/Castrados"><img src="img/quartz-light.jpg" alt="Ração Quartz Light/Castrados" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Light / Castrados</b>Raças pequenas e médias</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Light/Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-senior-p-info.jpg" aria-label="Ampliar: Quartz Sênior 7+ Raças Pequenas"><img src="img/quartz-senior-p.jpg" alt="Ração Quartz Sênior 7+ Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Sênior 7+ Raças Pequenas</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Sênior 7+ Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-senior-mg-info.jpg" aria-label="Ampliar: Quartz Sênior 7+ Raças Médias e Grandes"><img src="img/quartz-senior-mg.jpg" alt="Ração Quartz Sênior 7+ Raças Médias e Grandes" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Sênior 7+ Médias e Grandes</b>Frango e arroz</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Sênior 7+ Raças Médias e Grandes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-select-info.jpg" aria-label="Ampliar: Billy Dog Select"><img src="img/billydog-select.jpg" alt="Ração Billy Dog Select" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Select</b>Adultos · sabor carne</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Select.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-refeicao-diaria-info.jpg" aria-label="Ampliar: Billy Dog Refeição Diária"><img src="img/billydog-refeicao-diaria.jpg" alt="Ração Billy Dog Refeição Diária" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Refeição Diária</b>Adultos · carne, batata-doce e cereais</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Refeição Diária.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-rd-castrados-info.jpg" aria-label="Ampliar: Billy Dog Refeição Diária Castrados"><img src="img/billydog-rd-castrados.jpg" alt="Ração Billy Dog Refeição Diária Castrados" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Castrados</b>Refeição Diária · carne e batata-doce</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Refeição Diária Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-racas-pequenas-info.jpg" aria-label="Ampliar: Billy Dog Raças Pequenas"><img src="img/billydog-racas-pequenas.jpg" alt="Ração Billy Dog Raças Pequenas" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Raças Pequenas</b>Frango, arroz e beterraba</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-ossinho-carne-info.jpg" aria-label="Ampliar: Billy Dog Ossinho Carne"><img src="img/billydog-ossinho-carne.jpg" alt="Ração Billy Dog Ossinho Carne" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Ossinho Carne</b>Adultos · todas as raças</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Ossinho Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-ossinho-frango-info.jpg" aria-label="Ampliar: Billy Dog Ossinho Frango"><img src="img/billydog-ossinho-frango.jpg" alt="Ração Billy Dog Ossinho Frango" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Ossinho Frango</b>Adultos · todas as raças</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Ossinho Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-filhotes-info.jpg" aria-label="Ampliar: Billy Dog Filhotes"><img src="img/billydog-filhotes.jpg" alt="Ração Billy Dog Filhotes" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Filhotes</b>Carne e leite</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-filhotes-rd-info.jpg" aria-label="Ampliar: Billy Dog Filhotes Refeição Diária"><img src="img/billydog-filhotes-rd.jpg" alt="Ração Billy Dog Filhotes Refeição Diária" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Filhotes Refeição Diária</b>Carne, batata-doce e cereais</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes Refeição Diária.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-filhotes-mix-info.jpg" aria-label="Ampliar: Billy Dog Filhotes Mix"><img src="img/billydog-filhotes-mix.jpg" alt="Ração Billy Dog Filhotes Mix" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Filhotes Mix</b>Carne, frango e cereais</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
         </div>
       </div>
-      <ul class="feedlist">
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Adulto</span></div><h4>Select</h4><small>Cães adultos · sabor carne</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Select.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Adulto</span></div><h4>Refeição Diária</h4><small>Carne, batata-doce e cereais</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Refeição Diária.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Castrado</span></div><h4>Refeição Diária Castrados</h4><small>Carne, batata-doce e cereais</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Refeição Diária Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Adulto</span></div><h4>Raças Pequenas</h4><small>Frango, arroz e beterraba</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Raças Pequenas.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Adulto</span></div><h4>Ossinho Carne</h4><small>Cães adultos · todas as raças</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Ossinho Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Adulto</span></div><h4>Ossinho Frango</h4><small>Cães adultos · todas as raças</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Ossinho Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Filhote</span></div><h4>Filhotes</h4><small>Sabor carne e leite</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Filhote</span></div><h4>Filhotes Refeição Diária</h4><small>Carne, batata-doce e cereais</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes Refeição Diária.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Filhote</span></div><h4>Filhotes Mix</h4><small>Carne, frango e cereais</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Dog Filhotes Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-        <li class="bd"><div class="top"><img src="img/logo-billydog.svg" alt="Billy Dog" width="694" height="270" loading="lazy"><span class="fase">Petisco</span></div><h4>Bifinhos</h4><small>Carne, batata-doce, maçã e cenoura</small><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da petisco Billy Dog Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a><svg class="deco" aria-hidden="true"><use href="#i-dog"/></svg></li>
-      </ul>
+      <div class="sabores-wrap all-wrap">
+        <p class="sabores-t"><span class="linha">Petiscos</span></p>
+        <div class="sabores all">
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-bifinhos-info.jpg" aria-label="Ampliar: Quartz Bifinhos"><img src="img/quartz-bifinhos.jpg" alt="Petisco Quartz Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Bifinhos</b>Carne, batata-doce e beterraba · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Quartz Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-bifinhos-info.jpg" aria-label="Ampliar: Billy Dog Bifinhos"><img src="img/billydog-bifinhos.jpg" alt="Petisco Billy Dog Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinhos</b>Carne, batata-doce, maçã e cenoura · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-petiscos-info.jpg" aria-label="Ampliar: Billy Dog Bifinhos Premium"><img src="img/billydog-bifinhos-premium.jpg" alt="Petisco Billy Dog Bifinhos Premium" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinhos Premium</b>Carne, batata-doce e beterraba · 55 g e 500 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinhos Premium.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-petiscos-info.jpg" aria-label="Ampliar: Billy Dog Bifinho Carne Grelhada"><img src="img/billydog-bifinho-carne.jpg" alt="Petisco Billy Dog Bifinho Carne Grelhada" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinho Carne</b>Carne grelhada · 65 g, 500 g e 1 kg</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinho Carne Grelhada.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billydog-petiscos-info.jpg" aria-label="Ampliar: Billy Dog Bifinho Frango Grelhado"><img src="img/billydog-bifinho-frango.jpg" alt="Petisco Billy Dog Bifinho Frango Grelhado" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinho Frango</b>Frango grelhado · 65 g, 500 g e 1 kg</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinho Frango Grelhado.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+        </div>
+      </div>
     </div>
     <div class="panel" id="p-gatos" role="tabpanel" aria-labelledby="tab-gatos" hidden>
       <p class="marcas"><span>Marcas:</span><img src="img/logo-billycat-premium.svg" alt="Billy Cat Premium" width="709" height="290"><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279"></p>
-      <div class="sabores-wrap">
-        <p class="sabores-t"><span class="linha">Linha</span><img src="img/logo-billycat-premium.svg" alt="Billy Cat Premium" width="709" height="290"><span class="dica">Toque na foto para ver os detalhes de cada sabor</span></p>
-        <div class="sabores">
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-mix-info.jpg" aria-label="Ampliar: Billy Cat Mix"><img src="img/billycat-mix.jpg" alt="Ração Billy Cat Mix" loading="lazy" width="360" height="640"><span class="sab-n"><b>Mix</b>Frango, carne e salmão · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-carne-info.jpg" aria-label="Ampliar: Billy Cat Carne"><img src="img/billycat-carne.jpg" alt="Ração Billy Cat Carne" loading="lazy" width="360" height="640"><span class="sab-n"><b>Carne <em>Novo</em></b>Novo sabor · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat sabor Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-frango-info.jpg" aria-label="Ampliar: Billy Cat Frango"><img src="img/billycat-frango.jpg" alt="Ração Billy Cat Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Frango</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-salmao-info.jpg" aria-label="Ampliar: Billy Cat Salmão"><img src="img/billycat-salmao.jpg" alt="Ração Billy Cat Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Salmão</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-peixe-info.jpg" aria-label="Ampliar: Billy Cat Peixe"><img src="img/billycat-peixe.jpg" alt="Ração Billy Cat Peixe" loading="lazy" width="360" height="640"><span class="sab-n"><b>Peixe</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Peixe.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-castrados-info.jpg" aria-label="Ampliar: Billy Cat Castrados"><img src="img/billycat-castrados.jpg" alt="Ração Billy Cat Castrados" loading="lazy" width="360" height="640"><span class="sab-n"><b>Castrados</b>Frango e salmão · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/billycat-filhotes-info.jpg" aria-label="Ampliar: Billy Cat Filhotes"><img src="img/billycat-filhotes.jpg" alt="Ração Billy Cat Filhotes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Filhotes</b>Carne, frango e leite · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-        </div>
-      </div>
-      <div class="sabores-wrap qz-wrap">
-        <p class="sabores-t"><span class="linha">Linha</span><img src="img/logo-quartz.svg" alt="Quartz" width="704" height="279"><span class="dica">Toque na foto para ver os detalhes de cada ração</span></p>
-        <div class="sabores qz">
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-filhotes-info.jpg" aria-label="Ampliar: Quartz Gatos Filhotes"><img src="img/quartz-gatos-filhotes.jpg" alt="Ração Quartz Gatos Filhotes" loading="lazy" width="360" height="640"><span class="sab-n"><b>Gatos Filhotes</b>Frango e leite</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-frango-info.jpg" aria-label="Ampliar: Quartz Gatos Adultos Frango"><img src="img/quartz-gatos-frango.jpg" alt="Ração Quartz Gatos Adultos Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Gatos Adultos</b>Sabor frango</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Adultos Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-salmao-info.jpg" aria-label="Ampliar: Quartz Gatos Adultos Salmão"><img src="img/quartz-gatos-salmao.jpg" alt="Ração Quartz Gatos Adultos Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Gatos Adultos</b>Sabor salmão</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Adultos Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-castrados-frango-info.jpg" aria-label="Ampliar: Quartz Gatos Castrados Frango"><img src="img/quartz-gatos-castrados-frango.jpg" alt="Ração Quartz Gatos Castrados Frango" loading="lazy" width="360" height="640"><span class="sab-n"><b>Gatos Castrados</b>Sabor frango</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-castrados-salmao-info.jpg" aria-label="Ampliar: Quartz Gatos Castrados Salmão"><img src="img/quartz-gatos-castrados-salmao.jpg" alt="Ração Quartz Gatos Castrados Salmão" loading="lazy" width="360" height="640"><span class="sab-n"><b>Gatos Castrados</b>Sabor salmão</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+      <div class="sabores-wrap all-wrap">
+        <p class="sabores-t"><span class="linha">Rações para Gatos</span><span class="dica">Toque na foto para ver os detalhes de cada produto</span></p>
+        <div class="sabores all">
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-mix-info.jpg" aria-label="Ampliar: Billy Cat Mix"><img src="img/billycat-mix.jpg" alt="Ração Billy Cat Mix" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Mix</b>Frango, carne e salmão · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Mix.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-carne-info.jpg" aria-label="Ampliar: Billy Cat Carne"><img src="img/billycat-carne.jpg" alt="Ração Billy Cat Carne" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Carne <em>Novo</em></b>Novo sabor · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat sabor Carne.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-frango-info.jpg" aria-label="Ampliar: Billy Cat Frango"><img src="img/billycat-frango.jpg" alt="Ração Billy Cat Frango" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Frango</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-salmao-info.jpg" aria-label="Ampliar: Billy Cat Salmão"><img src="img/billycat-salmao.jpg" alt="Ração Billy Cat Salmão" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Salmão</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-peixe-info.jpg" aria-label="Ampliar: Billy Cat Peixe"><img src="img/billycat-peixe.jpg" alt="Ração Billy Cat Peixe" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Peixe</b>Gatos adultos · 28% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Peixe.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-castrados-info.jpg" aria-label="Ampliar: Billy Cat Castrados"><img src="img/billycat-castrados.jpg" alt="Ração Billy Cat Castrados" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Castrados</b>Frango e salmão · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Castrados.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/billycat-filhotes-info.jpg" aria-label="Ampliar: Billy Cat Filhotes"><img src="img/billycat-filhotes.jpg" alt="Ração Billy Cat Filhotes" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Cat</span><span class="sab-n"><b>Filhotes</b>Carne, frango e leite · 30% de proteína</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Billy Cat Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-filhotes-info.jpg" aria-label="Ampliar: Quartz Gatos Filhotes"><img src="img/quartz-gatos-filhotes.jpg" alt="Ração Quartz Gatos Filhotes" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Gatos Filhotes</b>Frango e leite</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Filhotes.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-frango-info.jpg" aria-label="Ampliar: Quartz Gatos Adultos Frango"><img src="img/quartz-gatos-frango.jpg" alt="Ração Quartz Gatos Adultos Frango" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Gatos Adultos</b>Sabor frango</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Adultos Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-salmao-info.jpg" aria-label="Ampliar: Quartz Gatos Adultos Salmão"><img src="img/quartz-gatos-salmao.jpg" alt="Ração Quartz Gatos Adultos Salmão" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Gatos Adultos</b>Sabor salmão</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Adultos Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-castrados-frango-info.jpg" aria-label="Ampliar: Quartz Gatos Castrados Frango"><img src="img/quartz-gatos-castrados-frango.jpg" alt="Ração Quartz Gatos Castrados Frango" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Gatos Castrados</b>Sabor frango</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Frango.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-gatos-castrados-salmao-info.jpg" aria-label="Ampliar: Quartz Gatos Castrados Salmão"><img src="img/quartz-gatos-castrados-salmao.jpg" alt="Ração Quartz Gatos Castrados Salmão" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Gatos Castrados</b>Sabor salmão</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Gatos Castrados Salmão.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
         </div>
       </div>
     </div>
@@ -1369,7 +1400,7 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Onde Estamos</span>
-      <h2>Venha visitar o <span class="hl">Pet Shop TradiCão</span></h2>
+      <h2>Venha visitar o<br><span class="hl">Pet Shop TradiCão</span></h2>
       <p><b class="frase">O Lugar Ideal para o seu Pet é Aqui!</b> No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</p>
     </div>
     <figure class="fachada rv">
@@ -1394,11 +1425,12 @@
           <h3><svg class="ic"><use href="#i-pin"/></svg>Endereço</h3>
           <p class="addr">Av. Copacabana, Nº 1407 · Bairro Floresta<small>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo · Cruzeiro do Sul/AC</small></p>
         </div>
+        <p class="avenida"><svg class="ic"><use href="#i-star"/></svg><span>Estamos em uma das <b>principais avenidas de Cruzeiro do Sul</b>.</span></p>
         <ul class="amen">
-          <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>coberto, amplo e grátis</small></span></li>
-          <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>entrada e estacionamento</small></span></li>
-          <li><svg class="ic"><use href="#i-card"/></svg><span>Pagamento<small>todos os cartões de crédito e débito, Pix e dinheiro</small></span></li>
-          <li><svg class="ic"><use href="#i-bag"/></svg><span>Compre como preferir<small>na loja, retirada ou entrega</small></span></li>
+          <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>COBERTO, AMPLO E GRÁTIS</small></span></li>
+          <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>ENTRADA E ESTACIONAMENTO</small></span></li>
+          <li><svg class="ic"><use href="#i-card"/></svg><span>Pagamento<small>TODOS OS CARTÕES DE CRÉDITO E DÉBITO, PIX E DINHEIRO</small></span></li>
+          <li><svg class="ic"><use href="#i-bag"/></svg><span>Compre como preferir<small>NA LOJA, RETIRADA OU ENTREGA</small></span></li>
         </ul>
         <div class="btns">
           <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
@@ -1417,8 +1449,8 @@
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="eyebrow">No Instagram</span>
-      <h2 id="insta-t">Promoções e novidades <span class="hl">no Insta</span></h2>
-      <p>Ofertas, lançamentos e os pets mais fofos de Cruzeiro do Sul. Siga a gente pra não perder nada.</p>
+      <h2 id="insta-t">Promoções e Novidades<br><span class="hl"><svg class="ic ig-tit" aria-hidden="true"><use href="#i-ig"/></svg>no Instagram</span></h2>
+      <p class="insta-sub"><b>Ofertas, lançamentos e os pets mais fofos de Cruzeiro do Sul.</b><br><b>Siga a gente pra não perder nada.</b></p>
     </div>
     <div class="feed">
       <a class="rv" href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener"><img src="img/post-felicidade.jpg" alt="Post: levando felicidade através dos pets" loading="lazy" width="640" height="640"></a>
@@ -1437,8 +1469,8 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Avaliações</span>
-      <h2>O que os clientes <span class="hl">mais elogiam</span></h2>
-      <p><b class="frase">A nossa MAIOR marca é o AMOR.</b> Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</p>
+      <h2>O que os clientes<br><span class="hl">mais elogiam</span></h2>
+      <p><b class="frase marca-amor">A nossa MAIOR marca é o AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
     </div>
     <div class="reviews">
       <div class="score rv">
@@ -1474,7 +1506,7 @@
   <div class="paws"></div>
   <div class="wrap">
     <svg class="heart-big rv" aria-hidden="true"><use href="#i-heart"/></svg>
-    <p class="amor-q rv">“Nós cuidamos do amor de alguém que também é <span>nosso amor</span>”</p>
+    <p class="amor-q rv">“Nós Cuidamos do <span>AMOR</span> de Alguém Que Também é <span>NOSSO AMOR</span>”</p>
     <p class="amor-sub rv"><b>Tradi-Cão:</b> Os Profissionais que realmente tratam <b>BEM</b> do seu <b>AMIGÃO</b>... !!!</p>
   </div>
 </section>
@@ -1490,13 +1522,13 @@
     <div class="rv">
       <span class="eyebrow">Serviços</span>
       <div class="sec-head" style="margin-bottom:0">
-        <h2 id="banho-t">Também tem <span class="hl">Banho e Tosa</span></h2>
-        <p><b class="frase">Agende com antecedência um Banho de Excelência para seu CãoPanheiro!</b> Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</p>
+        <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho, Tosa e Estética Animal</span></h2>
+        <p><b class="frase">Agende com ANTECEDÊNCIA Um Banho de Excelência Para o Seu CãoPanheiro!</b> <b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</b></p>
       </div>
       <ul class="checks">
-        <li><svg class="ic"><use href="#i-check"/></svg>Banho e Tosa feitos com cuidado e carinho</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Combine o Leva &amp; Traz e nem precisa sair de casa</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Aproveite para levar a ração e os medicamentos do mês</li>
+        <li><svg class="ic"><use href="#i-check"/></svg><b>Banho, Tosa e Estética Animal feitos com cuidado e carinho</b></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><b>Combine o Leva &amp; Traz e nem precisa sair de casa</b></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><b>Aproveite para levar a ração e os medicamentos do mês</b></li>
       </ul>
       <a class="btn btn-wa js-wa" href="#" data-msg="Olá! Vim pelo site e quero agendar um Banho e Tosa."><svg class="ic"><use href="#i-wa"/></svg>Agendar Banho pelo WhatsApp</a>
     </div>
