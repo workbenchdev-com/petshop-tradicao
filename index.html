@@ -995,6 +995,27 @@
     .sabores.all { display: grid; grid-auto-flow: column; grid-auto-columns: 140px; overflow-x: auto; justify-content: start; scroll-snap-type: x mandatory; }
     .sabores.all .sab-item { width: auto; }
   }
+  /* Botões do topo: contorno branco e destaque no Pedir Com Entrega */
+  .menu .btn-wa { border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(37, 211, 102, .8); }
+  .proof .mini span { font-weight: 800; }
+  .ped-obs { margin: -4px 0 18px; padding: 10px 14px; border-radius: 14px; background: #fff6d6; border: 2px solid #f5c542; color: var(--roxo-900); font-weight: 600; font-size: .92rem; line-height: 1.4; }
+  .ped-obs b { font-weight: 800; }
+  .form .btn-wa { border: 3px solid #fff; box-shadow: 0 0 0 3px var(--wa-600), 0 14px 30px -12px rgba(31, 182, 85, .8); }
+  .field label .lb-forte { font-weight: 900; color: var(--magenta); }
+  .perk p { font-weight: 800; opacity: 1; }
+  .proof .mini small { font-weight: 800; color: #fff; }
+  .hero .ctas { align-items: center; gap: 18px 30px; }
+  .hero p.lead { text-wrap: balance; }
+  .hero p.lead .nw { white-space: nowrap; }
+  .hero .ctas .btn { border: 3px solid #fff; }
+  .hero .ctas .btn-wa { box-shadow: 0 0 0 5px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(37, 211, 102, .8); }
+  .hero .ctas .btn-entrega { padding: 12px 32px 12px 26px; gap: 14px; box-shadow: 0 0 0 6px rgba(255, 255, 255, .25), 0 18px 36px -12px rgba(140, 198, 63, 1); transform: scale(1.06); }
+  .hero .ctas .btn-entrega:hover { transform: scale(1.06) translateY(-2px); }
+  .btn-entrega .ic { width: 34px; height: 34px; }
+  .btn-entrega .be-t { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; }
+  .btn-entrega .be-t small { font-size: .95rem; font-weight: 700; }
+  .btn-entrega .be-t b { font: 800 1.75rem/1 var(--f-tit); letter-spacing: .01em; }
+  @media (max-width: 600px) { .hero .ctas { gap: 20px; } .hero .ctas .btn-entrega { transform: none; } .hero .ctas .btn-entrega:hover { transform: translateY(-2px); } }
 </style>
 </head>
 <body>
@@ -1068,8 +1089,8 @@
       <a href="#racoes">Rações</a>
       <a href="#vacinas">Vacinas</a>
       <a href="#carrapaticidas">Carrapaticidas</a>
-      <a href="#onde">Onde Estamos</a>
       <a href="#servicos">Serviços</a>
+      <a href="#onde">Onde Estamos</a>
       <a class="btn btn-wa btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
     </nav>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="ic"><use href="#i-menu"/></svg></button>
@@ -1086,10 +1107,10 @@
       <p class="kicker">Pet Shop <span>TradiCão</span></p>
       <p class="kicker-bt">Banho e Tosa</p>
       <h1><span class="q">“</span>O Mundo Pet Aos Seus <span class="nw"><span class="g">Pés<span class="pt">...!!!</span><svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="prata" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9aa3ad"/><stop offset=".3" stop-color="#f4f6f8"/><stop offset=".55" stop-color="#b8c0c8"/><stop offset=".8" stop-color="#ffffff"/><stop offset="1" stop-color="#a7b0ba"/></linearGradient></defs><path d="M3 14C50 4 140 2 197 10" fill="none" stroke="url(#prata)" stroke-width="6" stroke-linecap="round"/></svg></span><span class="q">”</span></span></h1>
-      <p class="lead">Rações para CÃES e GATOS, Vacinas, Carrapaticidas e Antipulgas, Vermífugos, Petiscos, Acessórios e Produtos Pet em Geral. O maior MIX de PRODUTOS do estado, com o melhor Custo X Benefício do Mercado, agregando PREÇO a QUALIDADE.</p>
+      <p class="lead">Rações para CÃES e GATOS, Vacinas, Carrapaticidas e Antipulgas, Vermífugos, Petiscos, Acessórios e Produtos Pet em Geral. O maior MIX de PRODUTOS do estado,<br>com o melhor <span class="nw">Custo X Benefício do Mercado,</span><br>agregando PREÇO a QUALIDADE.</p>
       <div class="ctas">
-        <a class="btn btn-wa" href="#contato"><svg class="ic"><use href="#i-wa"/></svg>Pedir pelo WhatsApp</a>
-        <a class="btn btn-lima" href="#pedidos"><svg class="ic"><use href="#i-van"/></svg>Pedir com Entrega</a>
+        <a class="btn btn-wa" href="#contato"><svg class="ic"><use href="#i-wa"/></svg>Pedir Pelo WhatsApp</a>
+        <a class="btn btn-lima btn-entrega" href="#pedidos"><svg class="ic"><use href="#i-van"/></svg><span class="be-t"><small>Pedir Com</small><b>Entrega</b></span></a>
         <a class="btn btn-ghost" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
       </div>
       <div class="aviso" role="note"><div class="av-top"><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span><b>ATENÇÃO!</b><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span></div><p>NÃO ATENDEMOS LIGAÇÕES.<br>SOMENTE MENSAGENS E ÁUDIOS PELO WHATSAPP.</p></div>
@@ -1159,14 +1180,14 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Pedidos com Entrega</span>
       <h2 id="pedidos-t">Peça e Receba <span class="hl">Onde Estiver</span></h2>
-      <p>Entregamos em Cruzeiro do Sul e enviamos para as cidades vizinhas pelos barcos e pelas agências de viagem (avião). Preencha e a mensagem já vai pronta para o nosso WhatsApp. Nada fica salvo no site.</p>
+      <p>Entregamos em Cruzeiro do Sul e enviamos para as CIDADES VIZINHAS pelos BARCOS e pelas agências de viagem (AVIÃO). Preencha e a MENSAGEM já vai pronta para o nosso WhatsApp.<br>Nada fica salvo no site.</p>
     </div>
     <div class="ped-grid">
     <div class="ped-card rv" id="entrega">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-van"/></svg></span><div><span class="eyebrow">Cruzeiro do Sul</span><h3>Entrega na Cidade</h3></div></div>
       <form class="form" id="entregaForm" novalidate>
-      <div class="field"><label for="e-pedido">O que você quer pedir?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 1 saco de ração Quartz Supreme+ 15 kg e 1 antipulgas" required></textarea></div>
-      <div class="field"><label for="e-end">Endereço de entrega</label><input id="e-end" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" required></div>
+      <div class="field"><label for="e-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 1 saco de ração Quartz Supreme+ 15 kg e 1 antipulgas" required></textarea></div>
+      <div class="field"><label for="e-end">Endereço da entrega</label><input id="e-end" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" required></div>
       <div class="field"><label for="e-contato">Contato</label><input id="e-contato" name="contato" autocomplete="name" placeholder="Seu nome e telefone" required></div>
       <fieldset class="field"><legend>Forma de pagamento</legend><div class="pills">
       <label><input type="radio" name="pag" value="Pix" checked><span>Pix</span></label>
@@ -1175,16 +1196,17 @@
       <label><input type="radio" name="pag" value="Dinheiro"><span>Dinheiro</span></label>
       </div></fieldset>
       <div class="field" id="e-troco-wrap" hidden><label for="e-troco">Troco para quanto? <small>(opcional)</small></label><input id="e-troco" name="troco" inputmode="decimal" placeholder="Ex.: R$ 100"></div>
-      <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</button>
-      <p class="note">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
-      <p class="note"><a href="#viagem">Mora em outra cidade? Enviamos por barco ou avião.</a></p>
+      <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar PEDIDO pelo WhatsApp</button>
+      <p class="note">O WhatsApp abre com a mensagem pronta. É só TOCAR em ENVIAR.</p>
+      <p class="note"><a href="#viagem">Mora em outra CIDADE? Enviamos por BARCO ou AVIÃO</a></p>
       </form>
     </div>
     <div class="ped-card ped-viagem rv" id="viagem">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-boat"/></svg><svg class="ic"><use href="#i-plane"/></svg></span><div><span class="eyebrow">Outras Cidades</span><h3>Vai de Barco ou de Avião</h3></div></div>
-      <p class="ped-sub">Vale do Juruá e cidades do Amazonas, como Guajará, Ipixuna e Eirunepé. Mandamos pelo barco ou pela agência de viagem que você indicar.</p>
+      <p class="ped-sub">Vale do Juruá e cidades do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
+      <p class="ped-obs"><b>Observação:</b> para <b>GUAJARÁ</b> não enviamos de barco nem de avião, vai de <b>TÁXI LOTAÇÃO</b>.</p>
       <form class="form" id="viagemForm" novalidate>
-      <div class="field"><label for="v-pedido">O que você quer pedir?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea></div>
+      <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea></div>
       <div class="field"><label for="v-cidade">Cidade de destino</label><input id="v-cidade" name="cidade" list="cidades" autocomplete="off" placeholder="Escreva ou escolha a cidade" required><datalist id="cidades"><option value="Mâncio Lima (AC)"><option value="Rodrigues Alves (AC)"><option value="Porto Walter (AC)"><option value="Marechal Thaumaturgo (AC)"><option value="Tarauacá (AC)"><option value="Feijó (AC)"><option value="Jordão (AC)"><option value="Guajará (AM)"><option value="Ipixuna (AM)"><option value="Eirunepé (AM)"><option value="Envira (AM)"><option value="Itamarati (AM)"><option value="Carauari (AM)"><option value="Juruá (AM)"></datalist></div>
       <fieldset class="field"><legend>Vai de barco ou de avião?</legend><div class="pills">
       <label><input type="radio" name="envio" value="Barco" checked><span>Barco</span></label>
@@ -1193,8 +1215,8 @@
       <div class="field"><label for="v-transp" id="v-transp-l">Nome do barco</label><input id="v-transp" name="transp" placeholder="Ex.: B/M Comandante..." required></div>
       <div class="field"><label for="v-nome">Nome de quem vai receber</label><input id="v-nome" name="nome" autocomplete="name" placeholder="Nome completo" required></div>
       <div class="field"><label for="v-contato">Contato de quem vai receber</label><input id="v-contato" name="contato" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
-      <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</button>
-      <p class="note">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+      <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar PEDIDO pelo WhatsApp</button>
+      <p class="note">O WhatsApp abre com a mensagem pronta. É só TOCAR em ENVIAR.</p>
       </form>
     </div>
     </div>
@@ -1208,7 +1230,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Produtos</span>
       <h2>Tudo Para a SAÚDE e<br>BEM-ESTAR do seu<br><span class="hl">CÃO e GATO</span></h2>
-      <p><b class="frase">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade pelo WhatsApp.</strong></p>
+      <p><b class="frase">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>pelo WhatsApp.</strong></p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
