@@ -1016,6 +1016,15 @@
   .btn-entrega .be-t small { font-size: .95rem; font-weight: 700; }
   .btn-entrega .be-t b { font: 800 1.75rem/1 var(--f-tit); letter-spacing: .01em; }
   @media (max-width: 600px) { .hero .ctas { gap: 20px; } .hero .ctas .btn-entrega { transform: none; } .hero .ctas .btn-entrega:hover { transform: translateY(-2px); } }
+  /* Destaque em todos os botões de WhatsApp */
+  .btn-wa, .btn.js-wa { border: 3px solid #fff; box-shadow: 0 0 0 3px rgba(58, 15, 82, .18), 0 14px 30px -12px rgba(31, 182, 85, .8); }
+  .btn-wa { box-shadow: 0 0 0 3px var(--wa-600), 0 14px 30px -12px rgba(31, 182, 85, .8); }
+  .menu .btn-wa, .hero .ctas .btn-wa { box-shadow: 0 0 0 4px rgba(255, 255, 255, .25), 0 14px 30px -12px rgba(37, 211, 102, .8); }
+  .final .btn-lima.js-wa { box-shadow: 0 0 0 5px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(140, 198, 63, .9); }
+  .menu .m-onde { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.1; }
+  .menu .m-onde small { display: inline-flex; align-items: center; gap: 3px; font-size: .68rem; font-weight: 700; color: var(--lima-400); letter-spacing: .03em; }
+  .menu .m-onde small .ic { width: 11px; height: 11px; }
+  @media (max-width: 900px) { .menu .m-onde { align-items: flex-start; } }
 </style>
 </head>
 <body>
@@ -1090,7 +1099,7 @@
       <a href="#vacinas">Vacinas</a>
       <a href="#carrapaticidas">Carrapaticidas</a>
       <a href="#servicos">Serviços</a>
-      <a href="#onde">Onde Estamos</a>
+      <a class="m-onde" href="#onde">Onde Estamos<small><svg class="ic"><use href="#i-pin"/></svg>Localização</small></a>
       <a class="btn btn-wa btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
     </nav>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="ic"><use href="#i-menu"/></svg></button>
@@ -1204,13 +1213,15 @@
     <div class="ped-card ped-viagem rv" id="viagem">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-boat"/></svg><svg class="ic"><use href="#i-plane"/></svg></span><div><span class="eyebrow">Outras Cidades</span><h3>Vai de Barco ou de Avião</h3></div></div>
       <p class="ped-sub">Vale do Juruá e cidades do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
-      <p class="ped-obs"><b>GUAJARÁ/AM, MÂNCIO LIMA e RODRIGUES ALVES:</b> enviamos pelo <b>TÁXI LOTAÇÃO</b>.</p>
+      <p class="ped-obs"><b>GUAJARÁ/AM:</b> enviamos pelo <b>TÁXI LOTAÇÃO</b>.<br><b>MÂNCIO LIMA, RODRIGUES ALVES, TARAUACÁ e FEIJÓ:</b> enviamos por <b>TÁXI, ÔNIBUS ou TRANSPORTADORA</b>.</p>
       <form class="form" id="viagemForm" novalidate>
       <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea></div>
-      <div class="field"><label for="v-cidade">Cidade de destino</label><input id="v-cidade" name="cidade" list="cidades" autocomplete="off" placeholder="Escreva ou escolha a cidade" required><datalist id="cidades"><option value="Mâncio Lima (AC)"><option value="Rodrigues Alves (AC)"><option value="Porto Walter (AC)"><option value="Marechal Thaumaturgo (AC)"><option value="Tarauacá (AC)"><option value="Feijó (AC)"><option value="Jordão (AC)"><option value="Guajará (AM)"><option value="Ipixuna (AM)"><option value="Eirunepé (AM)"><option value="Envira (AM)"><option value="Itamarati (AM)"><option value="Carauari (AM)"><option value="Juruá (AM)"></datalist></div>
-      <fieldset class="field"><legend>Vai de barco ou de avião?</legend><div class="pills">
+      <div class="field"><label for="v-cidade">Cidade de destino</label><select id="v-cidade" name="cidade" required><option value="">Escolha a cidade</option><optgroup label="Acre"><option>Mâncio Lima (AC)</option><option>Rodrigues Alves (AC)</option><option>Porto Walter (AC)</option><option>Marechal Thaumaturgo (AC)</option><option>Tarauacá (AC)</option><option>Feijó (AC)</option></optgroup><optgroup label="Amazonas"><option>Guajará (AM)</option><option>Ipixuna (AM)</option><option>Eirunepé (AM)</option><option>Envira (AM)</option><option>Itamarati (AM)</option><option>Carauari (AM)</option></optgroup><option value="Outros">Outros</option></select></div>
+      <div class="field" id="v-outra-w" hidden><label for="v-outra">Qual cidade?</label><input id="v-outra" name="outra" autocomplete="off" placeholder="Escreva o nome da cidade"></div>
+      <fieldset class="field"><legend>Como vai o envio?</legend><div class="pills">
       <label><input type="radio" name="envio" value="Barco" checked><span>Barco</span></label>
       <label><input type="radio" name="envio" value="Avião"><span>Avião</span></label>
+      <label><input type="radio" name="envio" value="Táxi, ônibus ou transportadora"><span>Táxi, Ônibus ou Transportadora</span></label>
       </div></fieldset>
       <div class="field"><label for="v-transp" id="v-transp-l">Nome do barco</label><input id="v-transp" name="transp" placeholder="Ex.: B/M Comandante..." required></div>
       <div class="field"><label for="v-nome">Nome de quem vai receber</label><input id="v-nome" name="nome" autocomplete="name" placeholder="Nome completo" required></div>
@@ -1681,20 +1692,31 @@
   });
   // Entrega para outra cidade (barco ou avião)
   var vf = document.getElementById('viagemForm');
-  vf.querySelectorAll('input[name=envio]').forEach(function (r) { r.addEventListener('change', function () {
-    var aviao = vf.envio.value === 'Avião';
-    document.getElementById('v-transp-l').textContent = aviao ? 'Agência de viagem' : 'Nome do barco';
-    vf.transp.placeholder = aviao ? 'Nome da agência que vai levar' : 'Ex.: B/M Comandante...';
-  }); });
+  var TRANSP = { 'Barco': ['Nome do barco', 'Ex.: B/M Comandante...'], 'Avião': ['Agência de viagem', 'Nome da agência que vai levar'], 'Táxi, ônibus ou transportadora': ['Nome do táxi, ônibus ou transportadora', 'Quem vai levar a encomenda'] };
+  var POR_TERRA = ['Guajará (AM)', 'Mâncio Lima (AC)', 'Rodrigues Alves (AC)', 'Tarauacá (AC)', 'Feijó (AC)'];
+  function atualizaEnvio() {
+    var t = TRANSP[vf.envio.value] || TRANSP['Barco'];
+    document.getElementById('v-transp-l').textContent = t[0];
+    vf.transp.placeholder = t[1];
+  }
+  vf.querySelectorAll('input[name=envio]').forEach(function (r) { r.addEventListener('change', atualizaEnvio); });
+  vf.cidade.addEventListener('change', function () {
+    var outra = vf.cidade.value === 'Outros';
+    document.getElementById('v-outra-w').hidden = !outra;
+    if (outra) vf.outra.focus();
+    var terra = POR_TERRA.indexOf(vf.cidade.value) > -1, taxi = vf.querySelector('input[name=envio][value^="Táxi"]');
+    if (terra) taxi.checked = true; else if (taxi.checked) vf.querySelector('input[name=envio][value="Barco"]').checked = true;
+    atualizaEnvio();
+  });
   vf.addEventListener('submit', function (e) {
     e.preventDefault();
-    var falta = null, campos = ['pedido', 'cidade', 'transp', 'nome', 'contato'];
+    var falta = null, campos = ['pedido', 'cidade'].concat(vf.cidade.value === 'Outros' ? ['outra'] : [], ['transp', 'nome', 'contato']);
     campos.forEach(function (n) { var f = vf[n], w = f.closest('.field'); var vazio = !f.value.trim(); w.classList.toggle('erro', vazio); if (vazio && !falta) falta = f; });
     if (falta) { falta.focus(); return; }
-    var cidade = vf.cidade.value.trim(), aviao = vf.envio.value === 'Avião';
+    var cidade = vf.cidade.value === 'Outros' ? vf.outra.value.trim() : vf.cidade.value, envio = vf.envio.value;
     var msg = 'Olá! Vim pelo site e quero fazer um pedido com *entrega para outra cidade*.\n' +
       '*Pedido:* ' + vf.pedido.value.trim() + '\n*Cidade:* ' + cidade + '\n*Envio:* ' + vf.envio.value +
-      '\n*' + (aviao ? 'Agência de viagem' : 'Nome do barco') + ':* ' + vf.transp.value.trim() +
+      '\n*' + (TRANSP[envio] || TRANSP['Barco'])[0] + ':* ' + vf.transp.value.trim() +
       '\n*Quem recebe:* ' + vf.nome.value.trim() + '\n*Contato:* ' + vf.contato.value.trim();
     window.open(waLink(msg), '_blank', 'noopener');
   });
@@ -1737,9 +1759,9 @@
   var small = window.innerWidth < 600;
   var box = document.querySelector('.bubbles-page');
   if (box && !still) {
-    var n = small ? 22 : 40;
+    var n = small ? 45 : 90;
     for (var i = 0; i < n; i++) {
-      var r = Math.random(), sz = r < .55 ? 6 + Math.random() * 16 : r < .9 ? 22 + Math.random() * 28 : 52 + Math.random() * 50;
+      var r = Math.random(), sz = r < .45 ? 5 + Math.random() * 15 : r < .75 ? 20 + Math.random() * 25 : r < .93 ? 45 + Math.random() * 40 : 85 + Math.random() * 65;
       var b = document.createElement('i'), dur = 14 + Math.random() * 20;
       b.style.cssText = 'width:' + sz + 'px;height:' + sz + 'px;left:' + (Math.random() * 100) + '%;bottom:' + (-4 - Math.random() * 16) + '%;animation-duration:' + dur + 's;animation-delay:-' + (Math.random() * dur) + 's;--o:' + (sz > 50 ? .25 + Math.random() * .25 : .35 + Math.random() * .45).toFixed(2) + ';--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px';
       box.appendChild(b);
