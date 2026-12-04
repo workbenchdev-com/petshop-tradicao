@@ -284,6 +284,11 @@
   .quartz.q-inv .qstats b { font-size: 1.45rem; line-height: 1; }
   .racoes .quartz.q-inv { max-width: 980px; }
   .btn-q { margin-top: 10px; letter-spacing: .04em; }
+  .quartz.q-inv .brand-q { flex-direction: column; justify-content: center; gap: 10px; font-size: 1.15rem; letter-spacing: .28em; color: #fff; text-align: center; }
+  .quartz.q-inv img.q-logo { height: 92px; border: 3px solid #fff; border-radius: 14px; box-shadow: 0 10px 22px -10px rgba(0, 0, 0, .8); }
+  .quartz.q-inv h3 { text-align: center; font-size: 2.5rem; -webkit-text-stroke: 6px #fff; paint-order: stroke fill; }
+  .quartz.q-inv .qstats span { border: 3px solid #fff; box-shadow: 0 6px 14px -8px rgba(0, 0, 0, .8); }
+  .quartz.q-inv .btn-q { display: flex; width: fit-content; margin: 10px auto 0; }
 
   /* Instagram */
   .insta { background: linear-gradient(180deg, #fff, var(--roxo-100)); }
@@ -382,6 +387,7 @@
   .final .fim-txt .frase { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 700; }
   .final .fim-txt .fim-l1 { font-weight: 900; font-size: clamp(1.1rem, 1.8vw, 1.3rem); color: #fff; margin-top: 8px; }
   .fim-txt .fim-l2 { font: 700 clamp(1.15rem, 2.2vw, 1.5rem)/1.2 var(--f-tit); color: #fff; letter-spacing: .03em; margin-top: 8px; }
+  .final h2 > small, .final .fim-txt .frase { -webkit-text-stroke: 5px var(--roxo-900); paint-order: stroke fill; text-shadow: 0 3px 8px rgba(30, 6, 48, .55); }
   .final .phone { display: inline-block; margin-top: 20px; font: 700 1.5rem/1 var(--f-tit); text-decoration: none; color: #fff; opacity: .9; }
 
   /* Rodapé */
@@ -599,6 +605,9 @@
   .p-destaque b { color: var(--magenta); font-weight: 900; }
   .feature.rev .p-destaque b { color: #1660b8; }
   .feature.rev h3 span { color: #1660b8; }
+  .kick.k-borda { border: 3px solid #fff; box-shadow: 0 0 0 3px #1660b8, 0 8px 16px -8px rgba(22, 96, 184, .7); font-size: .9rem; padding: 9px 16px; }
+  .feature h3.h-vac { width: fit-content; max-width: 100%; }
+  .feature h3.h-vac span { text-align: center; }
   .feature > .f-txt > p { color: var(--muted); font-size: 1.06rem; }
   .fact { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; margin: 20px 0 4px; padding: 14px 18px; border-radius: 18px; background: var(--rosa-100); border-left: 5px solid var(--magenta); }
   .fact b { font: 700 1.5rem/1 var(--f-tit); color: var(--magenta); }
@@ -654,6 +663,9 @@
   .aviso-agenda { display: flex; gap: 12px; align-items: center; margin: 14px 0 0; padding: 12px 16px; border-radius: 14px; background: #fff6d6; border: 2px solid #f5c542; color: var(--roxo-800); font-weight: 700; line-height: 1.4; }
   .aviso-agenda .ic { flex: none; width: 26px; height: 26px; color: #e3262f; }
   .aviso-agenda b { color: #c41d25; font-weight: 900; }
+  .aviso-agenda .ag-l { display: block; white-space: nowrap; }
+  @media (max-width: 560px) { .aviso-agenda .ag-l { white-space: normal; } }
+  .aviso-agenda .ic { width: 32px; height: 32px; }
   .frase { display: block; font: 700 1.2rem/1.3 var(--f-tit); color: var(--magenta); margin-bottom: 6px; }
   .final .frase, .taxi .frase { color: var(--lima-400); }
   .rb-wrap { overflow: hidden; padding: 14px 0; margin: -14px 0; position: relative; z-index: 2; }
@@ -755,6 +767,7 @@
   .fb-rosa .vi { background: var(--rosa-100); color: var(--magenta); }
   .vi img { width: 50px; height: 50px; object-fit: contain; }
   .vcards .vi { border: 3px solid var(--roxo); }
+  .vcards .vc { border: 3px solid var(--roxo); }
   .vi .ic { width: 44px; height: 44px; }
   .vc h3 { font-size: 1.2rem; color: var(--roxo-800); margin-bottom: 8px; line-height: 1.15; }
   .vc p { font-size: .92rem; color: var(--muted); font-weight: 600; line-height: 1.45; }
@@ -952,6 +965,10 @@
   .avenida .ic { flex: none; width: 20px; height: 20px; color: #e0a800; margin-top: 1px; }
   .info .avenida { align-items: center; gap: 14px; padding: 14px 18px; background: linear-gradient(135deg, var(--lima-400), var(--lima)); border: 3px solid #fff; box-shadow: 0 0 0 3px var(--lima-600), 0 12px 24px -12px rgba(63, 110, 18, .7); color: var(--roxo-900); font-weight: 800; letter-spacing: .02em; }
   .info .avenida b { color: var(--roxo); font-weight: 900; }
+  .avenida .av-txt { flex: 1; }
+  .info .avenida .av-cid { display: block; text-align: center; font-size: 1.25em; margin-top: 4px; }
+  .avenida .av-road { flex: none; width: 66px; height: 46px; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .3)); }
+  @media (max-width: 560px) { .info .avenida { gap: 10px; padding: 12px; font-size: .92rem; } .info .avenida .av-ic { width: 34px; height: 34px; } .info .avenida .av-ic .ic { width: 20px; height: 20px; } .avenida .av-road { width: 40px; height: 30px; } .info .avenida .av-cid { font-size: 1.08em; white-space: nowrap; } }
   .avenida .av-ic { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 4px 10px -4px rgba(0, 0, 0, .35); }
   .info .avenida .av-ic .ic { width: 26px; height: 26px; color: var(--roxo); margin: 0; }
   .info .btns { justify-content: center; }
@@ -1005,6 +1022,7 @@
   .fact { background: linear-gradient(120deg, #e3262f, #b8125a); border-left: 0; padding: 20px 24px; box-shadow: 0 16px 30px -14px rgba(184, 18, 90, .75); }
   .fact b { color: #fff; font-size: 2rem; }
   .fact span { color: #fff; font-size: 1.12rem; font-weight: 800; }
+  .fact b .ic { width: 1.2em; height: 1.2em; margin-left: .25em; vertical-align: -.22em; color: #fff; animation: anda 1.6s ease-in-out infinite; }
   .sabores-t { gap: 14px; }
   .sabores-t .linha { font: 700 1.9rem/1 var(--f-tit); color: var(--roxo-800); }
   .sabores-t img { height: 66px; }
@@ -1018,6 +1036,10 @@
   @media (max-width: 600px) { .wa-float { width: 68px; height: 68px; } .wa-float .ic { width: 36px; height: 36px; } }
   .nocall { display: inline-flex; align-items: center; gap: 10px; margin: 16px 0 0; padding: 10px 16px; border-radius: 16px; background: #fff; border: 2.5px solid #e3262f; color: #b3121b; font-weight: 800; font-size: .95rem; line-height: 1.3; text-align: left; }
   .nocall .ic { flex: none; width: 24px; height: 24px; color: #e3262f; }
+  footer a.f-wa { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-bottom: 10px; }
+  .f-wa-t { display: inline-flex; align-items: center; gap: 8px; font: 700 1.3rem/1.1 var(--f-tit); color: var(--lima-400); }
+  .f-wa-t .ic { width: 1.15em; height: 1.15em; color: #25d366; }
+  .f-wa-n { font-weight: 900; font-size: 1.15rem; color: #fff; letter-spacing: .08em; white-space: nowrap; }
   .f-nocall { display: block; margin-top: 4px; color: #ffb3b8; font-weight: 700; font-size: .9rem; }
   .viagem-band { padding: 10px 0 34px; }
   .vb { display: flex; align-items: center; gap: 24px; max-width: 1100px; margin: 0 auto; padding: 26px 30px; border-radius: var(--r-lg); background: linear-gradient(120deg, var(--roxo-800), var(--roxo)); color: #fff; box-shadow: 0 20px 40px -20px rgba(30, 6, 48, .7); }
@@ -1119,6 +1141,7 @@
     <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></g></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></g></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M5 3 2 6M19 3l3 3"/></g></symbol>
     <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
     <symbol id="i-fan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.6"/><path d="M12 10.4C12 6 14 3 16.5 4s1 5-4.5 6.4ZM13.6 12c4.4 0 7.4 2 6.4 4.5s-5 1-6.4-4.5ZM12 13.6c0 4.4-2 7.4-4.5 6.4s-1-5 4.5-6.4ZM10.4 12C6 12 3 10 4 7.5s5-1 6.4 4.5Z"/></g></symbol>
@@ -1363,7 +1386,7 @@
         <span class="kick k-rosa"><svg class="ic"><use href="#i-tick"/></svg>Carrapaticidas e Antipulgas</span>
         <h3>Está com problemas com <em class="carrapato">CARRAPATOS<svg class="ic"><use href="#i-tick"/></svg></em>? <span>Nós temos a solução!!!</span></h3>
         <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa, venha direto ao Pet Shop TradiCão, pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>, até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
-        <div class="fact"><b>1 ÚNICO CARRAPATO</b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
+        <div class="fact"><b>1 ÚNICO CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
         <ul class="checks">
           <li><svg class="ic"><use href="#i-check"/></svg>Proteção Garantida;</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Produtos de Qualidade;</li>
@@ -1381,8 +1404,8 @@
 
     <div class="feature rev rv" id="vacinas">
       <div class="f-txt">
-        <span class="kick k-azul"><svg class="ic"><use href="#i-syringe"/></svg>Vacinas</span>
-        <h3>Quem AMA, Cuida e VACINA <span>no Tempo Certo!</span></h3>
+        <span class="kick k-azul k-borda"><svg class="ic"><use href="#i-syringe"/></svg>Vacinas</span>
+        <h3 class="h-vac">Quem AMA, Cuida e VACINA <span>no Tempo Certo!</span></h3>
         <p class="p-destaque">Vacinas <b>IMPORTADAS</b> contra <b>VIROSES</b> e também vacinas contra <b>RAIVA</b>, <b>GRIPE</b> e <b>GIÁRDIA</b>, para <b>CÃES</b> e Vacinas contra <b>VIROSES</b> E <b>ANTIRRÁBICA</b> para <b>GATOS</b>.</p>
         <div class="vchips"><span>Viroses</span><span>Raiva</span><span>Gripe</span><span>Giárdia</span></div>
         <h4 class="h-motivos">5 MOTIVOS PARA VACINAR SEU PET</h4>
@@ -1426,9 +1449,9 @@
     </div>
 
     <div class="familias">
-      <button class="bn rv" data-full="img/banner-billydog-familia.jpg" aria-label="Ampliar: toda a família Billy Dog"><img src="img/banner-billydog-familia.jpg" alt="Toda família Billy Dog disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
-      <button class="bn rv" data-full="img/banner-quartz-familia.jpg" aria-label="Ampliar: toda a família Quartz"><img src="img/banner-quartz-familia.jpg" alt="Toda família Quartz disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
-      <button class="bn rv" data-full="img/banner-billycat-familia.jpg" aria-label="Ampliar: toda a família Billy Cat"><img src="img/banner-billycat-familia.jpg" alt="Toda família Billy Cat disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
+      <button class="bn rv" data-full="img/banner-billydog-familia.jpg?v=2" aria-label="Ampliar: toda a família Billy Dog"><img src="img/banner-billydog-familia.jpg?v=2" alt="Toda família Billy Dog disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
+      <button class="bn rv" data-full="img/banner-quartz-familia.jpg?v=2" aria-label="Ampliar: toda a família Quartz"><img src="img/banner-quartz-familia.jpg?v=2" alt="Toda família Quartz disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
+      <button class="bn rv" data-full="img/banner-billycat-familia.jpg?v=2" aria-label="Ampliar: toda a família Billy Cat"><img src="img/banner-billycat-familia.jpg?v=2" alt="Toda família Billy Cat disponível no Pet Shop TradiCão" loading="lazy" width="760" height="760"></button>
     </div>
 
     <div class="quartz bcat rv">
@@ -1550,7 +1573,7 @@
           <h3><svg class="ic"><use href="#i-pin"/></svg>Endereço</h3>
           <p class="addr">Av. Copacabana, Nº 1407 · Bairro Floresta<small>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo · Cruzeiro do Sul/AC</small></p>
         </div>
-        <p class="avenida"><span class="av-ic"><svg class="ic"><use href="#i-park"/></svg></span><span>ESTAMOS EM UMA DAS <b>PRINCIPAIS AVENIDAS DE CRUZEIRO DO SUL</b>.</span></p>
+        <p class="avenida"><span class="av-ic"><svg class="ic"><use href="#i-park"/></svg></span><span class="av-txt">ESTAMOS EM UMA DAS <b>PRINCIPAIS AVENIDAS DE</b><b class="av-cid">CRUZEIRO DO SUL/AC</b></span><svg class="av-road" viewBox="0 0 80 56" aria-hidden="true"><path d="M30 2h20l28 52H2z" fill="#4a4a55"/><path d="M30 2 2 54M50 2l28 52" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M40 6v8M40 20v10M40 36v14" stroke="#ffd43b" stroke-width="3" stroke-linecap="round"/></svg></p>
         <ul class="amen">
           <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>COBERTO, AMPLO E GRÁTIS</small></span></li>
           <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>ENTRADA E ESTACIONAMENTO</small></span></li>
@@ -1558,8 +1581,8 @@
           <li><svg class="ic"><use href="#i-bag"/></svg><span>Compre como preferir<small>NA LOJA, RETIRADA OU ENTREGA</small></span></li>
         </ul>
         <div class="btns">
-          <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
           <a class="btn btn-wa btn-sm js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>(68) 99986 - 8237</a>
+          <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
         </div>
         <div class="aviso" role="note"><div class="av-top"><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span><b>ATENÇÃO!</b><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span></div><p>NÃO ATENDEMOS LIGAÇÕES.<br>SOMENTE MENSAGENS E ÁUDIOS PELO WHATSAPP.</p></div>
       </div>
@@ -1594,7 +1617,7 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Avaliações</span>
-      <h2>O que os CLIENTES<br><span class="hl">mais ELOGIAM</span></h2>
+      <h2>O que os CLIENTES mais<br><span class="hl">ELOGIAM</span></h2>
       <p><b class="frase marca-amor">A nossa MAIOR marca é o AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
     </div>
     <div class="reviews">
@@ -1603,7 +1626,7 @@
         <span class="stars big" aria-label="5 estrelas"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
         <b>73 clientes</b>
         <p>deram nota máxima para o Pet Shop TradiCão no Google.</p>
-        <a class="btn btn-lima btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">Venha conhecer <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-lima btn-sm js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">VENHAM CONHECER <svg class="ic"><use href="#i-arrow"/></svg></a>
         <img class="seal-mini" src="img/logo-tradicao.png" alt="" width="512" height="512" loading="lazy">
       </div>
       <div class="bubbles-q">
@@ -1648,11 +1671,11 @@
       <span class="eyebrow">Serviços</span>
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho e Tosa<br>Estética Animal</span></h2>
-        <p><b class="frase">Agende com ANTECEDÊNCIA<br>Um Banho de Excelência Para o Seu CãoPanheiro!</b> <b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet. Se for usar o Leva &amp; Traz, mande também o <span class="dest">ENDEREÇO para a COLETA</span>.</b></p>
-        <p class="aviso-agenda"><svg class="ic"><use href="#i-clock"/></svg><span>O agendamento deve ser feito com <b>NO MÍNIMO 1 DIA DE ANTECEDÊNCIA</b>. Não conseguimos atender pedidos para o mesmo dia.</span></p>
+        <p><b class="frase">Agende com ANTECEDÊNCIA<br>Um Banho de Excelência Para o Seu CãoPanheiro!</b> <b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet. Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></p>
+        <p class="aviso-agenda"><svg class="ic"><use href="#i-cal"/></svg><span>O agendamento deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
       </div>
       <ul class="checks">
-        <li><svg class="ic"><use href="#i-check"/></svg><b>Banho, Tosa e Estética Animal feitos com todo CUIDADO e CARINHO;</b></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><b>Banho, Tosa e Estética Animal feitos com todo<br>CUIDADO e CARINHO;</b></li>
         <li><svg class="ic"><use href="#i-check"/></svg><b>Combine o Leva &amp; Traz e nem precisa sair de casa;</b></li>
         <li><svg class="ic"><use href="#i-check"/></svg><b>Aproveite para levar a RAÇÃO e os MEDICAMENTOS e VACINAS do mês;</b></li>
       </ul>
@@ -1708,7 +1731,7 @@
       </div>
       <div>
         <h4>Contato</h4>
-        <a class="js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão.">WhatsApp (68) 99986 - 8237</a>
+        <a class="js-wa f-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><span class="f-wa-t"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp<svg class="ic"><use href="#i-wa"/></svg></span><span class="f-wa-n">(68) 99986 - 8237</span></a>
         <span class="f-nocall">NÃO ATENDEMOS LIGAÇÕES: SOMENTE MENSAGENS E ÁUDIOS.</span>
         <a href="https://www.instagram.com/petshoptradicaoczsacoficial/" target="_blank" rel="noopener">Instagram</a>
       </div>
