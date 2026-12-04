@@ -59,12 +59,13 @@
   .btn-sm { padding: 11px 18px; font-size: .95rem; }
 
   .eyebrow { display: inline-flex; align-items: center; gap: 8px; font: 700 .8rem/1 var(--f-txt); letter-spacing: .14em; text-transform: uppercase; color: var(--magenta); }
-  .eyebrow::before { content: ""; width: 26px; height: 3px; border-radius: 3px; background: currentColor; }
+  .eyebrow::before { content: ""; width: 20px; height: 20px; flex: none; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(-90 12 12)'%3E%3Cellipse cx='12' cy='16.2' rx='4.6' ry='4'/%3E%3Ccircle cx='5.4' cy='10.6' r='2.2'/%3E%3Ccircle cx='9' cy='6.2' r='2.3'/%3E%3Ccircle cx='15' cy='6.2' r='2.3'/%3E%3Ccircle cx='18.6' cy='10.6' r='2.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(-90 12 12)'%3E%3Cellipse cx='12' cy='16.2' rx='4.6' ry='4'/%3E%3Ccircle cx='5.4' cy='10.6' r='2.2'/%3E%3Ccircle cx='9' cy='6.2' r='2.3'/%3E%3Ccircle cx='15' cy='6.2' r='2.3'/%3E%3Ccircle cx='18.6' cy='10.6' r='2.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat; }
   .sec { padding: clamp(72px, 9vw, 120px) 0; position: relative; }
   .sec-head { max-width: 680px; margin-bottom: 48px; }
   .sec-head h2 { font-size: clamp(2.1rem, 4.4vw, 3.3rem); margin: 14px 0 16px; color: var(--roxo-800); }
   .sec-head p { color: var(--muted); font-size: 1.1rem; }
   .sec-head.center { margin-inline: auto; text-align: center; }
+  .sec-head.sh-onde { max-width: 760px; }
   .hl { color: var(--magenta); }
 
   /* Padrão de patinhas */
@@ -223,6 +224,7 @@
   .checks { list-style: none; padding: 0; margin: 28px 0 34px; display: grid; gap: 14px; }
   .checks li { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; }
   .checks li .ic { width: 26px; height: 26px; color: #fff; background: var(--lima-600); border-radius: 50%; padding: 5px; flex: none; }
+  .checks-tick li .ic { background: none; padding: 0; width: 28px; height: 28px; color: #e0441b; animation: anda 1.6s ease-in-out infinite; }
 
   /* Leva & Traz */
   .taxi { color: #fff; overflow: hidden; background: radial-gradient(900px 500px at 50% 0%, rgba(80, 120, 230, .45), transparent 70%), linear-gradient(180deg, #1a3c93 0%, #142c74 45%, #121f5a 80%, #1c1650 100%); padding-bottom: clamp(56px, 6vw, 84px); }
@@ -596,6 +598,9 @@
   .kick .ic { width: 18px; height: 18px; }
   .k-rosa { background: var(--magenta); }
   .k-azul { background: #1660b8; }
+  .pata-list { list-style: none; padding: 0; margin: 0 0 4px; display: grid; gap: 8px; }
+  .pata-list li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; }
+  .pata-list .ic { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--magenta); }
   .feature h3 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); color: var(--roxo-800); margin: 16px 0 12px; }
   .feature h3 span { color: var(--magenta); display: block; }
   .feature h3 .carrapato { font-style: normal; color: #e0441b; white-space: nowrap; }
@@ -820,10 +825,12 @@
   .pv .chips span { background: #fff; color: var(--t2); font: 700 .9rem/1 var(--f-tit); letter-spacing: .01em; padding: 8px 13px; border: 2px solid var(--t2); box-shadow: 3px 3px 0 color-mix(in srgb, var(--t2) 45%, transparent), 0 8px 14px -6px rgba(0,0,0,.35); transition: transform .2s var(--ease); }
   .ptile:hover .pv .chips span { transform: translateY(-2px); }
   .t-lima .pv .bag { position: absolute; top: 12px; left: 0; right: 0; margin: 0 auto; height: 66%; }
-  .t-lima .pv .chips { flex-wrap: nowrap; gap: 5px; left: 6px; right: 6px; }
+  .t-lima .pv .chips { flex-wrap: wrap; gap: 5px; left: 6px; right: 6px; }
   .t-lima .pv .chips span { font-size: .78rem; padding: 7px 8px; white-space: nowrap; }
+  .t-lima .pv .chips span:nth-child(n+4) { display: inline-block; }
+  .t-lima .pv .bag { height: 62%; top: 6px; }
   .ptile { border: 4px solid var(--t2); }
-  @media (max-width: 600px) { .ptile { border-width: 3px; } .t-lima .pv .bag { height: 64%; top: 8px; } .t-lima .pv .chips span { font-size: .58rem; padding: 4px 5px; } }
+  @media (max-width: 600px) { .ptile { border-width: 3px; } .t-lima .pv .bag { height: 58%; top: 6px; } .t-lima .pv .chips span { font-size: .58rem; padding: 4px 5px; } }
   @media (max-width: 600px) { .pv .chips { gap: 4px; bottom: 10px; } .pv .chips span { font-size: .66rem; padding: 5px 7px; border-width: 1.5px; box-shadow: 2px 2px 0 color-mix(in srgb, var(--t2) 45%, transparent); } }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1038,7 +1045,7 @@
   @media (max-width: 600px) { .wa-float { width: 68px; height: 68px; } .wa-float .ic { width: 36px; height: 36px; } }
   .nocall { display: inline-flex; align-items: center; gap: 10px; margin: 16px 0 0; padding: 10px 16px; border-radius: 16px; background: #fff; border: 2.5px solid #e3262f; color: #b3121b; font-weight: 800; font-size: .95rem; line-height: 1.3; text-align: left; }
   .nocall .ic { flex: none; width: 24px; height: 24px; color: #e3262f; }
-  footer a.f-wa { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-bottom: 10px; }
+  footer a.f-wa { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; margin-bottom: 10px; }
   .f-wa-t { display: inline-flex; align-items: center; gap: 8px; font: 700 1.3rem/1.1 var(--f-tit); color: var(--lima-400); }
   .f-wa-t .ic { width: 1.15em; height: 1.15em; color: #25d366; }
   .f-wa-n { font-weight: 900; font-size: 1.15rem; color: #fff; letter-spacing: .08em; white-space: nowrap; }
@@ -1106,7 +1113,7 @@
   .hero .ctas .btn-entrega { padding: 12px 32px 12px 26px; gap: 14px; box-shadow: 0 0 0 6px rgba(255, 255, 255, .25), 0 18px 36px -12px rgba(140, 198, 63, 1); transform: scale(1.06); }
   .hero .ctas .btn-entrega:hover { transform: scale(1.06) translateY(-2px); }
   .btn-entrega .ic { width: 34px; height: 34px; }
-  .btn-entrega .be-t { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; }
+  .btn-entrega .be-t { display: flex; flex-direction: column; align-items: center; line-height: 1; }
   .btn-entrega .be-t small { font-size: .95rem; font-weight: 700; }
   .btn-entrega .be-t b { font: 800 1.75rem/1 var(--f-tit); letter-spacing: .01em; }
   @media (max-width: 600px) { .hero .ctas { gap: 20px; } .hero .ctas .btn-entrega { transform: none; } .hero .ctas .btn-entrega:hover { transform: translateY(-2px); } }
@@ -1307,7 +1314,7 @@
     </div>
     <div class="ped-card ped-viagem rv" id="viagem">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-boat"/></svg><svg class="ic"><use href="#i-plane"/></svg></span><div><span class="eyebrow">Outras Cidades</span><h3>Vai de Barco ou de Avião</h3></div></div>
-      <p class="ped-sub">Vale do Juruá e cidades do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
+      <p class="ped-sub">Vale do Juruá e CIDADES do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
       <p class="ped-obs"><b>GUAJARÁ/AM:</b> enviamos pelo <b>TÁXI LOTAÇÃO</b>.<br><b>MÂNCIO LIMA, RODRIGUES ALVES, TARAUACÁ e FEIJÓ:</b> enviamos por <b>TÁXI, ÔNIBUS ou TRANSPORTADORA</b>.</p>
       <form class="form" id="viagemForm" novalidate>
       <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea></div>
@@ -1340,7 +1347,7 @@
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
-        <div class="pv"><div class="paws"></div><img class="bag" src="img/racao-quartz-hd.webp" alt="Pacote da ração Quartz Hard Training" loading="lazy" width="1784" height="2000"><div class="chips"><span>Quartz</span><span>Billy Dog</span><span>Billy Cat</span></div></div>
+        <div class="pv"><div class="paws"></div><img class="bag" src="img/racao-quartz-hd.webp" alt="Pacote da ração Quartz Hard Training" loading="lazy" width="1784" height="2000"><div class="chips"><span>Quartz Cães</span><span>Quartz Gatos</span><span>Billy Dog</span><span>Billy Cat</span></div></div>
         <div class="body"><h3>Rações</h3><p>Para cães e gatos de todas as idades e portes, com toda a linha Nutridani Alimentos.</p><a class="go" href="#racoes">Ver as rações <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="ptile rv t-azul">
@@ -1358,7 +1365,7 @@
     </div>
     <div class="higiene rv">
       <span class="h-ic"><svg class="ic"><use href="#i-soap"/></svg></span>
-      <div class="h-txt"><span class="eyebrow">Um dos nossos fortes</span><h3>Produtos de Higienização Canina e Felina</h3><p>Temos muitas variedades para o seu cão e o seu gato.</p></div>
+      <div class="h-txt"><span class="eyebrow">Um dos nossos fortes</span><h3>Produtos de Higienização Canina e Felina</h3><p>Temos muitas VARIEDADES para o seu CÃO e o seu GATO.</p></div>
       <a class="btn btn-roxo js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre os produtos de higienização para cães e gatos."><svg class="ic"><use href="#i-wa"/></svg>Consultar produtos</a>
     </div>
     <div class="extras rv" aria-label="Outros produtos">
@@ -1387,12 +1394,12 @@
       <div class="f-txt">
         <span class="kick k-rosa"><svg class="ic"><use href="#i-tick"/></svg>Carrapaticidas e Antipulgas</span>
         <h3>Está com problemas com <em class="carrapato">CARRAPATOS<svg class="ic"><use href="#i-tick"/></svg></em>? <span>Nós temos a solução!!!</span></h3>
-        <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa, venha direto ao Pet Shop TradiCão, pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>, até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
-        <div class="fact"><b>1 ÚNICO CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
-        <ul class="checks">
-          <li><svg class="ic"><use href="#i-check"/></svg>Proteção Garantida;</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Produtos de Qualidade;</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Atendimento Especializado Com Orientação Honesta;</li>
+        <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa,<br>venha direto ao Pet Shop TradiCão,<br>pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>,<br>até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
+        <div class="fact"><b>1 HUM ÚNICO CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
+        <ul class="checks checks-tick">
+          <li><svg class="ic"><use href="#i-tick"/></svg>Proteção Garantida;</li>
+          <li><svg class="ic"><use href="#i-tick"/></svg>Produtos de Qualidade;</li>
+          <li><svg class="ic"><use href="#i-tick"/></svg>Atendimento Especializado Com Orientação Honesta;</li>
         </ul>
         <p class="brand-line"><small>Marcas:</small> NexGard · Simparic · WellPet</p>
         <a class="btn btn-wa js-wa btn-vacinas" href="#" data-msg="Olá! Vim pelo site e quero saber sobre carrapaticidas e antipulgas."><svg class="ic"><use href="#i-wa"/></svg>PERGUNTAR O PREÇO</a>
@@ -1548,10 +1555,10 @@
 
 <section class="sec visit" id="onde">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head sh-onde rv">
       <span class="eyebrow">Onde Estamos</span>
       <h2>Venha visitar o<br><span class="hl">Pet Shop TradiCão</span></h2>
-      <p><b class="frase frase-big">O Lugar Ideal para o seu Pet é Aqui&nbsp;!</b> <strong class="forte">Estamos localizados no final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</strong></p>
+      <p><b class="frase frase-big">O Lugar Ideal para o seu Pet é Aqui&nbsp;!</b> <strong class="forte">Estamos localizados no final da ladeira do Bode,<br>acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</strong></p>
     </div>
     <figure class="fachada rv">
       <img src="img/fachada.jpg" alt="Fachada do Pet Shop &amp; Banho e Tosa TradiCão, com o letreiro em forma de coleira" loading="lazy" width="1300" height="632">
@@ -1617,7 +1624,7 @@
 
 <section class="sec" id="avaliacoes">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head center rv">
       <span class="eyebrow">Avaliações</span>
       <h2>O que os CLIENTES mais<br><span class="hl">ELOGIAM</span></h2>
       <p><b class="frase marca-amor">A nossa MAIOR marca é o AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
@@ -1673,7 +1680,8 @@
       <span class="eyebrow">Serviços</span>
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho e Tosa<br>Estética Animal</span></h2>
-        <p><b class="frase">Agende com ANTECEDÊNCIA<br>Um Banho de Excelência Para o Seu CãoPanheiro!</b> <b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet. Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></p>
+        <p><b class="frase">Agende com ANTECEDÊNCIA<br>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
+        <ul class="pata-list"><li><svg class="ic"><use href="#i-paw"/></svg><b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</b></li><li><svg class="ic"><use href="#i-paw"/></svg><b>Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></li></ul>
         <p class="aviso-agenda"><svg class="ic"><use href="#i-cal"/></svg><span>O agendamento deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
       </div>
       <ul class="checks">
