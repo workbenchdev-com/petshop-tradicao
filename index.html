@@ -966,6 +966,8 @@
   .info .avenida { align-items: center; gap: 14px; padding: 14px 18px; background: linear-gradient(135deg, var(--lima-400), var(--lima)); border: 3px solid #fff; box-shadow: 0 0 0 3px var(--lima-600), 0 12px 24px -12px rgba(63, 110, 18, .7); color: var(--roxo-900); font-weight: 800; letter-spacing: .02em; }
   .info .avenida b { color: var(--roxo); font-weight: 900; }
   .avenida .av-txt { flex: 1; }
+  .info .avenida .av-l1 { display: block; white-space: nowrap; font-size: .86em; letter-spacing: 0; }
+  @media (max-width: 560px) { .info .avenida .av-l1 { white-space: normal; } }
   .info .avenida .av-cid { display: block; text-align: center; font-size: 1.25em; margin-top: 4px; }
   .avenida .av-road { flex: none; width: 66px; height: 46px; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .3)); }
   @media (max-width: 560px) { .info .avenida { gap: 10px; padding: 12px; font-size: .92rem; } .info .avenida .av-ic { width: 34px; height: 34px; } .info .avenida .av-ic .ic { width: 20px; height: 20px; } .avenida .av-road { width: 40px; height: 30px; } .info .avenida .av-cid { font-size: 1.08em; white-space: nowrap; } }
@@ -1573,7 +1575,7 @@
           <h3><svg class="ic"><use href="#i-pin"/></svg>Endereço</h3>
           <p class="addr">Av. Copacabana, Nº 1407 · Bairro Floresta<small>No final da ladeira do Bode, acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo · Cruzeiro do Sul/AC</small></p>
         </div>
-        <p class="avenida"><span class="av-ic"><svg class="ic"><use href="#i-park"/></svg></span><span class="av-txt">ESTAMOS EM UMA DAS <b>PRINCIPAIS AVENIDAS DE</b><b class="av-cid">CRUZEIRO DO SUL/AC</b></span><svg class="av-road" viewBox="0 0 80 56" aria-hidden="true"><path d="M30 2h20l28 52H2z" fill="#4a4a55"/><path d="M30 2 2 54M50 2l28 52" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M40 6v8M40 20v10M40 36v14" stroke="#ffd43b" stroke-width="3" stroke-linecap="round"/></svg></p>
+        <p class="avenida"><span class="av-ic"><svg class="ic"><use href="#i-park"/></svg></span><span class="av-txt"><span class="av-l1">ESTAMOS EM UMA DAS <b>PRINCIPAIS AVENIDAS DE</b></span><b class="av-cid">CRUZEIRO DO SUL/AC</b></span><svg class="av-road" viewBox="0 0 80 56" aria-hidden="true"><path d="M30 2h20l28 52H2z" fill="#4a4a55"/><path d="M30 2 2 54M50 2l28 52" stroke="#fff" stroke-width="2.5" fill="none"/><path d="M40 6v8M40 20v10M40 36v14" stroke="#ffd43b" stroke-width="3" stroke-linecap="round"/></svg></p>
         <ul class="amen">
           <li><svg class="ic"><use href="#i-park"/></svg><span>Estacionamento<small>COBERTO, AMPLO E GRÁTIS</small></span></li>
           <li><svg class="ic"><use href="#i-access"/></svg><span>Acessível<small>ENTRADA E ESTACIONAMENTO</small></span></li>
