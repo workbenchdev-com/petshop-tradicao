@@ -600,7 +600,7 @@
   .k-azul { background: #1660b8; }
   .pata-list { list-style: none; padding: 0; margin: 0 0 4px; display: grid; gap: 8px; }
   .pata-list li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.5; }
-  .pata-list .ic { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--magenta); }
+  .pata-list .ic { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--magenta); transform: rotate(-45deg); }
   .feature h3 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); color: var(--roxo-800); margin: 16px 0 12px; }
   .feature h3 span { color: var(--magenta); display: block; }
   .feature h3 .carrapato { font-style: normal; color: #e0441b; white-space: nowrap; }
@@ -671,6 +671,14 @@
   .aviso-agenda .ag-l { display: block; white-space: nowrap; }
   @media (max-width: 560px) { .aviso-agenda .ag-l { white-space: normal; } }
   .aviso-agenda .ic { width: 32px; height: 32px; }
+  .aviso-agenda.ag-forte { gap: 16px; padding: 16px 20px; background: linear-gradient(135deg, #fff3b8, #ffd86b); border: 3px solid #e3262f; box-shadow: 0 0 0 4px #fff, 0 0 0 7px #f5c542, 0 14px 26px -12px rgba(227, 38, 47, .55); color: var(--roxo-900); font-size: 1.05rem; font-weight: 800; }
+  .aviso-agenda.ag-forte strong { color: #c41d25; font-weight: 900; }
+  .aviso-agenda.ag-forte b { font-size: 1.15em; }
+  .checks.checks-pata li .ic { background: none; padding: 0; width: 26px; height: 26px; color: var(--magenta); transform: rotate(-45deg); }
+  .ag-ics { flex: none; display: flex; flex-direction: column; gap: 8px; }
+  .ag-ics span { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #e3262f; box-shadow: 0 4px 10px -4px rgba(150, 10, 20, .6); }
+  .aviso-agenda.ag-forte .ag-ics .ic { width: 26px; height: 26px; color: #fff; }
+  @media (max-width: 560px) { .aviso-agenda.ag-forte { padding: 14px; gap: 12px; font-size: .98rem; } .ag-ics span { width: 40px; height: 40px; } .aviso-agenda.ag-forte .ag-ics .ic { width: 22px; height: 22px; } }
   .frase { display: block; font: 700 1.2rem/1.3 var(--f-tit); color: var(--magenta); margin-bottom: 6px; }
   .final .frase, .taxi .frase { color: var(--lima-400); }
   .rb-wrap { overflow: hidden; padding: 14px 0; margin: -14px 0; position: relative; z-index: 2; }
@@ -984,6 +992,8 @@
   .info .btns .btn-roxo { border: 3px solid #fff; box-shadow: 0 0 0 3px var(--roxo), 0 12px 24px -12px rgba(93, 28, 128, .7); }
   .amen small { font-weight: 800; color: var(--roxo-800); letter-spacing: .02em; font-size: .86rem; }
   .ig-tit { width: .8em; height: .8em; vertical-align: -.06em; margin-right: .18em; }
+  .frase .ag-ant { display: block; font-size: 1.5em; line-height: 1.15; margin-bottom: 4px; }
+  .ig-tit.ig-fim { margin-right: 0; margin-left: .18em; }
   .insta-sub b { font-weight: 800; color: var(--roxo-800); }
   .marca-amor { font-size: clamp(1.5rem, 3vw, 2rem); display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .marca-amor .ic { width: 1.2em; height: 1.2em; color: #e3262f; animation: beat 1.8s ease-in-out infinite; }
@@ -1061,7 +1071,8 @@
   .vb .btn { flex: none; }
   @media (max-width: 900px) { .vb { flex-direction: column; text-align: center; padding: 24px 20px; } }
   .btn-ghost-dark { background: #fff; color: var(--roxo-800); border: 2px solid var(--roxo); }
-  @media (max-width: 600px) { .final .seal { width: 210px; } }
+  .final .seal { width: 400px; max-width: 80vw; }
+  @media (max-width: 600px) { .final .seal { width: 290px; } }
   .hero-side { display: flex; flex-direction: column; align-items: center; gap: 34px; width: 100%; }
   .hero-brand { display: flex; flex-direction: column; align-items: center; gap: 16px; }
   .hero-brand img { width: clamp(280px, 27vw, 370px); height: auto; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .4)); animation: bob 5s ease-in-out infinite; }
@@ -1101,13 +1112,44 @@
   .sec-head p.p-negrito { font-weight: 800; color: var(--roxo-800); }
   .ped-obs { margin: -4px 0 18px; padding: 10px 14px; border-radius: 14px; background: #fff6d6; border: 2px solid #f5c542; color: var(--roxo-900); font-weight: 600; font-size: .92rem; line-height: 1.4; }
   .ped-obs b { font-weight: 800; }
+  .brand-line.bl-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 12px; text-align: center; }
+  .brand-line.bl-logos small { flex-basis: 100%; }
+  .bl { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 10px; background: #fff; border: 2px solid #e4e0ea; box-shadow: 0 4px 10px -6px rgba(40, 20, 60, .35); font: 700 1.25rem/1 Arial, Helvetica, sans-serif; letter-spacing: -.01em; }
+  .bl-nex { color: #1f5fb4; gap: 0; }
+  .bl-nex b { color: #2b86d9; font-weight: 700; }
+  .bl-simp { color: #1d5a2c; font-style: italic; }
+  .bl-simp i { width: 13px; height: 13px; background: linear-gradient(135deg, #f2b705 50%, #3c8d3f 50%); transform: rotate(45deg); }
+  .bl-well { background: #c4561b; border-color: #c4561b; color: #fff; }
+  .fact { align-items: center; text-align: center; }
+  .fact b .f-carr { display: block; margin-top: 4px; white-space: nowrap; font: inherit; color: inherit; }
+  .fact b .ic.ic-antes { margin-left: 0; margin-right: .25em; animation-delay: -.8s; }
+  .feature h3.h-carr { width: fit-content; max-width: 100%; }
+  .feature h3 .carrapato.c-linha { display: block; text-align: center; }
+  .feature h3 .carrapato .ic.ic-antes { margin-left: 0; margin-right: .18em; animation-delay: -.8s; }
+  .feature h3 .carrapato i { font-style: normal; color: var(--roxo-900); }
+  .vc p { font-weight: 800; color: var(--roxo-900); }
+  .ped-obs.ped-taxa { margin: 4px 0 16px; text-align: center; }
+  .f-foto { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: .9rem; font-weight: 700; color: var(--roxo-900); }
+  .f-foto .ic { width: 18px; height: 18px; color: var(--lima-600); flex: none; }
+  .f-foto b { color: var(--magenta); font-weight: 900; }
   .form .btn-wa { border: 3px solid #fff; box-shadow: 0 0 0 3px var(--wa-600), 0 14px 30px -12px rgba(31, 182, 85, .8); }
   .field label .lb-forte { font-weight: 900; color: var(--magenta); }
   .perk p { font-weight: 800; opacity: 1; }
   .proof .mini small { font-weight: 800; color: #fff; }
+  .proof .mini { font-size: 1.35rem; gap: 12px; }
+  .proof .mini small { font-size: .82em; }
+  .proof .mini .ic { width: 40px; height: 40px; }
+  .proof .sep { height: 56px; }
+  @media (max-width: 560px) { .proof .mini { font-size: 1.15rem; } .proof .mini .ic { width: 34px; height: 34px; } }
   .hero .ctas { align-items: center; gap: 18px 30px; }
   .hero p.lead { text-wrap: balance; }
   .hero p.lead .nw { white-space: nowrap; }
+  @media (max-width: 560px) { #e-pedido { min-height: 142px; } }
+  .sec-head p.p-ent { max-width: none; text-align: center; }
+  .sec-head p.p-ent .nw { white-space: nowrap; }
+  @media (max-width: 760px) { .sec-head p.p-ent .nw { white-space: normal; } }
+  .hero p.lead.lead-c { max-width: none; text-align: center; text-wrap: wrap; }
+  @media (max-width: 760px) { .hero p.lead.lead-c .nw { white-space: normal; } }
   .hero .ctas .btn { border: 3px solid #fff; }
   .hero .ctas .btn-wa { box-shadow: 0 0 0 5px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(37, 211, 102, .8); }
   .hero .ctas .btn-entrega { padding: 12px 32px 12px 26px; gap: 14px; box-shadow: 0 0 0 6px rgba(255, 255, 255, .25), 0 18px 36px -12px rgba(140, 198, 63, 1); transform: scale(1.06); }
@@ -1218,11 +1260,11 @@
       <p class="kicker">Pet Shop <span>TradiCão</span></p>
       <p class="kicker-bt">Banho e Tosa</p>
       <h1><span class="q">“</span>O Mundo Pet Aos Seus <span class="nw"><span class="g">Pés<span class="pt">...!!!</span><svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="prata" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9aa3ad"/><stop offset=".3" stop-color="#f4f6f8"/><stop offset=".55" stop-color="#b8c0c8"/><stop offset=".8" stop-color="#ffffff"/><stop offset="1" stop-color="#a7b0ba"/></linearGradient></defs><path d="M3 14C50 4 140 2 197 10" fill="none" stroke="url(#prata)" stroke-width="6" stroke-linecap="round"/></svg></span><span class="q">”</span></span></h1>
-      <p class="lead">Rações para CÃES e GATOS, Vacinas, Carrapaticidas e Antipulgas, Vermífugos, Petiscos, Acessórios e Produtos Pet em Geral. O maior MIX de PRODUTOS do estado,<br>com o melhor <span class="nw">Custo X Benefício do Mercado,</span><br>agregando PREÇO a QUALIDADE.</p>
+      <p class="lead lead-c"><span class="nw">Rações para CÃES e GATOS, Vacinas, Carrapaticidas e Antipulgas,</span><br><span class="nw">Vermífugos, Petiscos, Acessórios e Produtos Pet em Geral.</span><br>O maior MIX de PRODUTOS do estado,<br>com o melhor <span class="nw">Custo X Benefício do Mercado,</span><br>agregando PREÇO a QUALIDADE.</p>
       <div class="ctas">
-        <a class="btn btn-wa" href="#contato"><svg class="ic"><use href="#i-wa"/></svg>Pedir Pelo WhatsApp</a>
-        <a class="btn btn-lima btn-entrega" href="#pedidos"><svg class="ic"><use href="#i-van"/></svg><span class="be-t"><small>Pedir Com</small><b>Entrega</b></span></a>
-        <a class="btn btn-ghost" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
+        <a class="btn btn-wa" href="#contato"><svg class="ic"><use href="#i-wa"/></svg>PEDIR Pelo WhatsApp</a>
+        <a class="btn btn-lima btn-entrega" href="#pedidos"><svg class="ic"><use href="#i-van"/></svg><span class="be-t"><small>PEDIR Com</small><b>Entrega</b></span></a>
+        <a class="btn btn-ghost" href="#onde"><svg class="ic"><use href="#i-pin"/></svg>Como CHEGAR</a>
       </div>
       <div class="aviso" role="note"><div class="av-top"><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span><b>ATENÇÃO!</b><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span></div><p>NÃO ATENDEMOS LIGAÇÕES.<br>SOMENTE MENSAGENS E ÁUDIOS PELO WHATSAPP.</p></div>
       <div class="proof">
@@ -1291,13 +1333,13 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Pedidos com Entrega</span>
       <h2 id="pedidos-t">Peça e Receba <span class="hl">Onde Estiver</span></h2>
-      <p>Entregamos em Cruzeiro do Sul e enviamos para as CIDADES VIZINHAS<br>pelos BARCOS e pelas agências de viagem (AVIÃO).<br>Preencha a MENSAGEM já vai pronta para o nosso WhatsApp.</p>
+      <p class="p-ent"><span class="nw">Entregamos em Cruzeiro do Sul e enviamos para as</span><br><span class="nw">CIDADES VIZINHAS pelos BARCOS e pelas agências de viagem (AVIÃO).</span><br><span class="nw">Preencha a MENSAGEM já vai pronta para o nosso WhatsApp.</span></p>
     </div>
     <div class="ped-grid">
     <div class="ped-card rv" id="entrega">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-van"/></svg></span><div><span class="eyebrow">Cruzeiro do Sul</span><h3>Entrega na Cidade</h3></div></div>
       <form class="form" id="entregaForm" novalidate>
-      <div class="field"><label for="e-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 1 saco de ração Quartz Supreme+ 15 kg e 1 antipulgas" required></textarea></div>
+      <div class="field"><label for="e-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 01 Saca de Ração Quartz Supreme+ Adultos ( Frango e Arroz ) de 20 Kg + 01 Carrapaticida + 01 Vermífugo de Qualidade Para 40 Kg." required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg>Se Possível Enviar uma <b>FOTO do PRODUTO</b></p></div>
       <div class="field"><label for="e-end">Endereço da entrega</label><input id="e-end" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" required></div>
       <div class="field"><label for="e-contato">Contato</label><input id="e-contato" name="contato" autocomplete="name" placeholder="Seu nome e telefone" required></div>
       <fieldset class="field"><legend>Forma de pagamento</legend><div class="pills">
@@ -1307,6 +1349,7 @@
       <label><input type="radio" name="pag" value="Dinheiro"><span>Dinheiro</span></label>
       </div></fieldset>
       <div class="field" id="e-troco-wrap" hidden><label for="e-troco">Troco para quanto? <small>(opcional)</small></label><input id="e-troco" name="troco" inputmode="decimal" placeholder="Ex.: R$ 100"></div>
+      <p class="ped-obs ped-taxa"><b>Obs.:</b> Tem a <b>TAXA DE ENTREGA</b> e o <b>FRETE</b> é por conta do <b>CLIENTE COMPRADOR</b>.</p>
       <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar PEDIDO pelo WhatsApp</button>
       <p class="note">O WhatsApp abre com a mensagem pronta. É só TOCAR em ENVIAR.</p>
       <p class="note"><a href="#viagem">Mora em outra CIDADE? Enviamos por BARCO ou AVIÃO</a></p>
@@ -1317,7 +1360,7 @@
       <p class="ped-sub">Vale do Juruá e CIDADES do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
       <p class="ped-obs"><b>GUAJARÁ/AM:</b> enviamos pelo <b>TÁXI LOTAÇÃO</b>.<br><b>MÂNCIO LIMA, RODRIGUES ALVES, TARAUACÁ e FEIJÓ:</b> enviamos por <b>TÁXI, ÔNIBUS ou TRANSPORTADORA</b>.</p>
       <form class="form" id="viagemForm" novalidate>
-      <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea></div>
+      <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg>Se Possível Enviar uma <b>FOTO do PRODUTO</b></p></div>
       <div class="field"><label for="v-cidade">Cidade de destino</label><select id="v-cidade" name="cidade" required><option value="">Escolha a cidade</option><optgroup label="Acre"><option>Mâncio Lima (AC)</option><option>Rodrigues Alves (AC)</option><option>Porto Walter (AC)</option><option>Marechal Thaumaturgo (AC)</option><option>Tarauacá (AC)</option><option>Feijó (AC)</option></optgroup><optgroup label="Amazonas"><option>Guajará (AM)</option><option>Ipixuna (AM)</option><option>Eirunepé (AM)</option><option>Envira (AM)</option><option>Itamarati (AM)</option><option>Carauari (AM)</option></optgroup><option value="Outros">Outros</option></select></div>
       <div class="field" id="v-outra-w" hidden><label for="v-outra">Qual cidade?</label><input id="v-outra" name="outra" autocomplete="off" placeholder="Escreva o nome da cidade"></div>
       <fieldset class="field"><legend>Como vai o envio?</legend><div class="pills">
@@ -1328,6 +1371,7 @@
       <div class="field"><label for="v-transp" id="v-transp-l">Nome do barco</label><input id="v-transp" name="transp" placeholder="Ex.: B/M Comandante..." required></div>
       <div class="field"><label for="v-nome">Nome de quem vai receber</label><input id="v-nome" name="nome" autocomplete="name" placeholder="Nome completo" required></div>
       <div class="field"><label for="v-contato">Contato de quem vai receber</label><input id="v-contato" name="contato" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></div>
+      <p class="ped-obs ped-taxa"><b>Obs.:</b> Tem a <b>TAXA DE ENTREGA</b> e o <b>FRETE</b> é por conta do <b>CLIENTE COMPRADOR</b>.</p>
       <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar PEDIDO pelo WhatsApp</button>
       <p class="note">O WhatsApp abre com a mensagem pronta. É só TOCAR em ENVIAR.</p>
       </form>
@@ -1343,7 +1387,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Produtos</span>
       <h2>Tudo Para a SAÚDE e<br>BEM-ESTAR do seu<br><span class="hl">CÃO e GATO</span></h2>
-      <p><b class="frase">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>pelo WhatsApp.</strong></p>
+      <p><b class="frase">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>Pelo WhatsApp.</strong></p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
@@ -1376,7 +1420,7 @@
       <span><svg class="ic"><use href="#i-bowl"/></svg>Comedouros e Bebedouros</span>
       <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia Veterinária</span>
     </div>
-    <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Quartz · Billy Dog · Billy Cat · Simparic · Vanguard Plus</p></div>
+    <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Quartz · Billy Dog · Billy Cat · Simparic - Nexgard - Well Pet · Vanguard Plus - Vanguard HTLP - Nobivac - Linha Recombitec - Vermikill Plus - Biofarm e Muitas Outras</p></div>
   </div>
 </section>
 
@@ -1393,15 +1437,15 @@
     <div class="feature rv" id="carrapaticidas">
       <div class="f-txt">
         <span class="kick k-rosa"><svg class="ic"><use href="#i-tick"/></svg>Carrapaticidas e Antipulgas</span>
-        <h3>Está com PROBLEMAS com <em class="carrapato">CARRAPATOS<svg class="ic"><use href="#i-tick"/></svg></em>? <span>Nós Temos a SOLUÇÃO!!!</span></h3>
+        <h3 class="h-carr">Está com PROBLEMAS com <em class="carrapato c-linha"><svg class="ic ic-antes"><use href="#i-tick"/></svg>CARRAPATOS<svg class="ic"><use href="#i-tick"/></svg><i>?</i></em> <span>Nós Temos a SOLUÇÃO!!!</span></h3>
         <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa,<br>venha direto ao Pet Shop TradiCão,<br>pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>,<br>até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
-        <div class="fact"><b>1 HUM ÚNICO CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
+        <div class="fact"><b>1 HUM ÚNICO <span class="f-carr"><svg class="ic ic-antes"><use href="#i-tick"/></svg>CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></span></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
         <ul class="checks checks-tick">
           <li><svg class="ic"><use href="#i-tick"/></svg>Proteção Garantida;</li>
           <li><svg class="ic"><use href="#i-tick"/></svg>Produtos de Qualidade;</li>
-          <li><svg class="ic"><use href="#i-tick"/></svg>Atendimento Especializado Com Orientação Honesta;</li>
+          <li><svg class="ic"><use href="#i-tick"/></svg>Atendimento Especializado Com Orientação Correta e Honesta;</li>
         </ul>
-        <p class="brand-line"><small>Marcas:</small> NexGard · Simparic · WellPet</p>
+        <p class="brand-line bl-logos"><small>Marcas:</small><span class="bl bl-nex">Nex<b>Gard</b></span><span class="bl bl-simp"><i aria-hidden="true"></i>Simparic</span><span class="bl bl-well">WellPet</span></p>
         <a class="btn btn-wa js-wa btn-vacinas" href="#" data-msg="Olá! Vim pelo site e quero saber sobre carrapaticidas e antipulgas."><svg class="ic"><use href="#i-wa"/></svg>PERGUNTAR O PREÇO</a>
       </div>
       <div class="f-art">
@@ -1515,7 +1559,8 @@
       <div class="sabores-wrap all-wrap">
         <p class="sabores-t"><span class="linha">Petiscos</span></p>
         <div class="sabores all">
-          <div class="sab-item"><button class="bn sab" data-full="img/quartz-bifinhos-info.jpg" aria-label="Ampliar: Quartz Bifinhos"><img src="img/quartz-bifinhos.jpg" alt="Petisco Quartz Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Bifinhos</b>Carne, batata-doce e beterraba · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Quartz Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-bifinhos-info.jpg?v=2" aria-label="Ampliar: Quartz Bifinhos"><img src="img/quartz-bifinhos.jpg?v=2" alt="Petisco Quartz Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Bifinhos</b>Carne, batata-doce e beterraba · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Quartz Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+          <div class="sab-item"><button class="bn sab" data-full="img/quartz-ht-bifinhos-info.jpg" aria-label="Ampliar: Quartz Hard Training Bifinhos"><img src="img/quartz-ht-bifinhos.jpg" alt="Petisco Quartz Hard Training Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Quartz</span><span class="sab-n"><b>Bifinhos Hard Training</b>Carne, frango e batata-doce · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Quartz Hard Training Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
           <div class="sab-item"><button class="bn sab" data-full="img/billydog-bifinhos-info.jpg" aria-label="Ampliar: Billy Dog Bifinhos"><img src="img/billydog-bifinhos.jpg" alt="Petisco Billy Dog Bifinhos" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinhos</b>Carne, batata-doce, maçã e cenoura · 55 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinhos.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
           <div class="sab-item"><button class="bn sab" data-full="img/billydog-petiscos-info.jpg" aria-label="Ampliar: Billy Dog Bifinhos Premium"><img src="img/billydog-bifinhos-premium.jpg" alt="Petisco Billy Dog Bifinhos Premium" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinhos Premium</b>Carne, batata-doce e beterraba · 55 g e 500 g</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinhos Premium.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
           <div class="sab-item"><button class="bn sab" data-full="img/billydog-petiscos-info.jpg" aria-label="Ampliar: Billy Dog Bifinho Carne Grelhada"><img src="img/billydog-bifinho-carne.jpg" alt="Petisco Billy Dog Bifinho Carne Grelhada" loading="lazy" width="360" height="640"><span class="sab-mk">Billy Dog</span><span class="sab-n"><b>Bifinho Carne</b>Carne grelhada · 65 g, 500 g e 1 kg</span></button><a class="ask js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber o preço do petisco Billy Dog Bifinho Carne Grelhada.">Consultar preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
@@ -1591,7 +1636,7 @@
         </ul>
         <div class="btns">
           <a class="btn btn-wa btn-sm js-wa phone-sp" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg>(68) 99986 - 8237</a>
-          <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como Chegar</a>
+          <a class="btn btn-roxo btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Como CHEGAR</a>
         </div>
         <div class="aviso" role="note"><div class="av-top"><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span><b>ATENÇÃO!</b><span class="siren" aria-hidden="true"><span class="sr-light"></span><svg viewBox="0 0 40 40"><path d="M10 30V20a10 10 0 0 1 20 0v10Z" fill="#e3262f"/><path d="M14 21a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/><rect x="6" y="30" width="28" height="6" rx="2" fill="#3a0f52"/></svg></span></div><p>NÃO ATENDEMOS LIGAÇÕES.<br>SOMENTE MENSAGENS E ÁUDIOS PELO WHATSAPP.</p></div>
       </div>
@@ -1606,7 +1651,7 @@
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="eyebrow">No Instagram</span>
-      <h2 id="insta-t">Promoções e Novidades<br><span class="hl"><svg class="ic ig-tit" aria-hidden="true"><use href="#i-ig"/></svg>no Instagram</span></h2>
+      <h2 id="insta-t">Promoções e Novidades<br><span class="hl"><svg class="ic ig-tit" aria-hidden="true"><use href="#i-ig"/></svg>no Instagram<svg class="ic ig-tit ig-fim" aria-hidden="true"><use href="#i-ig"/></svg></span></h2>
       <p class="insta-sub"><b>Ofertas, lançamentos e os pets mais fofos de Cruzeiro do Sul.</b><br><b>Siga a gente pra não perder nada.</b></p>
     </div>
     <div class="feed">
@@ -1663,7 +1708,7 @@
   <div class="paws"></div>
   <div class="wrap">
     <svg class="heart-big rv" aria-hidden="true"><use href="#i-heart"/></svg>
-    <p class="amor-q rv">“Nós Cuidamos do <span>AMOR</span> de Alguém Que Também é <span>NOSSO AMOR</span>”</p>
+    <p class="amor-q rv">“Nós Cuidamos do <span>AMOR</span> de Alguém Que Também É o <span>NOSSO AMOR</span>”</p>
     <p class="amor-sub rv">“ <b>Tradi-Cão:</b> Os Profissionais que realmente tratam <b>BEM</b> do seu <b>AMICÃO</b>... !!! ”</p>
   </div>
 </section>
@@ -1680,14 +1725,14 @@
       <span class="eyebrow">Serviços</span>
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho e Tosa<br>Estética Animal</span></h2>
-        <p><b class="frase">Agende com ANTECEDÊNCIA<br>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
+        <p><b class="frase"><span class="ag-ant">Agende com ANTECEDÊNCIA</span>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
         <ul class="pata-list"><li><svg class="ic"><use href="#i-paw"/></svg><b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</b></li><li><svg class="ic"><use href="#i-paw"/></svg><b>Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></li></ul>
-        <p class="aviso-agenda"><svg class="ic"><use href="#i-cal"/></svg><span>O agendamento deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
+        <p class="aviso-agenda ag-forte"><span class="ag-ics" aria-hidden="true"><span><svg class="ic"><use href="#i-cal"/></svg></span><span><svg class="ic"><use href="#i-clock"/></svg></span></span><span>O <strong>AGENDAMENTO</strong> deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
       </div>
-      <ul class="checks">
-        <li><svg class="ic"><use href="#i-check"/></svg><b>Banho, Tosa e Estética Animal feitos com todo<br>CUIDADO e CARINHO;</b></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><b>Combine o Leva &amp; Traz e nem precisa sair de casa;</b></li>
-        <li><svg class="ic"><use href="#i-check"/></svg><b>Aproveite para levar a RAÇÃO e os MEDICAMENTOS e VACINAS do mês;</b></li>
+      <ul class="checks checks-pata">
+        <li><svg class="ic"><use href="#i-paw"/></svg><b>Banho, Tosa e Estética Animal feitos com todo<br>CUIDADO, CARINHO e AMOR;</b></li>
+        <li><svg class="ic"><use href="#i-paw"/></svg><b>Combine o Leva &amp; Traz com ANTECEDÊNCIA e nem precisa sair de casa;</b></li>
+        <li><svg class="ic"><use href="#i-paw"/></svg><b>Aproveite para levar a RAÇÃO, MEDICAMENTOS e VACINAS do mês;</b></li>
       </ul>
       <a class="btn btn-wa js-wa btn-vacinas" href="#" data-msg="Olá! Vim pelo site e quero agendar um Banho e Tosa."><svg class="ic"><use href="#i-wa"/></svg>AGENDAR BANHO PELO WHATSAPP</a>
     </div>
