@@ -238,6 +238,7 @@
   .tags-taxi { font: 700 clamp(1.1rem, 2.2vw, 1.5rem)/1.2 var(--f-tit); color: var(--lima-400); margin-top: 16px; }
   .van-stage { position: relative; margin: 30px auto 0; max-width: 1060px; }
   .van-stage .van { width: 100%; border-radius: var(--r-lg); -webkit-mask-image: radial-gradient(ellipse 72% 80% at 50% 52%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 72% 80% at 50% 52%, #000 62%, transparent 100%); animation: drive 7s ease-in-out infinite; }
+  .van-stage .van.van-nova { border-radius: 0; -webkit-mask-image: none; mask-image: none; filter: drop-shadow(0 22px 18px rgba(0, 0, 0, .45)); }
   @keyframes drive { 50% { transform: translateX(10px) translateY(-3px); } }
   .feat { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px; }
   .feat span { display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .22); padding: 10px 16px; border-radius: 999px; font-weight: 700; font-size: .95rem; transition: background .2s, transform .2s; }
@@ -1751,7 +1752,7 @@
       <div class="tags-taxi">Pet Delivery · Táxi Cão · Uber Dog</div>
     </div>
     <div class="van-stage rv">
-      <img class="van" src="img/van-leva-traz.jpg" alt="Van do Leva &amp; Traz da TradiCão, roxa e verde, com cachorros na lateral" loading="lazy" width="1170" height="432">
+      <img class="van van-nova" src="img/van-banho-tosa.webp" alt="Van do Banho e Tosa TradiCão, rosa e verde, com cachorros na lateral" loading="lazy" width="1600" height="533">
     </div>
     <div class="feat rv">
       <span><svg class="ic"><use href="#i-big"/></svg>Veículo Grande</span>
