@@ -1145,7 +1145,7 @@
   .hero .ctas { align-items: center; gap: 18px 30px; }
   .hero p.lead { text-wrap: balance; }
   .hero p.lead .nw { white-space: nowrap; }
-  @media (max-width: 560px) { #e-pedido { min-height: 142px; } }
+  @media (max-width: 560px) { #e-pedido, #v-pedido { min-height: 142px; } }
   .sec-head p.p-ent { max-width: none; text-align: center; }
   .sec-head p.p-ent .nw { white-space: nowrap; }
   @media (max-width: 760px) { .sec-head p.p-ent .nw { white-space: normal; } }
@@ -1340,7 +1340,7 @@
     <div class="ped-card rv" id="entrega">
       <div class="ped-top"><span class="ped-ic"><svg class="ic"><use href="#i-van"/></svg></span><div><span class="eyebrow">Cruzeiro do Sul</span><h3>Entrega na Cidade</h3></div></div>
       <form class="form" id="entregaForm" novalidate>
-      <div class="field"><label for="e-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 01 Saca de Ração Quartz Supreme+ Adultos ( Frango e Arroz ) de 20 Kg + 01 Carrapaticida + 01 Vermífugo de Qualidade Para 40 Kg." required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg>Se Possível Enviar uma <b>FOTO do PRODUTO</b></p></div>
+      <div class="field"><label for="e-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="e-pedido" name="pedido" rows="3" placeholder="Ex.: 01 Saca de Ração Quartz Supreme+ Adultos ( Frango e Arroz ) de 20 Kg + 01 Carrapaticida + 01 Vermífugo de Qualidade Para 40 Kg." required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg><span>Se Possível Enviar uma <b>FOTO do PRODUTO</b></span></p></div>
       <div class="field"><label for="e-end">Endereço da entrega</label><input id="e-end" name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro e ponto de referência" required></div>
       <div class="field"><label for="e-contato">Contato</label><input id="e-contato" name="contato" autocomplete="name" placeholder="Seu nome e telefone" required></div>
       <fieldset class="field"><legend>Forma de pagamento</legend><div class="pills">
@@ -1361,7 +1361,7 @@
       <p class="ped-sub">Vale do Juruá e CIDADES do Amazonas, como Ipixuna e Eirunepé. Mandamos pelo BARCO ou pelo AVIÃO, pela AGÊNCIA DE VIAGENS que VOCÊ INDICAR.</p>
       <p class="ped-obs"><b>GUAJARÁ/AM:</b> enviamos pelo <b>TÁXI LOTAÇÃO</b>.<br><b>MÂNCIO LIMA, RODRIGUES ALVES, TARAUACÁ e FEIJÓ:</b> enviamos por <b>TÁXI, ÔNIBUS ou TRANSPORTADORA</b>.</p>
       <form class="form" id="viagemForm" novalidate>
-      <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 2 sacos de ração Billy Dog 15 kg" required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg>Se Possível Enviar uma <b>FOTO do PRODUTO</b></p></div>
+      <div class="field"><label for="v-pedido">O que você quer pedir, qual <strong class="lb-forte">PRODUTO</strong>?</label><textarea id="v-pedido" name="pedido" rows="3" placeholder="Ex.: 01 Saca de Ração Quartz Supreme+ Adultos ( Frango e Arroz ) de 20 Kg + 01 Carrapaticida + 01 Vermífugo de Qualidade Para 40 Kg." required></textarea><p class="f-foto"><svg class="ic"><use href="#i-check"/></svg><span>Se Possível Enviar uma <b>FOTO do PRODUTO</b></span></p></div>
       <div class="field"><label for="v-cidade">Cidade de destino</label><select id="v-cidade" name="cidade" required><option value="">Escolha a cidade</option><optgroup label="Acre"><option>Mâncio Lima (AC)</option><option>Rodrigues Alves (AC)</option><option>Porto Walter (AC)</option><option>Marechal Thaumaturgo (AC)</option><option>Tarauacá (AC)</option><option>Feijó (AC)</option></optgroup><optgroup label="Amazonas"><option>Guajará (AM)</option><option>Ipixuna (AM)</option><option>Eirunepé (AM)</option><option>Envira (AM)</option><option>Itamarati (AM)</option><option>Carauari (AM)</option></optgroup><option value="Outros">Outros</option></select></div>
       <div class="field" id="v-outra-w" hidden><label for="v-outra">Qual cidade?</label><input id="v-outra" name="outra" autocomplete="off" placeholder="Escreva o nome da cidade"></div>
       <fieldset class="field"><legend>Como vai o envio?</legend><div class="pills">
