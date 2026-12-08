@@ -1081,7 +1081,7 @@
   .hero-brand .btn { font-size: 1.2rem; padding: 14px 28px; border: 3px solid #fff; box-shadow: 0 0 0 5px rgba(255, 255, 255, .22), 0 14px 30px -12px rgba(37, 211, 102, .8); }
   @media (max-width: 900px) { .hero-side { margin-top: 0; } }
   .hero-art .seal { display: none; }
-  .hero-art .photo img { object-position: 0% 50%; transform: scale(1.12); transform-origin: 31% 47%; }
+  .hero-art .photo img { object-position: 50% 50%; transform: scale(1.12); transform-origin: 31% 47%; }
   .hero p.lead { font-weight: 800; color: #fff; }
   @media (max-width: 900px) { .hero-brand { display: none; } }
   .kicker-bt { font: 700 clamp(1.05rem, 1.8vw, 1.4rem)/1 var(--f-tit); color: #fff; letter-spacing: .14em; text-transform: uppercase; margin: 12px 0 0; }
@@ -1169,6 +1169,48 @@
   .menu .m-onde small { display: inline-flex; align-items: center; gap: 3px; font-size: .68rem; font-weight: 700; color: var(--lima-400); letter-spacing: .03em; }
   .menu .m-onde small .ic { width: 11px; height: 11px; }
   @media (max-width: 900px) { .menu .m-onde { align-items: flex-start; } }
+  /* Quartz Hard Training: destaque com foto do pitbull */
+  .ht { position: relative; overflow: hidden; max-width: 1040px; margin: 0 auto 50px; border-radius: var(--r-lg); display: grid; grid-template-columns: 1fr 1.15fr; background: #0d0d11; align-items: stretch; color: #fff; box-shadow: 0 30px 60px -28px rgba(0, 0, 0, .85); }
+  .ht .ribbon { position: absolute; z-index: 3; top: 22px; left: -46px; transform: rotate(-38deg); background: #e3262f; font: 700 .82rem/1 var(--f-tit); letter-spacing: .12em; padding: 9px 56px; text-transform: uppercase; box-shadow: 0 6px 14px -6px rgba(0, 0, 0, .6); }
+  .ht-foto { position: relative; border-radius: 0; box-shadow: none; aspect-ratio: 900 / 1091; }
+  .ht-foto:hover { transform: none; box-shadow: none; }
+  .ht-foto img { position: absolute; inset: 0; object-position: 50% 35%; transition: transform .6s var(--ease); }
+  .ht-foto:hover img { transform: scale(1.04); }
+  .ht-foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 86%, #0d0d11); pointer-events: none; }
+  .ht-txt { position: relative; justify-content: center; padding: 34px 34px 32px 26px; display: flex; flex-direction: column; align-items: flex-start; background: radial-gradient(420px 320px at 85% 12%, rgba(227, 38, 47, .38), transparent 70%); }
+  .ht-logo { height: 58px; width: auto; }
+  .ht-kick { font: 800 .85rem/1 var(--f-txt); letter-spacing: .22em; text-transform: uppercase; color: #ff6060; margin: 0 0 6px; }
+  .ht h3 { font: 700 clamp(1.8rem, 3.2vw, 2.5rem)/1 var(--f-tit); text-transform: uppercase; color: #fff; margin: 0 0 16px; }
+  .ht-sub { margin: 0; font-weight: 800; font-size: 1.08rem; color: #e8e8ee; text-transform: uppercase; letter-spacing: .03em; }
+  .ht-big { margin: 2px 0 12px; font: 700 clamp(2.5rem, 5.4vw, 3.9rem)/.95 var(--f-tit); text-transform: uppercase; color: #ff3434; text-shadow: 0 8px 28px rgba(227, 38, 47, .5); }
+  .ht-tag { margin: 0 0 18px; color: #cfcfd8; font-weight: 600; font-size: .98rem; }
+  .ht-tag b { color: #fff; }
+  .ht-stats { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; margin-bottom: 18px; background: #d71920; border-radius: 12px; overflow: hidden; box-shadow: 0 12px 24px -12px rgba(215, 25, 32, .8); }
+  .ht-stats span { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 11px 4px 10px; }
+  .ht-stats span + span { border-left: 2px solid rgba(255, 255, 255, .85); }
+  .ht-stats b { font: 700 1.45rem/1 var(--f-tit); }
+  .ht-stats small { margin-top: 5px; font: 800 .55rem/1.15 var(--f-txt); text-transform: uppercase; letter-spacing: .03em; }
+  .ht-artes { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; }
+  .ht-artes .bn { width: 56px; height: 70px; border-radius: 8px; border: 2px solid rgba(255, 255, 255, .7); box-shadow: none; }
+  .ht-artes small { margin-left: 4px; color: #b9b9c4; font-size: .78rem; font-weight: 700; line-height: 1.2; }
+  .ht .btn-q { margin: 0; }
+  .ht-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+  .ht-ficha, .ht-ficha:hover { box-shadow: none; transform: none; border-radius: 0; overflow: visible; }
+  .ht-ficha { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; padding: 6px 2px; color: #fff; font: 800 .92rem/1 var(--f-txt); text-decoration: underline; text-underline-offset: 4px; cursor: zoom-in; }
+  .ht-ficha .ic { width: 16px; height: 16px; }
+  @media (max-width: 900px) {
+    .ht { grid-template-columns: 1fr; }
+    .ht-foto { min-height: 0; aspect-ratio: 900 / 1091; }
+    .ht-foto::after { background: linear-gradient(180deg, transparent 65%, #0d0d11); }
+    .ht-txt { padding: 18px 20px 26px; align-items: center; text-align: center; }
+    .ht-acoes { justify-content: center; }
+    .ht-stats b { font-size: 1.1rem; }
+    .ht-stats small { font-size: .46rem; }
+  }
+  /* Frases de impacto: verde com contorno escuro, para não repetir o rosa do título */
+  .frase { color: var(--lima-400); -webkit-text-stroke: 4px var(--roxo-900); paint-order: stroke fill; letter-spacing: .01em; }
+  .frase .ic { -webkit-text-stroke: 0; }
+  @media (max-width: 600px) { .frase { -webkit-text-stroke-width: 3.5px; } }
 </style>
 </head>
 <body>
@@ -1490,15 +1532,16 @@
       <p class="p-negrito">Toda a linha Quartz, Billy Dog e Billy Cat para o seu CÃO e GATO.<br>Peça pelo WhatsApp e receba em CASA.</p>
     </div>
 
-    <div class="quartz q-inv rv">
-      <span class="ribbon">Lançamento</span>
-      <img class="bag" src="img/racao-quartz-hd.webp" alt="Pacote da ração Quartz Hard Training" loading="lazy" width="1784" height="2000">
-      <div>
-        <span class="brand-q"><img class="q-logo" src="img/logo-quartz.svg" alt="Quartz" width="704" height="279">Premium Especial</span>
+    <div class="ht rv">
+      <button class="bn ht-foto" data-full="img/hard-training-lamina-1.jpg" aria-label="Ampliar: lâmina da Quartz Hard Training"><img src="img/hard-training-lamina.jpg" alt="Lançamento Quartz Hard Training: pacote da ração e cão saltando obstáculo" loading="lazy" width="900" height="1091"></button>
+      <div class="ht-txt">
+        <span class="ht-kick">Chegou a nova</span>
         <h3>Quartz Hard Training</h3>
-        <p>Alimento <b>COMPLETO</b> para <b>CÃES ADULTOS</b> de <b>ALTA PERFORMANCE</b>.<br>Com <b>WHEY PROTEIN</b> e <b>BCAA</b> para músculos fortes, recuperação rápida e mais energia para cães de rotina ativa.<br>Disponível em Sacas de <b>15 kg</b>.</p>
-        <div class="qstats"><span><b>27%</b>Proteína</span><span><b>14%</b>Extrato Etéreo</span><span><b>3840</b>kcal/kg Energia Metabolizável</span><span><b>BCAA</b>Aminoácidos</span><span><b>WHEY</b>Protein</span></div>
-        <a class="btn btn-wa js-wa btn-q" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training."><svg class="ic"><use href="#i-wa"/></svg>PERGUNTAR O PREÇO</a>
+        <p class="ht-sub">Alimento completo para cães adultos</p>
+        <p class="ht-big">Alta Performance</p>
+        <p class="ht-tag">Mais força, resistência e energia para cães de rotina ativa, com <b>WHEY PROTEIN</b> e <b>BCAA</b>.</p>
+        <div class="ht-stats"><span><b>27%</b><small>de proteína</small></span><span><b>14%</b><small>extrato etéreo</small></span><span><b>3840</b><small>kcal energia metabolizável</small></span><span><b>BCAA</b><small>aminoácidos</small></span><span><b>WHEY</b><small>concentrado e isolado</small></span></div>
+        <div class="ht-acoes"><a class="btn btn-wa js-wa btn-q" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training."><svg class="ic"><use href="#i-wa"/></svg>PERGUNTAR O PREÇO</a><button class="bn ht-ficha" type="button" aria-label="Ampliar: ficha técnica da Quartz Hard Training" data-full="img/hard-training-lamina-2.jpg">Ver ficha técnica <svg class="ic"><use href="#i-arrow"/></svg></button></div>
       </div>
     </div>
 
@@ -1880,7 +1923,7 @@
   var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
   document.querySelectorAll('.bn').forEach(function (b) {
     b.addEventListener('click', function () {
-      var im = b.querySelector('img'); lbImg.src = b.getAttribute('data-full'); lbImg.alt = im.alt;
+      var im = b.querySelector('img'); lbImg.src = b.getAttribute('data-full'); lbImg.alt = im ? im.alt : (b.getAttribute('aria-label') || '');
       if (lb.showModal) lb.showModal(); else window.open(lbImg.src, '_blank');
     });
   });
