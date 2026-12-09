@@ -1147,6 +1147,23 @@
   .hero p.lead .nw { white-space: nowrap; }
   @media (max-width: 560px) { #e-pedido, #v-pedido { min-height: 142px; } }
   .sec-head p.p-ent { max-width: none; text-align: center; }
+  .ped-sub { font-weight: 800; color: var(--roxo-800); }
+  .sec-head .frase.frase-prod { font-size: clamp(1.7rem, 3.6vw, 2.9rem); line-height: 1.2; letter-spacing: .05em; margin: 6px 0 14px; }
+  .brands.brands-big { max-width: 1200px; margin-top: 44px; padding-bottom: 20px; }
+  .brands.brands-big small { font-size: clamp(1.1rem, 1.8vw, 1.45rem); color: var(--magenta); font-weight: 900; margin-bottom: 18px; }
+  .brands.brands-big p { font: 700 clamp(1.35rem, 2.5vw, 2.05rem)/1.65 var(--f-tit); color: var(--roxo-900); }
+  .brands-big .bm { white-space: nowrap; }
+  .brands-big .bsep { font-style: normal; color: var(--magenta); margin: 0 .12em; }
+  .brands-big em { font-style: normal; color: var(--magenta); white-space: nowrap; }
+  .frase.fr-esp { letter-spacing: .05em; }
+  .frase.marca-amor.fr-esp { font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.2; margin-bottom: 12px; display: block; text-align: center; }
+  .frase.marca-amor.fr-esp .ic { display: inline-block; vertical-align: -.2em; margin-left: .2em; }
+  .sec-head p.p-amor { max-width: none; }
+  @media (min-width: 761px) { .frase.marca-amor.fr-esp { width: max-content; max-width: 92vw; position: relative; left: 50%; transform: translateX(-50%); } }
+  @media (max-width: 560px) { .frase.marca-amor.fr-esp { font-size: 1.6rem; letter-spacing: .03em; } }
+  .eyebrow.eb-grande { font-size: clamp(1.15rem, 1.9vw, 1.5rem); font-weight: 800; gap: 12px; }
+  .eyebrow.eb-grande::before { width: 30px; height: 30px; }
+  @media (max-width: 560px) { .sec-head .frase.frase-prod { font-size: 1.55rem; letter-spacing: .03em; } }
   .sec-head p.p-ent .nw { white-space: nowrap; }
   @media (max-width: 760px) { .sec-head p.p-ent .nw { white-space: normal; } }
   .hero p.lead.lead-c { max-width: none; text-align: center; text-wrap: wrap; }
@@ -1225,9 +1242,22 @@
     .ht-extras { justify-content: center; font-size: .9rem; }
   }
   /* Frases de impacto: verde com contorno escuro, para não repetir o rosa do título */
-  .frase { color: var(--lima-400); -webkit-text-stroke: 4px var(--roxo-900); paint-order: stroke fill; letter-spacing: .01em; }
-  .frase .ic { -webkit-text-stroke: 0; }
-  @media (max-width: 600px) { .frase { -webkit-text-stroke-width: 3.5px; } }
+  .frase, .frase .ag-ant { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 0.070em 0.000em 0 var(--roxo-900), 0.065em 0.027em 0 var(--roxo-900), 0.049em 0.049em 0 var(--roxo-900), 0.027em 0.065em 0 var(--roxo-900), 0.000em 0.070em 0 var(--roxo-900), -0.027em 0.065em 0 var(--roxo-900), -0.049em 0.049em 0 var(--roxo-900), -0.065em 0.027em 0 var(--roxo-900), -0.070em 0.000em 0 var(--roxo-900), -0.065em -0.027em 0 var(--roxo-900), -0.049em -0.049em 0 var(--roxo-900), -0.027em -0.065em 0 var(--roxo-900), -0.000em -0.070em 0 var(--roxo-900), 0.027em -0.065em 0 var(--roxo-900), 0.049em -0.049em 0 var(--roxo-900), 0.065em -0.027em 0 var(--roxo-900); }
+  .frase { color: var(--lima-400); letter-spacing: .01em; }
+  .banho .sec-head p > b.frase { color: var(--lima-400); }
+  .final .fim-txt .frase { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 0.080em 0.000em 0 var(--roxo-900), 0.074em 0.031em 0 var(--roxo-900), 0.057em 0.057em 0 var(--roxo-900), 0.031em 0.074em 0 var(--roxo-900), 0.000em 0.080em 0 var(--roxo-900), -0.031em 0.074em 0 var(--roxo-900), -0.057em 0.057em 0 var(--roxo-900), -0.074em 0.031em 0 var(--roxo-900), -0.080em 0.000em 0 var(--roxo-900), -0.074em -0.031em 0 var(--roxo-900), -0.057em -0.057em 0 var(--roxo-900), -0.031em -0.074em 0 var(--roxo-900), -0.000em -0.080em 0 var(--roxo-900), 0.031em -0.074em 0 var(--roxo-900), 0.057em -0.057em 0 var(--roxo-900), 0.074em -0.031em 0 var(--roxo-900), 0 3px 8px rgba(30, 6, 48, .55); }
+  .frase .ic { -webkit-text-stroke: 0; text-shadow: none; }
+  .taxi .quote { margin: 38px 0 38px; letter-spacing: .05em; text-shadow: 0.055em 0.000em 0 #fff, 0.051em 0.021em 0 #fff, 0.039em 0.039em 0 #fff, 0.021em 0.051em 0 #fff, 0.000em 0.055em 0 #fff, -0.021em 0.051em 0 #fff, -0.039em 0.039em 0 #fff, -0.051em 0.021em 0 #fff, -0.055em 0.000em 0 #fff, -0.051em -0.021em 0 #fff, -0.039em -0.039em 0 #fff, -0.021em -0.051em 0 #fff, -0.000em -0.055em 0 #fff, 0.021em -0.051em 0 #fff, 0.039em -0.039em 0 #fff, 0.051em -0.021em 0 #fff, 0 4px 10px rgba(10, 6, 40, .5); }
+  .final h2 > small, .final .fim-txt .frase { letter-spacing: .05em; }
+  @media (max-width: 600px) { .taxi .quote { margin: 28px 0 28px; letter-spacing: .03em; } }
+  .kicker { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 1.80px 0.00px 0 #fff, 1.66px 0.69px 0 #fff, 1.27px 1.27px 0 #fff, 0.69px 1.66px 0 #fff, 0.00px 1.80px 0 #fff, -0.69px 1.66px 0 #fff, -1.27px 1.27px 0 #fff, -1.66px 0.69px 0 #fff, -1.80px 0.00px 0 #fff, -1.66px -0.69px 0 #fff, -1.27px -1.27px 0 #fff, -0.69px -1.66px 0 #fff, -0.00px -1.80px 0 #fff, 0.69px -1.66px 0 #fff, 1.27px -1.27px 0 #fff, 1.66px -0.69px 0 #fff; }
+  .brand b { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 1.30px 0.00px 0 #fff, 1.20px 0.50px 0 #fff, 0.92px 0.92px 0 #fff, 0.50px 1.20px 0 #fff, 0.00px 1.30px 0 #fff, -0.50px 1.20px 0 #fff, -0.92px 0.92px 0 #fff, -1.20px 0.50px 0 #fff, -1.30px 0.00px 0 #fff, -1.20px -0.50px 0 #fff, -0.92px -0.92px 0 #fff, -0.50px -1.20px 0 #fff, -0.00px -1.30px 0 #fff, 0.50px -1.20px 0 #fff, 0.92px -0.92px 0 #fff, 1.20px -0.50px 0 #fff; }
+  .brand .bt, .brand .bt .tb-e { text-shadow: none; }
+  .quartz.q-inv h3 { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 3.00px 0.00px 0 #fff, 2.77px 1.15px 0 #fff, 2.12px 2.12px 0 #fff, 1.15px 2.77px 0 #fff, 0.00px 3.00px 0 #fff, -1.15px 2.77px 0 #fff, -2.12px 2.12px 0 #fff, -2.77px 1.15px 0 #fff, -3.00px 0.00px 0 #fff, -2.77px -1.15px 0 #fff, -2.12px -2.12px 0 #fff, -1.15px -2.77px 0 #fff, -0.00px -3.00px 0 #fff, 1.15px -2.77px 0 #fff, 2.12px -2.12px 0 #fff, 2.77px -1.15px 0 #fff; }
+  .final h2 > small { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 2.50px 0.00px 0 var(--roxo-900), 2.31px 0.96px 0 var(--roxo-900), 1.77px 1.77px 0 var(--roxo-900), 0.96px 2.31px 0 var(--roxo-900), 0.00px 2.50px 0 var(--roxo-900), -0.96px 2.31px 0 var(--roxo-900), -1.77px 1.77px 0 var(--roxo-900), -2.31px 0.96px 0 var(--roxo-900), -2.50px 0.00px 0 var(--roxo-900), -2.31px -0.96px 0 var(--roxo-900), -1.77px -1.77px 0 var(--roxo-900), -0.96px -2.31px 0 var(--roxo-900), -0.00px -2.50px 0 var(--roxo-900), 0.96px -2.31px 0 var(--roxo-900), 1.77px -1.77px 0 var(--roxo-900), 2.31px -0.96px 0 var(--roxo-900), 0 3px 8px rgba(30, 6, 48, .55); }
+  .ht-big, .ht-titulo { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 1.50px 0.00px 0 #fff, 1.39px 0.57px 0 #fff, 1.06px 1.06px 0 #fff, 0.57px 1.39px 0 #fff, 0.00px 1.50px 0 #fff, -0.57px 1.39px 0 #fff, -1.06px 1.06px 0 #fff, -1.39px 0.57px 0 #fff, -1.50px 0.00px 0 #fff, -1.39px -0.57px 0 #fff, -1.06px -1.06px 0 #fff, -0.57px -1.39px 0 #fff, -0.00px -1.50px 0 #fff, 0.57px -1.39px 0 #fff, 1.06px -1.06px 0 #fff, 1.39px -0.57px 0 #fff, 0 10px 30px rgba(227, 38, 47, .55); }
+  @media (max-width: 900px) { .ht-titulo, .ht-big { -webkit-text-stroke-width: 0; text-shadow: 1.10px 0.00px 0 #fff, 1.02px 0.42px 0 #fff, 0.78px 0.78px 0 #fff, 0.42px 1.02px 0 #fff, 0.00px 1.10px 0 #fff, -0.42px 1.02px 0 #fff, -0.78px 0.78px 0 #fff, -1.02px 0.42px 0 #fff, -1.10px 0.00px 0 #fff, -1.02px -0.42px 0 #fff, -0.78px -0.78px 0 #fff, -0.42px -1.02px 0 #fff, -0.00px -1.10px 0 #fff, 0.42px -1.02px 0 #fff, 0.78px -0.78px 0 #fff, 1.02px -0.42px 0 #fff, 0 10px 30px rgba(227, 38, 47, .55); } }
+  @media (max-width: 600px) { .kicker { -webkit-text-stroke: 0; text-shadow: 1.50px 0.00px 0 #fff, 1.39px 0.57px 0 #fff, 1.06px 1.06px 0 #fff, 0.57px 1.39px 0 #fff, 0.00px 1.50px 0 #fff, -0.57px 1.39px 0 #fff, -1.06px 1.06px 0 #fff, -1.39px 0.57px 0 #fff, -1.50px 0.00px 0 #fff, -1.39px -0.57px 0 #fff, -1.06px -1.06px 0 #fff, -0.57px -1.39px 0 #fff, -0.00px -1.50px 0 #fff, 0.57px -1.39px 0 #fff, 1.06px -1.06px 0 #fff, 1.39px -0.57px 0 #fff; } .brand b { -webkit-text-stroke: 0; text-shadow: 1.00px 0.00px 0 #fff, 0.92px 0.38px 0 #fff, 0.71px 0.71px 0 #fff, 0.38px 0.92px 0 #fff, 0.00px 1.00px 0 #fff, -0.38px 0.92px 0 #fff, -0.71px 0.71px 0 #fff, -0.92px 0.38px 0 #fff, -1.00px 0.00px 0 #fff, -0.92px -0.38px 0 #fff, -0.71px -0.71px 0 #fff, -0.38px -0.92px 0 #fff, -0.00px -1.00px 0 #fff, 0.38px -0.92px 0 #fff, 0.71px -0.71px 0 #fff, 0.92px -0.38px 0 #fff; } }
 </style>
 </head>
 <body>
@@ -1393,7 +1423,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Pedidos com Entrega</span>
       <h2 id="pedidos-t">Peça e Receba <span class="hl">Onde Estiver</span></h2>
-      <p class="p-ent"><span class="nw">Entregamos em Cruzeiro do Sul e enviamos para as</span><br><span class="nw">CIDADES VIZINHAS pelos BARCOS e pelas agências de viagem (AVIÃO).</span><br><span class="nw">Preencha a MENSAGEM já vai pronta para o nosso WhatsApp.</span></p>
+      <p class="p-ent p-negrito"><span class="nw">Entregamos em Cruzeiro do Sul e enviamos para as</span><br><span class="nw">CIDADES VIZINHAS pelos BARCOS e pelas agências de viagem (AVIÃO).</span><br><span class="nw">Preencha a MENSAGEM já vai pronta para o nosso WhatsApp.</span></p>
     </div>
     <div class="ped-grid">
     <div class="ped-card rv" id="entrega">
@@ -1445,9 +1475,9 @@
 <section class="sec" id="produtos">
   <div class="wrap">
     <div class="sec-head center rv">
-      <span class="eyebrow">Produtos</span>
+      <span class="eyebrow eb-grande">Produtos</span>
       <h2>Tudo Para a SAÚDE e<br>BEM-ESTAR do seu<br><span class="hl">CÃO e GATO</span></h2>
-      <p><b class="frase">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>Pelo WhatsApp.</strong></p>
+      <p><b class="frase frase-prod">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>Pelo WhatsApp.</strong></p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
@@ -1480,7 +1510,7 @@
       <span><svg class="ic"><use href="#i-bowl"/></svg>Comedouros e Bebedouros</span>
       <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia Veterinária</span>
     </div>
-    <div class="brands rv"><small>Marcas que você encontra aqui</small><p>Quartz - Billy Dog - Billy Cat - Simparic - Nexgard - Well Pet - Vanguard Plus - Vanguard HTLP - Nobivac - Linha Recombitec - Vermikill Plus - Biofarm e Muitas Outras</p></div>
+    <div class="brands brands-big rv"><small>Marcas que você encontra aqui</small><p><span class="bm">Quartz</span> <i class="bsep">-</i> <span class="bm">Billy Dog</span> <i class="bsep">-</i> <span class="bm">Billy Cat</span> <i class="bsep">-</i> <span class="bm">Simparic</span> <i class="bsep">-</i> <span class="bm">Nexgard</span> <i class="bsep">-</i> <span class="bm">Well Pet</span> <i class="bsep">-</i> <span class="bm">Vanguard Plus</span> <i class="bsep">-</i> <span class="bm">Vanguard HTLP</span> <i class="bsep">-</i> <span class="bm">Nobivac</span> <i class="bsep">-</i> <span class="bm">Linha Recombitec</span> <i class="bsep">-</i> <span class="bm">Vermikill Plus</span> <i class="bsep">-</i> <span class="bm">Biofarm</span> <em>e Muitas Outras</em></p></div>
   </div>
 </section>
 
@@ -1489,16 +1519,16 @@
   <div class="paws paws-dark"></div>
   <div class="wrap" style="position:relative">
     <div class="sec-head center rv">
-      <span class="eyebrow">Saúde em Dia</span>
+      <span class="eyebrow eb-grande">Saúde em Dia</span>
       <h2>Proteção Para o Seu Pet<br><span class="hl">O Ano Todo</span></h2>
-      <p><b class="frase">A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados!!!</b> <strong class="forte">Carrapaticidas, Antipulgas e Vacinas Com O Melhor PREÇO da Região, e Atendimento Especializado Com ORIENTAÇÃO Correta e Honesta.</strong></p>
+      <p><b class="frase frase-prod">A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados!!!</b> <strong class="forte">Carrapaticidas, Antipulgas e Vacinas Com O Melhor PREÇO da Região, e Atendimento Especializado Com ORIENTAÇÃO Correta e Honesta.</strong></p>
     </div>
 
     <div class="feature rv" id="carrapaticidas">
       <div class="f-txt">
         <span class="kick k-rosa"><svg class="ic"><use href="#i-tick"/></svg>Carrapaticidas e Antipulgas</span>
         <h3 class="h-carr">Está com PROBLEMAS com <em class="carrapato c-linha"><svg class="ic ic-antes"><use href="#i-tick"/></svg>CARRAPATOS<svg class="ic"><use href="#i-tick"/></svg><i>?</i></em> <span>Nós Temos a SOLUÇÃO!!!</span></h3>
-        <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa,<br>venha direto ao Pet Shop TradiCão,<br>pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>,<br>até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
+        <p class="p-destaque">Não perca <b>TEMPO</b> e não gaste <b>GASOLINA</b> à toa,<br>venha direto ao <b>Pet Shop TradiCão</b>,<br>pois é <b>BARATO</b>, é bom <b>NEGÓCIO</b>,<br>até a <b>CONCORRÊNCIA COMPRA AQUI</b>.</p>
         <div class="fact"><b>1 HUM ÚNICO <span class="f-carr"><svg class="ic ic-antes"><use href="#i-tick"/></svg>CARRAPATO<svg class="ic"><use href="#i-tick"/></svg></span></b><span>PODE COLOCAR DE 1.000 A 10.000 OVOS, E ELES TRANSMITEM DOENÇAS PARA HUMANOS E ANIMAIS.</span></div>
         <ul class="checks checks-tick">
           <li><svg class="ic"><use href="#i-tick"/></svg>Proteção Garantida;</li>
@@ -1673,7 +1703,7 @@
     <div class="sec-head sh-onde rv">
       <span class="eyebrow">Onde Estamos</span>
       <h2>Venha visitar o<br><span class="hl">Pet Shop TradiCão</span></h2>
-      <p><b class="frase frase-big">O Lugar Ideal para o seu Pet é Aqui&nbsp;!</b> <strong class="forte">Estamos localizados no final da ladeira do Bode,<br>acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</strong></p>
+      <p><b class="frase frase-big fr-esp">O Lugar Ideal para o seu Pet é Aqui&nbsp;!</b> <strong class="forte">Estamos localizados no final da ladeira do Bode,<br>acima do PAN (Secretaria de Saúde Municipal), sentido Bis, do lado esquerdo.</strong></p>
     </div>
     <figure class="fachada rv">
       <img src="img/fachada.jpg" alt="Fachada do Pet Shop &amp; Banho e Tosa TradiCão, com o letreiro em forma de coleira" loading="lazy" width="1300" height="632">
@@ -1742,7 +1772,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Avaliações</span>
       <h2>O que os CLIENTES mais<br><span class="hl">ELOGIAM</span></h2>
-      <p><b class="frase marca-amor">A nossa MAIOR marca é o AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
+      <p class="p-amor"><b class="frase marca-amor fr-esp">A nossa MAIOR marca é o <span style="white-space:nowrap">AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
     </div>
     <div class="reviews">
       <div class="score rv">
@@ -1840,7 +1870,7 @@
 <section class="final" id="contato">
   <div class="wrap" style="position:relative">
     <img class="seal" src="img/logo-tradicao.png" alt="" width="512" height="512" loading="lazy">
-    <h2><small>Entre em CONTATO e faça seu PEDIDO !</small><span class="zap"><svg class="ic"><use href="#i-wa"/></svg>CHAMA NO ZAP<svg class="ic"><use href="#i-wa"/></svg></span></h2>
+    <h2><small>Entre em CONTATO e faça seu <span style="white-space:nowrap">PEDIDO !</span></small><span class="zap"><svg class="ic"><use href="#i-wa"/></svg>CHAMA NO ZAP<svg class="ic"><use href="#i-wa"/></svg></span></h2>
     <p class="fim-txt"><b class="frase">Levando FELICIDADE através dos Pets.</b><span class="fim-l1">Ração, Vacinas, Medicamentos, Banho - Tosa / Estética Animal ou Leva &amp; Traz:</span><span class="fim-l2">É SÓ MANDAR UMA MENSAGEM NO ZAP</span></p>
     <a class="btn btn-lima js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão e quero fazer um pedido."><svg class="ic"><use href="#i-wa"/></svg>CHAMAR NO WhatsApp</a><br>
     <a class="phone js-wa" href="#" data-msg="Olá! Vim pelo site do Pet Shop TradiCão."><svg class="ic"><use href="#i-wa"/></svg><span>(68) 99986 - 8237</span><svg class="ic"><use href="#i-wa"/></svg></a>
