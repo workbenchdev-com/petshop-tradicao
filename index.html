@@ -1258,6 +1258,33 @@
   .ht-big, .ht-titulo { -webkit-text-stroke: 0; paint-order: normal; text-shadow: 1.50px 0.00px 0 #fff, 1.39px 0.57px 0 #fff, 1.06px 1.06px 0 #fff, 0.57px 1.39px 0 #fff, 0.00px 1.50px 0 #fff, -0.57px 1.39px 0 #fff, -1.06px 1.06px 0 #fff, -1.39px 0.57px 0 #fff, -1.50px 0.00px 0 #fff, -1.39px -0.57px 0 #fff, -1.06px -1.06px 0 #fff, -0.57px -1.39px 0 #fff, -0.00px -1.50px 0 #fff, 0.57px -1.39px 0 #fff, 1.06px -1.06px 0 #fff, 1.39px -0.57px 0 #fff, 0 10px 30px rgba(227, 38, 47, .55); }
   @media (max-width: 900px) { .ht-titulo, .ht-big { -webkit-text-stroke-width: 0; text-shadow: 1.10px 0.00px 0 #fff, 1.02px 0.42px 0 #fff, 0.78px 0.78px 0 #fff, 0.42px 1.02px 0 #fff, 0.00px 1.10px 0 #fff, -0.42px 1.02px 0 #fff, -0.78px 0.78px 0 #fff, -1.02px 0.42px 0 #fff, -1.10px 0.00px 0 #fff, -1.02px -0.42px 0 #fff, -0.78px -0.78px 0 #fff, -0.42px -1.02px 0 #fff, -0.00px -1.10px 0 #fff, 0.42px -1.02px 0 #fff, 0.78px -0.78px 0 #fff, 1.02px -0.42px 0 #fff, 0 10px 30px rgba(227, 38, 47, .55); } }
   @media (max-width: 600px) { .kicker { -webkit-text-stroke: 0; text-shadow: 1.50px 0.00px 0 #fff, 1.39px 0.57px 0 #fff, 1.06px 1.06px 0 #fff, 0.57px 1.39px 0 #fff, 0.00px 1.50px 0 #fff, -0.57px 1.39px 0 #fff, -1.06px 1.06px 0 #fff, -1.39px 0.57px 0 #fff, -1.50px 0.00px 0 #fff, -1.39px -0.57px 0 #fff, -1.06px -1.06px 0 #fff, -0.57px -1.39px 0 #fff, -0.00px -1.50px 0 #fff, 0.57px -1.39px 0 #fff, 1.06px -1.06px 0 #fff, 1.39px -0.57px 0 #fff; } .brand b { -webkit-text-stroke: 0; text-shadow: 1.00px 0.00px 0 #fff, 0.92px 0.38px 0 #fff, 0.71px 0.71px 0 #fff, 0.38px 0.92px 0 #fff, 0.00px 1.00px 0 #fff, -0.38px 0.92px 0 #fff, -0.71px 0.71px 0 #fff, -0.92px 0.38px 0 #fff, -1.00px 0.00px 0 #fff, -0.92px -0.38px 0 #fff, -0.71px -0.71px 0 #fff, -0.38px -0.92px 0 #fff, -0.00px -1.00px 0 #fff, 0.38px -0.92px 0 #fff, 0.71px -0.71px 0 #fff, 0.92px -0.38px 0 #fff; } }
+  /* Ajustes da noite: mais espaço entre as letras, frase do AMOR centralizada, Leva & Traz branca sem contorno */
+  .taxi .quote { margin: 36px auto 36px; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: .09em; color: #fff; text-shadow: 0 3px 0 rgba(10, 16, 60, .55); }
+  #avaliacoes .sec-head { max-width: 940px; }
+  #avaliacoes .marca-amor { display: block; text-align: center; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.15; letter-spacing: .12em; margin-bottom: 12px; }
+  #avaliacoes .marca-amor .ma-t { position: relative; display: inline-block; margin-right: -.12em; }
+  #avaliacoes .marca-amor .ic { position: absolute; left: 100%; top: calc(50% - .6em); margin-left: .3em; }
+  @media (max-width: 1000px) { #avaliacoes .marca-amor .ma-t { display: inline; margin-right: 0; } #avaliacoes .marca-amor .ic { position: static; display: inline-block; vertical-align: -.12em; margin-left: .2em; } }
+  #onde .frase.frase-big { letter-spacing: .12em; }
+  .destaques .sec-head, #produtos .sec-head { max-width: 980px; }
+  .destaques .sec-head .frase.frase-prod { letter-spacing: .12em; }
+  #produtos .sec-head .frase.frase-prod { letter-spacing: .1em; }
+  .frase .excl { letter-spacing: .2em; margin-left: .1em; }
+  .final h2 > small { letter-spacing: .1em; }
+  .final .fim-txt .frase { letter-spacing: .09em; }
+  .frase.frase-ag, .banho .sec-head p > b.frase-ag { letter-spacing: .1em; color: var(--lima-400); }
+  @media (max-width: 600px) {
+    .taxi .quote, #avaliacoes .marca-amor, #onde .frase.frase-big, .destaques .sec-head .frase.frase-prod, #produtos .sec-head .frase.frase-prod, .final .fim-txt .frase, .frase.frase-ag { letter-spacing: .06em; }
+  }
+  .lightbox.lb-grande { max-width: min(96vw, 1100px); max-height: 96vh; overflow-y: auto; overscroll-behavior: contain; border-radius: 18px; }
+  .lightbox.lb-grande img { display: block; width: 100%; max-height: none; border-radius: 18px; }
+  .lightbox.lb-grande .lb-close { position: fixed; top: 14px; right: 14px; z-index: 2; }
+  .pv .chips.c2 { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; }
+  .pv .chips.c2 span { text-align: center; }
+  .pv .chips.c2 span:nth-child(n+4) { display: inline-block; }
+  @media (max-width: 600px) { .pv:has(.chips.c2) .halo { transform: translateY(-11px) scale(.8); } .pv .chips.c2 { gap: 3px; } }
+  .perk .pay { flex-direction: column; align-items: flex-start; }
+  .perk .pay span { min-width: 104px; text-align: center; }
 </style>
 </head>
 <body>
@@ -1404,7 +1431,7 @@
     <div class="perk rv p-rosa">
       <span class="badge"><svg class="ic"><use href="#i-card"/></svg></span>
       <h3>Cartão, Pix e Dinheiro</h3>
-      <p class="pay"><span>Crédito</span><span>Débito</span><span>Pix</span><span>Dinheiro</span></p>
+      <p class="pay"><span>Pix</span><span>Dinheiro</span><span>Débito</span><span>Crédito</span></p>
       <svg class="wm" aria-hidden="true"><use href="#i-card"/></svg>
     </div>
     <a class="perk rv p-lar" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener">
@@ -1485,7 +1512,7 @@
         <div class="body"><h3>Rações</h3><p>Para cães e gatos de todas as idades e portes, com toda a linha Nutridani Alimentos.</p><a class="go" href="#racoes">Ver as rações <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="ptile rv t-azul">
-        <div class="pv"><div class="paws"></div><span class="halo"><svg class="big"><use href="#i-syringe"/></svg></span><div class="chips"><span>Viroses</span><span>Raiva</span><span>Gripe</span><span>Giárdia</span></div></div>
+        <div class="pv"><div class="paws"></div><span class="halo"><svg class="big"><use href="#i-syringe"/></svg></span><div class="chips c2"><span>Viroses</span><span>Raiva</span><span>Gripe</span><span>Giárdia</span></div></div>
         <div class="body"><h3>Vacinas</h3><p>Vacinas IMPORTADAS para CÃES e GATOS. A prevenção sai mais barato que o tratamento. Quem AMA vacina no tempo certo e não VACILA.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre as vacinas e os valores.">Consultar vacinas <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="ptile rv t-rosa">
@@ -1493,7 +1520,7 @@
         <div class="body"><h3>Carrapaticidas e Antipulgas</h3><p>Os melhores carrapaticidas do mercado pelo preço mais em conta do Acre.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre carrapaticidas e antipulgas.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="ptile rv t-lar">
-        <div class="pv"><div class="paws"></div><span class="halo"><svg class="big"><use href="#i-pill"/></svg></span><div class="chips"><span>Cães</span><span>Gatos</span><span>Filhotes</span><span>Adultos</span></div></div>
+        <div class="pv"><div class="paws"></div><span class="halo"><svg class="big"><use href="#i-pill"/></svg></span><div class="chips c2"><span>Cães</span><span>Gatos</span><span>Filhotes</span><span>Adultos</span></div></div>
         <div class="body"><h3>Vermífugos</h3><p>Vermífugos para cães e gatos, filhotes e adultos. Pergunte qual é o ideal para o seu pet.</p><a class="go js-wa" href="#" data-msg="Olá! Vim pelo site e quero saber sobre vermífugos.">Perguntar o preço <svg class="ic"><use href="#i-arrow"/></svg></a></div>
       </article>
     </div>
@@ -1510,7 +1537,7 @@
       <span><svg class="ic"><use href="#i-bowl"/></svg>Comedouros e Bebedouros</span>
       <span><svg class="ic"><use href="#i-pill"/></svg>Farmácia Veterinária</span>
     </div>
-    <div class="brands brands-big rv"><small>Marcas que você encontra aqui</small><p><span class="bm">Quartz</span> <i class="bsep">-</i> <span class="bm">Billy Dog</span> <i class="bsep">-</i> <span class="bm">Billy Cat</span> <i class="bsep">-</i> <span class="bm">Simparic</span> <i class="bsep">-</i> <span class="bm">Nexgard</span> <i class="bsep">-</i> <span class="bm">Well Pet</span> <i class="bsep">-</i> <span class="bm">Vanguard Plus</span> <i class="bsep">-</i> <span class="bm">Vanguard HTLP</span> <i class="bsep">-</i> <span class="bm">Nobivac</span> <i class="bsep">-</i> <span class="bm">Linha Recombitec</span> <i class="bsep">-</i> <span class="bm">Vermikill Plus</span> <i class="bsep">-</i> <span class="bm">Biofarm</span> <em>e Muitas Outras</em></p></div>
+    <div class="brands brands-big rv"><small>Marcas que você encontra aqui</small><p><span class="bm">Quartz</span> <i class="bsep">-</i> <span class="bm">Billy Dog</span> <i class="bsep">-</i> <span class="bm">Billy Cat</span> <i class="bsep">-</i> <span class="bm">Simparic</span> <i class="bsep">-</i> <span class="bm">Nexgard</span> <i class="bsep">-</i> <span class="bm">Well Pet</span> <i class="bsep">-</i> <span class="bm">Vanguard Plus</span> <span class="bm">Vanguard HTLP</span> <i class="bsep">-</i> <span class="bm">Nobivac</span> <i class="bsep">-</i> <span class="bm">Linha Recombitec</span> <i class="bsep">-</i> <span class="bm">Vermikill Plus</span> <i class="bsep">-</i> <span class="bm">Biofarm</span> <em>e Muitas Outras</em></p></div>
   </div>
 </section>
 
@@ -1521,7 +1548,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow eb-grande">Saúde em Dia</span>
       <h2>Proteção Para o Seu Pet<br><span class="hl">O Ano Todo</span></h2>
-      <p><b class="frase frase-prod">A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados!!!</b> <strong class="forte">Carrapaticidas, Antipulgas e Vacinas Com O Melhor PREÇO da Região, e Atendimento Especializado Com ORIENTAÇÃO Correta e Honesta.</strong></p>
+      <p><b class="frase frase-prod">A Saúde do Seu Pet e da Sua Família Começa pelos Cuidados<span class="excl">&nbsp;!!!</span></b> <strong class="forte">Carrapaticidas, Antipulgas e Vacinas Com O Melhor PREÇO da Região, e Atendimento Especializado Com ORIENTAÇÃO Correta e Honesta.</strong></p>
     </div>
 
     <div class="feature rv" id="carrapaticidas">
@@ -1590,7 +1617,7 @@
           <li><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2"><path d="M13 33 23 15m2 0 10 18M15 36h18M27 13l9-5"/><circle cx="12" cy="36" r="4.5"/><circle cx="24" cy="12" r="4.5"/><circle cx="36" cy="36" r="4.5"/><circle cx="39" cy="7" r="3"/></g></svg><p>Recuperação muscular e condicionamento físico</p></li>
           <li><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M28 3 9 27h12l-4 18L39 19H26z"/></svg><p>Absorção rápida e eficiente para máximos resultados</p></li>
         </ul>
-        <button class="bn ht-ficha" type="button" aria-label="Ampliar: ficha técnica da Quartz Hard Training" data-full="img/hard-training-lamina-2.jpg"><svg class="ic"><use href="#i-arrow"/></svg>VER FICHA TÉCNICA</button>
+        <button class="bn ht-ficha" type="button" aria-label="Ampliar: ficha técnica da Quartz Hard Training" data-full="img/hard-training-lamina-2.jpg" data-grande><svg class="ic"><use href="#i-arrow"/></svg>VER FICHA TÉCNICA</button>
         <div class="ht-acoes"><a class="btn btn-wa js-wa btn-q" href="#" data-msg="Olá! Vim pelo site e quero saber o preço da ração Quartz Hard Training."><svg class="ic"><use href="#i-wa"/></svg>PERGUNTAR O PREÇO</a></div>
       </div>
       <div class="ht-rodape">
@@ -1772,7 +1799,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow">Avaliações</span>
       <h2>O que os CLIENTES mais<br><span class="hl">ELOGIAM</span></h2>
-      <p class="p-amor"><b class="frase marca-amor fr-esp">A nossa MAIOR marca é o <span style="white-space:nowrap">AMOR <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
+      <p class="p-amor"><b class="frase marca-amor"><span class="ma-t">A nossa MAIOR marca é o AMOR<svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></b> <b>Veja o que os clientes escrevem sobre o Pet Shop TradiCão.</b></p>
     </div>
     <div class="reviews">
       <div class="score rv">
@@ -1825,7 +1852,7 @@
       <span class="eyebrow">Serviços</span>
       <div class="sec-head" style="margin-bottom:0">
         <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho e Tosa<br>Estética Animal</span></h2>
-        <p><b class="frase"><span class="ag-ant">Agende com ANTECEDÊNCIA</span>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
+        <p><b class="frase frase-ag"><span class="ag-ant">Agende com ANTECEDÊNCIA</span>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
         <ul class="pata-list"><li><svg class="ic"><use href="#i-paw"/></svg><b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</b></li><li><svg class="ic"><use href="#i-paw"/></svg><b>Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></li></ul>
         <p class="aviso-agenda ag-forte"><span class="ag-ics" aria-hidden="true"><span><svg class="ic"><use href="#i-cal"/></svg></span><span><svg class="ic"><use href="#i-clock"/></svg></span></span><span>O <strong>AGENDAMENTO</strong> deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
       </div>
@@ -1979,7 +2006,7 @@
   var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
   document.querySelectorAll('.bn').forEach(function (b) {
     b.addEventListener('click', function () {
-      var im = b.querySelector('img'); lbImg.src = b.getAttribute('data-full'); lbImg.alt = im ? im.alt : (b.getAttribute('aria-label') || '');
+      var im = b.querySelector('img'); lbImg.src = b.getAttribute('data-full'); lbImg.alt = im ? im.alt : (b.getAttribute('aria-label') || ''); lb.classList.toggle('lb-grande', b.hasAttribute('data-grande'));
       if (lb.showModal) lb.showModal(); else window.open(lbImg.src, '_blank');
     });
   });
