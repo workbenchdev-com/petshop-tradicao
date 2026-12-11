@@ -1285,6 +1285,15 @@
   @media (max-width: 600px) { .pv:has(.chips.c2) .halo { transform: translateY(-11px) scale(.8); } .pv .chips.c2 { gap: 3px; } }
   .perk .pay { flex-direction: column; align-items: flex-start; }
   .perk .pay span { min-width: 104px; text-align: center; }
+  .perk .pay span { background: rgba(70,10,90,.28); border: 2px solid #fff; color: #fff; font-weight: 900; font-size: .9rem; text-shadow: 0 1px 2px rgba(40,0,60,.65); box-shadow: 0 2px 6px rgba(40,0,60,.25); padding: 6px 12px; }
+  .hero .kicker { font-size: clamp(2.2rem, 3.9vw, 3.5rem); line-height: 1.05; white-space: nowrap; text-shadow: 2.60px 0.00px 0 #fff, 2.40px 0.99px 0 #fff, 1.84px 1.84px 0 #fff, 0.99px 2.40px 0 #fff, 0.00px 2.60px 0 #fff, -0.99px 2.40px 0 #fff, -1.84px 1.84px 0 #fff, -2.40px 0.99px 0 #fff, -2.60px 0.00px 0 #fff, -2.40px -0.99px 0 #fff, -1.84px -1.84px 0 #fff, -0.99px -2.40px 0 #fff, -0.00px -2.60px 0 #fff, 0.99px -2.40px 0 #fff, 1.84px -1.84px 0 #fff, 2.40px -0.99px 0 #fff, 0 5px 0 rgba(30,6,48,.5); }
+  .hero .kicker-bt { font-size: clamp(1.35rem, 2.5vw, 1.95rem); margin-top: 16px; }
+  .hero h1 { font-size: clamp(1.9rem, 3.7vw, 3.1rem); margin-top: 18px; }
+  @media (max-width: 600px) { .hero .kicker { font-size: 2.15rem; text-shadow: 2.00px 0.00px 0 #fff, 1.85px 0.77px 0 #fff, 1.41px 1.41px 0 #fff, 0.77px 1.85px 0 #fff, 0.00px 2.00px 0 #fff, -0.77px 1.85px 0 #fff, -1.41px 1.41px 0 #fff, -1.85px 0.77px 0 #fff, -2.00px 0.00px 0 #fff, -1.85px -0.77px 0 #fff, -1.41px -1.41px 0 #fff, -0.77px -1.85px 0 #fff, -0.00px -2.00px 0 #fff, 0.77px -1.85px 0 #fff, 1.41px -1.41px 0 #fff, 1.85px -0.77px 0 #fff, 0 4px 0 rgba(30,6,48,.5); } .hero .kicker-bt { font-size: 1.2rem; } .hero h1 { font-size: 1.75rem; } }
+  .frase.fp-2l span { white-space: nowrap; }
+  @media (max-width: 600px) { .sec-head .frase.frase-prod.fp-2l { font-size: 1.12rem; letter-spacing: .03em; } }
+  .aviso-agenda .ag-obs { display: block; margin-top: 10px; padding-top: 10px; border-top: 2px dashed rgba(200,30,40,.35); font-weight: 700; }
+  .aviso-agenda .ag-obs b { color: #d42a2a; }
 </style>
 </head>
 <body>
@@ -1431,7 +1440,7 @@
     <div class="perk rv p-rosa">
       <span class="badge"><svg class="ic"><use href="#i-card"/></svg></span>
       <h3>Cartão, Pix e Dinheiro</h3>
-      <p class="pay"><span>Pix</span><span>Dinheiro</span><span>Débito</span><span>Crédito</span></p>
+      <p class="pay"><span>Dinheiro</span><span>Pix</span><span>Débito</span><span>Crédito</span></p>
       <svg class="wm" aria-hidden="true"><use href="#i-card"/></svg>
     </div>
     <a class="perk rv p-lar" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+%26+Banho+e+Tosa+TradiC%C3%A3o+Av.+Copacabana+1407+Cruzeiro+do+Sul+AC" target="_blank" rel="noopener">
@@ -1504,7 +1513,7 @@
     <div class="sec-head center rv">
       <span class="eyebrow eb-grande">Produtos</span>
       <h2>Tudo Para a SAÚDE e<br>BEM-ESTAR do seu<br><span class="hl">CÃO e GATO</span></h2>
-      <p><b class="frase frase-prod">“ Nosso Produto é RAÇÃO e o Nosso Forte é o Seu CÃO ”</b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>Pelo WhatsApp.</strong></p>
+      <p><b class="frase frase-prod fp-2l"><span>“ Nosso Produto é RAÇÃO e</span><br><span>O Nosso Forte é o Seu CÃO ”</span></b> <strong class="forte">Vacinas e Farmácia Veterinária: Consulte Preços e Disponibilidade<br>Pelo WhatsApp.</strong></p>
     </div>
     <div class="ptiles">
       <article class="ptile rv t-lima">
@@ -1854,7 +1863,7 @@
         <h2 id="banho-t"><span class="aqui-tem">Aqui tem</span><span class="hl">Banho e Tosa<br>Estética Animal</span></h2>
         <p><b class="frase frase-ag"><span class="ag-ant">Agende com ANTECEDÊNCIA</span>Um Banho de Excelência Para o Seu CãoPanheiro!</b></p>
         <ul class="pata-list"><li><svg class="ic"><use href="#i-paw"/></svg><b>Chame no WhatsApp: a gente confere o porte, o tipo de banho ou tosa e o melhor dia para atender o seu pet.</b></li><li><svg class="ic"><use href="#i-paw"/></svg><b>Se for usar o Leva &amp; Traz, mande o <span class="dest">ENDEREÇO e a LOCALIZAÇÃO para a COLETA</span>.</b></li></ul>
-        <p class="aviso-agenda ag-forte"><span class="ag-ics" aria-hidden="true"><span><svg class="ic"><use href="#i-cal"/></svg></span><span><svg class="ic"><use href="#i-clock"/></svg></span></span><span>O <strong>AGENDAMENTO</strong> deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.</span></p>
+        <p class="aviso-agenda ag-forte"><span class="ag-ics" aria-hidden="true"><span><svg class="ic"><use href="#i-cal"/></svg></span><span><svg class="ic"><use href="#i-clock"/></svg></span></span><span>O <strong>AGENDAMENTO</strong> deve ser feito com<b class="ag-l">NO MÍNIMO 1 DIA DE ANTECEDÊNCIA.</b>Não conseguimos atender pedidos para o mesmo dia.<span class="ag-obs"><b>OBS.:</b> Pode mandar mensagem a qualquer hora, até de madrugada, sábado, domingo e feriado. A gente já coloca o seu pet na programação do próximo dia de atendimento.</span></span></p>
       </div>
       <ul class="checks checks-pata">
         <li><svg class="ic"><use href="#i-paw"/></svg><b>Banho, Tosa e Estética Animal feitos com todo<br>CUIDADO, CARINHO e AMOR;</b></li>
